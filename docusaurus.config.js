@@ -1,0 +1,123 @@
+// @ts-check
+// Note: type annotations allow type checking and IDEs autocompletion
+
+const themes = require('prism-react-renderer').themes;
+const lightCodeTheme = themes.github;
+const darkCodeTheme = themes.dracula;
+
+/** @type {import('@docusaurus/types').Config} */
+const config = {
+  title: '宝塔面板产品文档',
+  tagline: '安全高效的服务器运维面板',
+  url: 'https://docs.bt.cn',
+  baseUrl: '/',
+  onBrokenLinks: 'throw',
+  onBrokenMarkdownLinks: 'warn',
+  favicon: 'img/favicon.ico',
+  // GitHub pages deployment config.
+  // If you aren't using GitHub pages, you don't need these.
+  organizationName: 'KincaidYang', // Usually your GitHub org/user name.
+  projectName: 'bt-docs', // Usually your repo name.
+
+  // Even if you don't use internalization, you can use this field to set useful
+  // metadata like html lang. For example, if your site is Chinese, you may want
+  // to replace "en" with "zh-Hans".
+  i18n: {
+    defaultLocale: 'zh-Hans',
+    locales: ['zh-Hans'],
+  },
+
+  presets: [
+    [
+      'classic',
+      /** @type {import('@docusaurus/preset-classic').Options} */
+      ({
+        docs: {
+          routeBasePath: '/',
+          sidebarPath: require.resolve('./sidebars.js'),
+          // Please change this to your repo.
+          // Remove this to remove the "edit this page" links.
+          editUrl:
+            'https://github.com/KincaidYang/bt-docs/tree/main/',
+        },
+        gtag: {
+          trackingID: 'G-DHNVHPYK9P',
+          anonymizeIP: true,
+        },
+        blog: false,
+        theme: {
+          customCss: require.resolve('./src/css/custom.css'),
+        },
+      }),
+    ],
+  ],
+
+  themeConfig:
+    /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
+    ({
+      navbar: {
+        title: '宝塔面板产品文档',
+        logo: {
+          alt: 'Site Logo',
+          src: 'img/favicon.ico',
+        },
+        items: [
+          /** {
+            type: 'doc',
+            docId: 'intro',
+            position: 'left',
+            label: '文档',
+          }, */
+          {
+            href: 'https://github.com/KincaidYang/bt-docs',
+            label: 'GitHub',
+            position: 'right',
+          },
+        ],
+      },
+      footer: {
+        style: 'dark',
+        links: [
+          {
+            title: '学习资源',
+            items: [
+              {
+                label: '产品简介',
+                to: '/',
+              },
+              {
+                label: 'SDK文档',
+                to: '/category/labs',
+              },
+            ],
+          },
+          {
+            title: '联系我们',
+            items: [
+              {
+                label: '在线客服',
+                href: 'https://www.bt.cn/new/wechat_customer',
+              },
+            ],
+          },
+          {
+            title: '了解更多',
+            items: [
+              {
+                label: 'GitHub',
+                href: 'ttps://github.com/aaPanel/BaoTa',
+              },
+            ],
+          },
+        ],
+        copyright: `Copyright © ${new Date().getFullYear()}  广东堡塔安全技术有限公司 |         <a href="https://beian.miit.gov.cn/" target="_blank" style="color: white;">粤ICP备17030143号</a>`,
+      },
+      prism: {
+        theme: lightCodeTheme,
+        darkTheme: darkCodeTheme,
+        additionalLanguages: ['json', 'bash'],
+      },
+    }),
+};
+
+module.exports = config;
