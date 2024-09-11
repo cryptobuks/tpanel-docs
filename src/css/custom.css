@@ -6,13 +6,13 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e95ff;
-  --ifm-color-primary-dark: #1086ff;
-  --ifm-color-primary-darker: #017eff;
-  --ifm-color-primary-darkest: #0068d3;
-  --ifm-color-primary-light: #4ca4ff;
-  --ifm-color-primary-lighter: #5bacff;
-  --ifm-color-primary-lightest: #88c3ff;
+  --ifm-color-primary: #20a53a;
+  --ifm-color-primary-dark: #1d9434;
+  --ifm-color-primary-darker: #1b8c31;
+  --ifm-color-primary-darkest: #167429;
+  --ifm-color-primary-light: #23b640;
+  --ifm-color-primary-lighter: #25be43;
+  --ifm-color-primary-lightest: #2ad64c;
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
