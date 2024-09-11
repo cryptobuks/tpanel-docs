@@ -1,0 +1,8 @@
+{
+  "label": "套餐服务",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "套餐内包含的各项服务，此处仅为各项功能介绍，具体套餐内容以购买页面为准。"
+  }
+}
