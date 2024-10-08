@@ -1,6 +1,6 @@
 ---
 sidebar_position: 4
-description: 修复宝塔面板
+description: 遇到异常时，可尝试修复宝塔面板
 ---
 # 修复面板
 ## 操作场景
