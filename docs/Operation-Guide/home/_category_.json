@@ -1,0 +1,8 @@
+{
+  "label": "首页",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "首页操作指南"
+  }
+}
