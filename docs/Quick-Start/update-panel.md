@@ -1,8 +1,8 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 description: 更新宝塔面板
 ---
-# 更新面板
+# 如何更新面板
 ## 操作场景
 宝塔面板支持在线更新，您可以通过面板首页右上角的`更新`按钮来更新面板。
 
