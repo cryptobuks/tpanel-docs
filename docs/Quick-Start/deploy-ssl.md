@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 description: 如何为站点部署 SSL 证书
 ---
 # 部署 SSL 证书

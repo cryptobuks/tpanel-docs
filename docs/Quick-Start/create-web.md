@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 description: 如何在宝塔面板中创建站点
 ---
 # 快速创建站点
