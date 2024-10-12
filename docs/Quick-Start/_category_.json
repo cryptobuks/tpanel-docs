@@ -1,6 +1,8 @@
 {
   "label": "快速入门",
-  "position": 5,
+  "position": 2,
+  "collapsible": true,
+  "collapsed": false,
   "link": {
     "type": "generated-index",
     "description": "快速入门指南"

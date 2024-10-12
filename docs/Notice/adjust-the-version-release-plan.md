@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 description: 关于宝塔面板调整版本发布计划的公告
 ---
 # 关于宝塔面板调整版本发布计划的公告

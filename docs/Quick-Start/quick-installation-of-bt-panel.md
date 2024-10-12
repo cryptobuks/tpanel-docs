@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1
-description: 快速安装宝塔面板
+description: 安装面板
 ---
-# 快速安装宝塔面板
+# 安装面板
 ## 操作场景
 本文将指导您如何在服务器上部署宝塔面板，本文以 Linux 服务器为例。
 
