@@ -1,0 +1,8 @@
+{
+  "label": "本地镜像",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "管理本地的 Docker 镜像"
+  }
+}

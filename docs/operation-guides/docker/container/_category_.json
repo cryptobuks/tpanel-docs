@@ -1,0 +1,8 @@
+{
+  "label": "容器",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "管理 Docker 容器"
+  }
+}

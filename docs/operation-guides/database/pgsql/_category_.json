@@ -1,0 +1,8 @@
+{
+  "label": "PgSQL",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "PgSQL 数据库使用指南"
+  }
+}

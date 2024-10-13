@@ -1,0 +1,8 @@
+{
+  "label": "Redis",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Redis 数据库使用指南"
+  }
+}
