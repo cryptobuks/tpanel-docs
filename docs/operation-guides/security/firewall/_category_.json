@@ -1,0 +1,8 @@
+{
+  "label": "系统防火墙",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "配置防火墙、端口转发等"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "文件",
+  "position": 9,
+  "link": {
+    "type": "generated-index",
+    "description": "文件管理器"
+  }
+}
