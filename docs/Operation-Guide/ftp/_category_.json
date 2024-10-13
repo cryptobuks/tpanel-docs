@@ -1,0 +1,8 @@
+{
+  "label": "FTP",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "FTP使用指南"
+  }
+}
