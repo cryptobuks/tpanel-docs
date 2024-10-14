@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 9
 description: 遇到异常时，可尝试修复宝塔面板
 ---
 # 如何修复面板

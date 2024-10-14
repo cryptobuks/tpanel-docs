@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 8
 description: 更新宝塔面板
 ---
 # 如何更新面板
