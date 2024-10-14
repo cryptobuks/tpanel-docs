@@ -81,10 +81,10 @@ import TabItem from '@theme/TabItem';
   :::
 
   </TabItem>
-  <TabItem value="一键部署" label="一键部署（小白推荐）">
+  <TabItem value="一键部署" label="一键部署❤">
   宝塔面板支持部分开源项目一键部署，您只需要填写域名，即可一键部署。
   
-  ![](/img/20241014121147.png)
+  ![](/img/20241014121539.png)
 
   :::info[说明]
   - 绑定域名：填写站点域名，如`bt.cn`,`www.bt.cn`等，多个域名请换行填写，支持泛域名`*.bt.cn`，如需自定义端口请填写`域名:端口`，如`www.bt.cn:8080`。
@@ -93,6 +93,24 @@ import TabItem from '@theme/TabItem';
   :::
   </TabItem>
   <TabItem value="应用环境包" label="应用环境包">
+  部分应用开发者提供了预构建的环境包，具体请咨询对应开发者。
 
+  ![](/img/20241014142330.png)
+  </TabItem>
+  <TabItem value="批量创建" label="批量创建">
+  批量创建站点
+
+  ![](/img/20241014142558.png)
+
+  :::info[说明]
+  - 批量格式：域名|根目录|FTP|数据库|PHP版本
+  - 域名参数：多个域名用 , 分割
+  - 根目录参数：填写 1 为自动创建，或输入具体目录
+  - FTP参数：填写 1 为自动创建，填写 0 为不创建
+  - 数据库参数：填写 1 为自动创建，填写 0 为不创建
+  - PHP版本参数：填写 0 为静态，或输入PHP具体版本号列如：56、71、74
+  - 如需添加多个站点，请换行填写
+  - 示例：bt.cn,test.cn:8081|/www/wwwroot/bt.cn|1|1|56
+  :::
   </TabItem>
 </Tabs>
