@@ -31,4 +31,19 @@ description: 如何在放通服务器厂商的安全组或防火墙
 ### 阿里云
 请根据服务器类型查看对应的文档：
 - 云服务器：[添加安全组规则](https://help.aliyun.com/zh/ecs/user-guide/add-a-security-group-rule)
-- 轻量应用服务器：[添加安全组规则](https://help.aliyun.com/zh/simple-application-server/user-guide/manage-the-firewall-of-a-server)
+- 轻量应用服务器：[管理防火墙](https://help.aliyun.com/zh/simple-application-server/user-guide/manage-the-firewall-of-a-server)
+
+如您无法对照文档进行操作，请通过以下方式获取支持：
+- 在线客服：https://smartservice.console.aliyun.com/service/robot-chat
+- 电话客服：4008013260
+
+### 华为云
+请根据服务器类型查看对应的文档：
+- 云服务器：[配置安全组规则](https://support.huaweicloud.com/usermanual-ecs/zh-cn_topic_0030878383.html)
+- Flexus 云服务：[配置Flexus L实例安全组规则](https://support.huaweicloud.com/usermanual-flexusl/security_admin_0004.html)
+
+如您无法对照文档进行操作，请通过以下方式获取支持：
+- 在线客服：https://console.huaweicloud.com/smartadvisor/#/
+- 电话客服：4000-955-988 或950808
+
+更多厂商待持续补充中...您可优先咨询对应厂商的客服人员。
