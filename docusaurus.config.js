@@ -38,7 +38,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/KincaidYang/bt-docs/tree/main/',
+            'https://cnb.cool/btpanel/docs/-/tree/main/',
         },
         gtag: {
           trackingID: 'G-DHNVHPYK9P',

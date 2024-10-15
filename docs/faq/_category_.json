@@ -1,8 +1,8 @@
 {
-  "label": "产品公告",
+  "label": "常见问题",
   "position": 5,
   "link": {
     "type": "generated-index",
-    "description": "产品公告"
+    "description": "常见问题"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "label": "SQLServer",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "SQLServer 数据库使用指南"
+  }
+}

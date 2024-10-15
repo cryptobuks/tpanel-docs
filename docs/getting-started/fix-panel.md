@@ -1,8 +1,8 @@
 ---
-sidebar_position: 4
+sidebar_position: 9
 description: 遇到异常时，可尝试修复宝塔面板
 ---
-# 修复面板
+# 如何修复面板
 ## 操作场景
 如在使用面板过程中遇到异常情况，可尝试以下方法进行修复。
 
