@@ -18,55 +18,30 @@ import TabItem from '@theme/TabItem';
 
 <Tabs>
   <TabItem value="加密访问" label="加密访问" default>
-  ![网站目录](/img/website-directory.png)
+  目录设置加密访问后，访问时需要输入账号密码才能访问，例如：我设置了加密访问 /test/ ,那我访问 http://aaa.com/test/ 时就要输入账号密码才能访问。
+  ![加密访问](/img/encrypt-visit.png)
   :::info[说明]
-  - 网站目录：当前网站的部署目录，可以选择其他目录。
-  - 运行目录：部分程序需要指定二级目录作为运行目录，如ThinkPHP5,Laravel
-  - 添加 FTP：为当前目录添加一个FTP账号，以支持访问，点击配置后按提示输入用户名，密码即可。
-
-    ![ftp](/img/website-directory-ftp.png)
-
-  - 文件同步：使用文件同步工具插件将文件同步到其他服务节点。
-  - git 同步：可以从 git 中下载文件到网站目录中。
-
-    ![git](/img/website-directory-git.png)
-
-  - 防跨站攻击：防跨站攻击(open_basedir)，防止黑客通过其他网站目录进行入侵攻击。
-  - 写访问日志：允许当前日志增加访问日志。
-  - 密码访问：为站点目录设置密码，需要密码才能访问。
-
-    ![密码访问](/img/website-directory-passwd.png)
-
+  - 加密访问：输入加密访问的目录
+  - 名称：设置名称
+  - 用户名：请输入大于三位的用户名
+  - 密码：请输入大于三位的密码
+  :::
+  :::warning[注意]
+  - 目录设置加密访问后，会导致目录及子目录下的“反向代理”失效。
+  - 目录设置加密访问后，访问时需要输入账号密码才能访问。
   :::
   </TabItem>
   <TabItem value="禁止访问" label="禁止访问">
-  支持为站点配置网站配额，如`100M`，`1000M`等。
-
-  ![网站配额](/img/website-quota.png)
-  :::danger[警告]
-  - 指定xfs分区未开启目录配额功能!请先在`/etc/fstab`中`/`分区增加`prjquota`参数。
-  - fstab配置示例：`/dev/vdc1 /data xfs defaults,prjquota 0 0`。
-  - 该行为存在风险，如需使用请确保熟悉相关知识。
-  :::
+  支持设置禁止某些文件后缀的访问，例如`.php`。
+  ![禁止访问](/img/forbidden-visit.png)
   :::info[说明]
-  - 查看已用容量：查看当前站点已使用空间大小。
-  - 当前网站配额：设置网站配额，如`100M`，`1000M`等。
-  - 设置告警：设置网站配额告警阈值，当网站配额使用量超过阈值时，触发告警。
+  - 名称：设置名称
+  - 后缀：输入禁止访问的文件后缀
+  - 访问路径：URL禁止访问的，如`/api`
   :::
   </TabItem>
   <TabItem value="双向认证" label="双向认证">
-  支持为站点配置网站配额，如`100M`，`1000M`等。
-
-  ![网站配额](/img/website-quota.png)
-  :::danger[警告]
-  - 指定xfs分区未开启目录配额功能!请先在`/etc/fstab`中`/`分区增加`prjquota`参数。
-  - fstab配置示例：`/dev/vdc1 /data xfs defaults,prjquota 0 0`。
-  - 该行为存在风险，如需使用请确保熟悉相关知识。
-  :::
-  :::info[说明]
-  - 查看已用容量：查看当前站点已使用空间大小。
-  - 当前网站配额：设置网站配额，如`100M`，`1000M`等。
-  - 设置告警：设置网站配额告警阈值，当网站配额使用量超过阈值时，触发告警。
-  :::
+  双向认证通过校验客户端的证书实现加密访问，生成证书后需要将证书安装到本地系统。
+  ![双向认证](/img/bidirectional-authentication.png)
   </TabItem>
 </Tabs>
