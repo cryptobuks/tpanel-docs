@@ -12,3 +12,90 @@ description: 防止站点文件被篡改
 
 ## 防篡改功能介绍
 
+防篡改分为网站防篡改和企业级防篡改，网站防篡改仅支持站点防篡改，企业级防篡改支持更高级的防篡改功能。
+
+### 网站防篡改
+
+![网站防篡改](/img/website-tamper-proof.png)
+
+### 企业级防篡改
+
+![企业级防篡改](/img/enterprise-tamper-proof.png)
+
+## 防篡改功能使用
+
+### 网站防篡改
+
+#### 安装插件
+
+1. 登录宝塔面板，在左侧菜单栏中点击`软件商店`。
+   
+   ![软件商店](/img/soft-sidebar.png)
+   
+2. 在软件商店中搜索，点击右侧的`安装`进入软件详情页。
+   
+   ![商店搜索结果-网站防篡改](/img/soft-softlist-search-tamper-proof.png)
+
+3. 在软件详情页中，点击`立即安装`按钮开始安装网站防篡改插件。
+   
+   ![软件安装页-网站防篡改](/img/soft-softinstall-tamper-proof.png)
+
+4. 安装完成后，在软件商店中的`已安装`找到`网站防篡改`，点击设置按钮进入插件设置页面。
+   
+   ![软件安装完成-网站防篡改](/img/soft-softinstalled-tamper-proof.png)
+
+#### 配置插件
+
+在插件安装完成后，我们需要对插件进行配置，配置完成后即可使用防篡改功能。
+
+1. 在插件设置页面，点击`服务状态`，选择`启动`，即可启动防篡改服务。
+   
+   ![防篡改-服务状态](/img/soft-tamper-proof-service.png)
+
+2. 在插件设置页面，选择需要开启防篡改的站点，模式切换为`开启`按钮即可开启防篡改。
+   
+   ![防篡改-站点防篡改](/img/soft-tamper-proof-site.png)
+
+3. 在插件设置页面，点击`日志`，即可查看防篡改日志。
+   
+   ![防篡改-日志](/img/soft-tamper-proof-log.png)
+
+   ![防篡改-日志详情](/img/soft-tamper-proof-log-detail.png)
+
+#### 测试防篡改
+
+在插件设置页面，点击`模拟攻击`，即可测试防篡改功能。
+
+![防篡改-测试](/img/soft-tamper-proof-test.png)
+
+可以选择指定的站点进行测试。
+
+![防篡改-选择站点](/img/soft-tamper-proof-test-site.png)
+
+![防篡改-测试结果](/img/soft-tamper-proof-test-result.png)
+
+### 企业级防篡改
+
+#### 安装插件
+
+1. 登录宝塔面板，在左侧菜单栏中点击`软件商店`。
+   
+   ![软件商店](/img/soft-sidebar.png)
+   
+2. 在软件商店中搜索，点击右侧的`安装`进入软件详情页。
+   
+   ![商店搜索结果-企业级防篡改](/img/soft-softlist-search-enterprise-tamper-proof.png)
+
+3. 在软件详情页中，点击`立即安装`按钮开始安装企业级防篡改插件。
+   
+   ![软件安装页-企业级防篡改](/img/soft-softinstall-enterprise-tamper-proof.png)
+
+4. 安装完成后，在软件商店中的`已安装`找到`企业级防篡改`，点击设置按钮进入插件设置页面。
+   
+   ![软件安装完成-企业级防篡改](/img/soft-softinstalled-enterprise-tamper-proof.png)
+
+#### 配置插件
+
+在插件安装完成后，我们需要对插件进行配置，配置完成后即可使用防篡改功能。
+
+
