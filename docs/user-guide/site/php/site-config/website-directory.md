@@ -3,14 +3,21 @@ sidebar_position: 3
 description: 设置站点目录
 ---
 # 网站目录
-您可以通过网站目录设置功能设置站点目录、运行目录、放跨站、网站配额、Nginx WebDav 等。
+
+您可以通过网站目录设置功能设置站点目录、运行目录、防跨站、网站配额、Nginx WebDav 等。
 
 ## 操作步骤
+
 1. 登录宝塔面板。点击左侧导航栏的`网站`，进入网站列表页面。
+
 2. 选择需要管理域名的站点，点击对应站点的域名
-![选择站点](/img/select-site.png)
+   
+   ![选择站点](/img/select-site.png)
+
 3. 在弹出的窗口中，点击左侧导航栏的`网站目录`，进入网站目录页面。
-![网站目录](/img/website-directory.png)
+   
+   ![网站目录](/img/website-directory.png)
+
 4. 根据需要配置对应功能。
 
 import Tabs from '@theme/Tabs';
@@ -18,7 +25,9 @@ import TabItem from '@theme/TabItem';
 
 <Tabs>
   <TabItem value="网站目录" label="网站目录" default>
+
   ![网站目录](/img/website-directory.png)
+
   :::info[说明]
   - 网站目录：当前网站的部署目录，可以选择其他目录。
   - 运行目录：部分程序需要指定二级目录作为运行目录，如ThinkPHP5,Laravel
@@ -38,23 +47,29 @@ import TabItem from '@theme/TabItem';
     ![密码访问](/img/website-directory-passwd.png)
 
   :::
+
   </TabItem>
   <TabItem value="网站配额" label="网站配额">
+
   支持为站点配置网站配额，如`100M`，`1000M`等。
 
   ![网站配额](/img/website-quota.png)
+
   :::danger[警告]
   - 指定xfs分区未开启目录配额功能!请先在`/etc/fstab`中`/`分区增加`prjquota`参数。
   - fstab配置示例：`/dev/vdc1 /data xfs defaults,prjquota 0 0`。
   - 该行为存在风险，如需使用请确保熟悉相关知识。
   :::
+
   :::info[说明]
   - 查看已用容量：查看当前站点已使用空间大小。
   - 当前网站配额：设置网站配额，如`100M`，`1000M`等。
   - 设置告警：设置网站配额告警阈值，当网站配额使用量超过阈值时，触发告警。
   :::
+
   </TabItem>
   <TabItem value="nginx WebDav" label="nginx WebDav">
+  
   WebDAV 是一种用于在 Web 服务器上进行文件管理和协作的扩展协议。
 
   ![webdav](/img/nginx-webdav.png)
