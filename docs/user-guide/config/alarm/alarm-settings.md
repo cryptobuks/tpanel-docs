@@ -110,8 +110,74 @@ import TabItem from '@theme/TabItem';
 
 </TabItem>
 <TabItem value="飞书" label="飞书">
+
+  ## 创建机器人
+
+  可参考教程：
+
+  [在群组中添加自定义机器人](https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot#399d949c)
+
+  ## 配置机器人
+
+  1. 点击`配置`按钮，进入飞书配置页面。
+   
+  ![飞书配置](/img/feishu-config.png)
+
+  2. 点击`添加`按钮，添加要通知的飞书机器人。
+   
+  ![飞书配置](/img/feishu-add.png)
+
+  3. 输入飞书机器人相关信息。
+   
+  获取机器人Webhook URL可参考教程：
+  
+  [在群组中添加自定义机器人](https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot#399d949c)
+   
+  ![飞书配置](/img/feishu-send.png)
+   
+  4. 点击`确定`按钮，添加飞书机器人。
+  
+  ![飞书配置](/img/feishu-success.png)
+  
+  5. 返回到飞书配置页面，可以看到添加的飞书机器人。
+   
+  ![飞书配置](/img/feishu-list.png)
 </TabItem>
 <TabItem value="企业微信" label="企业微信">
+
+  ## 创建机器人
+
+  可参考教程：
+
+  [如何设置群机器人](https://open.work.weixin.qq.com/help2/pc/14931)
+
+  ## 配置机器人
+
+  1. 点击`配置`按钮，进入企业微信配置页面。
+   
+  ![企业微信配置](/img/wecom-config.png)
+
+  2. 点击`添加`按钮，添加要通知的企业微信机器人。
+   
+  ![企业微信配置](/img/wecom-add.png)
+
+  3. 输入企业微信机器人相关信息。
+   
+  获取机器人Webhook URL可参考教程：
+  
+  [群机器人Webhook地址](https://open.work.weixin.qq.com/help2/pc/14931#%E5%85%AD%E3%80%81%E7%BE%A4%E6%9C%BA%E5%99%A8%E4%BA%BAWebhook%E5%9C%B0%E5%9D%80)
+
+  ![企业微信配置](/img/wecom-send.png)
+
+  4. 点击`确定`按钮，添加企业微信机器人。
+
+  ![企业微信配置](/img/wecom-success.png)
+
+  5. 返回到企业微信配置页面，可以看到添加的企业微信机器人。
+
+  ![企业微信配置](/img/wecom-list.png)
+   
+
 </TabItem>
 <TabItem value="短信" label="短信">
 </TabItem>
