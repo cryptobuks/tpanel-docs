@@ -81,10 +81,6 @@ const config = {
                 label: '产品简介',
                 to: '/',
               },
-              {
-                label: 'SDK文档',
-                to: '/category/labs',
-              },
             ],
           },
           {

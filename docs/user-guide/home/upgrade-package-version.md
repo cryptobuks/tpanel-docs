@@ -4,7 +4,7 @@ description: 您可选择升级面板套餐版本获取更多功能和服务
 ---
 # 升级面板套餐版本
 ## 操作场景
-本文将指导您升级面板套餐版本，以获取更多功能和服务，不同版本套餐的详细功能对比请参见[版本对比](/Purchase-Guide/package-version-comparison)。
+本文将指导您升级面板套餐版本，以获取更多功能和服务，不同版本套餐的详细功能对比请参见[版本对比](/purchase-guides/package-version-comparison)。
 
 ## 操作步骤
 1. 登录宝塔面板，在首页右上角点击`企业版`按钮。
