@@ -118,6 +118,9 @@ const config = {
         additionalLanguages: ['json', 'bash'],
       },
     }),
+  plugins: [
+    'docusaurus-plugin-zooming'
+  ],
 };
 
 module.exports = config;
