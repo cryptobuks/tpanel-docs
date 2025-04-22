@@ -40,10 +40,6 @@ const config = {
           editUrl:
             'https://cnb.cool/btpanel/docs/-/tree/main/',
         },
-        gtag: {
-          trackingID: 'G-DHNVHPYK9P',
-          anonymizeIP: true,
-        },
         blog: false,
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
@@ -69,8 +65,8 @@ const config = {
             label: '文档',
           }, */
           {
-            href: 'https://github.com/KincaidYang/bt-docs',
-            label: 'GitHub',
+            href: 'https://cnb.cool/btpanel/docs',
+            label: 'CNB',
             position: 'right',
           },
         ],

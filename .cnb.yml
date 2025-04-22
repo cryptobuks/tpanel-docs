@@ -10,3 +10,29 @@ $:
         - name: Install dependencies
           script: |
             npm i
+
+main:
+  push:
+    - docker:
+        image: node:lts
+        volumes:
+          - /root/.npm:cow
+      stages:
+        - name: Install dependencies
+          script: |
+            npm i
+        - name: build 
+          script: |
+            npm run build
+        - name: commit
+          image: tencentcom/git-commit:latest
+          commands: |
+            cd build
+            rm -rf .git
+            git init
+            git config --global user.name "CI Bot"
+            git config --global user.email "ci-bot@bt.cn"
+            git remote add origin https://$CNB_TOKEN_USERNAME:$CNB_TOKEN@cnb.cool/aingdesk/website.git
+            git add -A
+            git commit -m "chore: 自动部署构建 [skip ci]"
+            git push -f origin HEAD:build
