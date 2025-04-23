@@ -25,6 +25,11 @@ const config = {
   i18n: {
     defaultLocale: 'zh-Hans',
     locales: ['zh-Hans'],
+    localeConfigs: {
+      'zh-Hans': {
+        htmlLang: 'zh-Hans',
+      },
+    },
   },
 
   presets: [
@@ -70,6 +75,9 @@ const config = {
             position: 'right',
           },
         ],
+      },
+      colorMode: {
+        respectPrefersColorScheme: true,
       },
       footer: {
         style: 'dark',

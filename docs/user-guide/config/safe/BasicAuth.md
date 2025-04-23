@@ -5,6 +5,8 @@ description: BasicAuth认证
 
 # BasicAuth认证
 
+本文将介绍如何开启和关闭BasicAuth认证。
+
 BasicAuth 认证，即基本身份认证，是一种用于 HTTP 协议的简单认证方式，常用于 Web 应用程序中。
 
 ## 配置

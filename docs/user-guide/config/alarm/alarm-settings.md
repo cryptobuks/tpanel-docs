@@ -5,6 +5,8 @@ description: 告警设置
 
 # 告警设置
 
+本文将介绍如何配置告警消息通道。
+
 ## 配置告警消息通道
 
 import Tabs from '@theme/Tabs';
