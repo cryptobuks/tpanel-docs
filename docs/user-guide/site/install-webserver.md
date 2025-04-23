@@ -3,19 +3,29 @@ sidebar_position: 1
 description: 安装 Web 服务器
 ---
 # 安装 Web 服务器
+
 ## 操作场景
+
 本文将指导您如何安装 Nginx 或 Apache Web 服务器。
 
 ## 操作指南
+
 1. 登录宝塔面板，在左侧菜单栏中点击`软件商店`，并选择`运行环境`。
-![软件商店](/img/20241009093433.png)
+   
+   ![软件商店](/img/20241009093433.png)
+
 2. 在列表中找到`Nginx`或`Apache`，点击`安装`。
-![安装](/img/20241009093604.png)
-    :::info[说明]
-    - [Nginx](https://nginx.org)：轻量级，占有内存少，并发能力强(可选Tengine/openresty)
-    - [Apache](https://httpd.apache.org)：世界排名第一，快速、可靠并且可通过简单的API扩充
+   
+   ![安装](/img/20241009093604.png)
+    
+:::info[说明]
+- [Nginx](https://nginx.org)：轻量级，占有内存少，并发能力强(可选Tengine/openresty)
+- [Apache](https://httpd.apache.org)：世界排名第一，快速、可靠并且可通过简单的API扩充
+:::
+
 3. 在弹出的对话框中，选择需要安装的版本，和安装方式。
-![安装方式](/img/20241009094207.png)
+   
+   ![安装方式](/img/20241009094207.png)
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -37,11 +47,11 @@ import TabItem from '@theme/TabItem';
   <TabItem value="编译安装" label="编译安装">
    安装时间较长，性能最大化，适合生产环境
 
-   1.选择版本后，点击编译安装
+   1. 选择版本后，点击编译安装
 
    ![编译安装](/img/20241009100554.png)
 
-   2.如需要添加自定义模块，请点击`添加自定义模块`
+   2. 如需要添加自定义模块，请点击`添加自定义模块`
 
    ![添加自定义模块](/img/20241009100738.png)
 
@@ -58,15 +68,15 @@ import TabItem from '@theme/TabItem';
    如您前置脚本需要从Github等网站下载源码，请自行考虑网络环境是否稳定，如下载失败将会导致安装失败。
    :::
 
-   3.确认完信息后，点击`提交并安装`
+   3. 确认完信息后，点击`提交并安装`
 
    ![提交并安装](/img/20241009102138.png)
 
-   4.等待面板执行安装程序
+   4. 等待面板执行安装程序
 
    ![安装完成](/img/20241009095448.png)
 
-   5.等待安装完成即可使用
+   5. 等待安装完成即可使用
 
   </TabItem>
 </Tabs>

@@ -3,10 +3,13 @@ sidebar_position: 1
 description: 查看服务器状态
 ---
 # 概览&状态
+
 ## 操作场景
+
 您可在面板首页快速查看`服务器负载状态`、`CPU使用率`、`内存使用率`、`硬盘使用率`、`网络流量`、`磁盘IO`等信息。
 
 ## 操作步骤
+
 登录宝塔面板后，在左侧导航栏中点击`首页`，即可查看状态概览。
 
 import Tabs from '@theme/Tabs';
@@ -31,20 +34,25 @@ import TabItem from '@theme/TabItem';
     - swap使用率
     - 因宿主机负载过高导致资源分配不足
     :::
+    
   </TabItem>
   <TabItem value="CPU使用率" label="CPU使用率">
     展示当前服务器的CPU使用率、核心数量、型号等基础信息。
 
     ![CPU使用率](/img/20241008144822.png)
+
   </TabItem>
   <TabItem value="内存使用率" label="内存使用率">
     在此可查看当前服务器的内存使用率、内存总量、内存使用量、buff\cache等基础信息。
 
     ![内存使用率](/img/20241008145045.png)
+
   </TabItem>
   <TabItem value="硬盘使用率" label="硬盘使用率">
     展示当前服务器的硬盘挂载点、文件系统、类型、磁盘大小、inode信息等基础信息。
+
     ![硬盘使用率](/img/20241008145759.png)
+
   </TabItem>
   <TabItem value="网络流量" label="网络流量">
     展示当前服务器的网卡流量信息，包括上行、下行、总发送、总接收等基础信息。
@@ -55,10 +63,12 @@ import TabItem from '@theme/TabItem';
     - 总发送：上次开机或重启后，服务器发送的总流量，重启后归零
     - 总接收：上次开机或重启后，服务器接收的总流量，重启后归零
     :::
+
   </TabItem>
   <TabItem value="磁盘IO" label="磁盘IO">
     展示当前服务器的磁盘IO信息，包括读写次数、读写速度、IO延迟等基础信息。
 
     ![磁盘IO](/img/20241008151354.png)
+
   </TabItem>
 </Tabs>
