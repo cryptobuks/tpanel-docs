@@ -4,6 +4,8 @@ description: Docker 仓库管理
 ---
 # 仓库
 
+本文将介绍如何管理 Docker 仓库。
+
 内置了 Docker 官方仓库，支持添加自己的仓库。
 
 ## 添加仓库

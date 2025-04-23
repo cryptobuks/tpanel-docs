@@ -5,6 +5,8 @@ description: Root 密码修改
 
 # Root 密码修改
 
+本文将介绍如何修改 Root 密码。
+
 :::danger[警告]
 默认为随机密码，root为最高权限账号密码，请谨慎操作。
 :::
