@@ -22,6 +22,7 @@ SSL证书适用场景：使用SSL证书可以保护你输入的敏感信息（�
 
 3. 在弹出的窗口中，点击左侧导航栏的`SSL`，进入SSL配置页面。
    
+### 证书类型
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
