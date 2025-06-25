@@ -70,7 +70,7 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: '宝塔面板产品文档',
+        title: '宝塔面板文档',
         logo: {
           alt: 'Site Logo',
           src: 'img/favicon.ico',
