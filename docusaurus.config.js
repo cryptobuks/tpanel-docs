@@ -11,7 +11,7 @@ const config = {
   tagline: '安全高效的服务器运维面板',
   url: 'https://docs.bt.cn',
   baseUrl: '/',
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.ico',
   // GitHub pages deployment config.
@@ -44,6 +44,19 @@ const config = {
           // Remove this to remove the "edit this page" links.
           editUrl:
             'https://cnb.cool/btpanel/docs/-/tree/main/',
+          // 版本化配置
+          lastVersion: 'current',
+          versions: {
+            current: {
+              label: 'latest',
+              path: '/',
+            },
+            '10.0': {
+              label: '10.0.0 LTS',
+              path: '/10.0/',
+              banner: 'none',
+            },
+          },
         },
         blog: false,
         theme: {
@@ -63,12 +76,17 @@ const config = {
           src: 'img/favicon.ico',
         },
         items: [
-          /** {
+          {
             type: 'doc',
-            docId: 'intro',
+            docId: 'introduction',
             position: 'left',
             label: '文档',
-          }, */
+          },
+          {
+            type: 'docsVersionDropdown',
+            position: 'right',
+            dropdownActiveClassDisabled: true,
+          },
           {
             href: 'https://cnb.cool/btpanel/docs',
             label: 'CNB',

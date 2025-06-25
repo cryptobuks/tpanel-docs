@@ -1,0 +1,8 @@
+{
+  "label": "SSL",
+  "position": 11,
+  "link": {
+    "type": "generated-index",
+    "description": "SSL 证书管理"
+  }
+}

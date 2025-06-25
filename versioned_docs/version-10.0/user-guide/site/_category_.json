@@ -1,0 +1,9 @@
+{
+    "label": "网站",
+    "position": 2,
+    "link": {
+      "type": "generated-index",
+      "description": "对面板上的站点进行管理，使用前请先安装Nginx或Apache"
+    }
+  }
+  

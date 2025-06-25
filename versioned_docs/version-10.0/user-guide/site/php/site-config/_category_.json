@@ -1,0 +1,9 @@
+{
+    "label": "站点配置",
+    "position": 3,
+    "link": {
+      "type": "generated-index",
+      "description": "站点设置，可在此设置伪静态、重定向、部署SSL证书等等"
+    }
+  }
+  

@@ -23,11 +23,6 @@ description: 安装面板
     ```bash
     if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/install_panel.sh;else wget -O install_panel.sh https://download.bt.cn/install/install_panel.sh;fi;bash install_panel.sh ed8484bec
     ```
-    稳定版安装命令：
-    ```bash
-    url=https://download.bt.cn/install/install_lts.sh;if [ -f /usr/bin/curl ];then curl -sSO $url;else wget -O install_lts.sh $url;fi;bash install_lts.sh ed8484bec
-    ```
-    - 稳定版：推荐公司、企事业单位及生产环境使用，特别注重安全和稳定性，只修BUG，不加新功能
     - 正式版：推荐技术爱好者使用，每月都会更新新功能
     :::
     ![](/img/20241008113240.png)
