@@ -117,10 +117,17 @@ const config = {
         darkTheme: darkCodeTheme,
         additionalLanguages: ['json', 'bash'],
       },
+      mermaid: {
+        theme: {light: 'neutral', dark: 'dark'},
+      },
     }),
   plugins: [
     'docusaurus-plugin-zooming'
   ],
+  markdown: {
+    mermaid: true,
+  },
+  themes: ['@docusaurus/theme-mermaid'],
 };
 
 module.exports = config;
