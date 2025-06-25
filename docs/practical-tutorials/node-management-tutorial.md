@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 1
 title: 节点管理教程使用案例
 description: 详细介绍如何使用宝塔面板节点管理功能搭建负载均衡和主从复制架构，包括服务器配置、环境部署和测试验证的完整步骤
 keywords: [宝塔面板, 节点管理, 负载均衡, 主从复制, 高可用, 集群]

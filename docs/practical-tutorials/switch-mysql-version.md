@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 title: 宝塔面板如何切换 MySQL 版本
 description: 详细介绍如何在宝塔面板中切换 MySQL 版本，包括安装新版本、数据迁移和版本切换的完整步骤
 keywords: [宝塔面板, MySQL, 版本切换, 数据库, 升级]
