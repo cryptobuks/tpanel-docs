@@ -36,3 +36,8 @@ main:
             git add -A
             git commit -m "chore: 自动部署构建 [skip ci]"
             git push -f origin HEAD:build
+        - name: EO Pages
+          imports:
+            - https://cnb.cool/btpanel/secret/-/blob/main/edgeonepage
+          image: tencentcom/deploy-eopages:latest
+          script: edgeone pages deploy ./build -n bt-docs -t $EO_SECRET
