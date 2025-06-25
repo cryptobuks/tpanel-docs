@@ -38,6 +38,6 @@ main:
             git push -f origin HEAD:build
         - name: EO Pages
           imports:
-            - https://cnb.cool/btpanel/secret/-/blob/main/edgeonepage
+            - https://cnb.cool/btpanel/secret/-/blob/main/edgeonepage.yml
           image: tencentcom/deploy-eopages:latest
           script: edgeone pages deploy ./build -n bt-docs -t $EO_SECRET
