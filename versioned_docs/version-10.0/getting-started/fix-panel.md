@@ -18,15 +18,15 @@ import TabItem from '@theme/TabItem';
   :::
   1.登录宝塔面板后，在首页右上角点击`修复`按钮。
 
-  ![修复面板](/img/20241008153804.png)
+  ![修复面板](/img/lts-panel-fix-button.png)
 
   2.在弹出的对话框中点击`继续修复`按钮。
 
-  ![修复面板](/img/20241008153853.png)
+  ![修复面板](/img/lts-panel-fix-panel.png)
 
   3.等待修复完成。
 
-  ![修复面板](/img/20241008153943.png)
+  ![修复面板](/img/lts-panel-fix-success.png)
   </TabItem>
   <TabItem value="方式二" label="方式二">
    1. 将当前`Python`环境做备份操作
