@@ -107,7 +107,6 @@ keywords: [宝塔面板, 节点管理, 负载均衡, 主从复制, 高可用, �
 - **E**：`192.168.77.14`（MySQL 从节点）- 4C8G
   - MySQL 5.7，做计划任务备份到数据库（本机 + 腾讯云 OSS）
 
-![服务器架构配置](/img/node-management-image3.png)
 
 ## 操作步骤
 
@@ -152,6 +151,8 @@ keywords: [宝塔面板, 节点管理, 负载均衡, 主从复制, 高可用, �
 
 #### 3. 配置腾讯云 COS，添加计划任务备份源码并且备份至腾讯云 COS 存储
 
+![服务器架构配置](/img/node-management-image3.png)
+
 ![第一步配置过程](/img/node-management-image4.png)
 
 ![NFS 和 COS 配置](/img/node-management-image5.png)
@@ -166,63 +167,70 @@ keywords: [宝塔面板, 节点管理, 负载均衡, 主从复制, 高可用, �
 
 #### 1. 创建网站，选择对应的 PHP 版本，使用默认目录文件，通过 NFS 挂载负载均衡器源码文件
 
-![节点网站创建](/img/node-management-image8.png)
-
-![PHP 版本设置](/img/node-management-image9.png)
-
 #### 2. 设置 PHP 只允许负载均衡器 IP 访问
 
 #### 3. 创建软链接（解决同步过来的代码目录文件下 `.user.ini` 内容导致的访问 404 问题）
+
+![节点网站创建](/img/node-management-image8.png)
+
+![PHP 版本设置](/img/node-management-image9.png)
 
 ![软链接创建](/img/node-management-image10.png)
 
 ![软链接配置详情](/img/node-management-image11.png)
 
+![API 接口配置](/img/node-management-image12.png)
+
 #### 4. 打开 API 接口，添加负载均衡器白名单 `192.168.77.10`
 
-![API 接口配置](/img/node-management-image12.png)
+![从节点 API 配置](/img/node-management-image13.png)
+
 
 ### 第三步：配置 E 服务器（192.168.77.14）- MySQL 从节点
 
 #### 打开 API 接口，添加负载均衡器和主节点白名单：`192.168.77.10`、`192.168.77.13`
 
-![从节点 API 配置](/img/node-management-image13.png)
+![数据库创建](/img/node-management-image14.png)
+
 
 ### 第四步：配置 D 服务器（192.168.77.13）- MySQL 主节点
 
 #### 1. 创建 WordPress 项目数据库，设置允许连接的指定 IP
 
-![数据库创建](/img/node-management-image14.png)
-
 #### 2. 配置主从，添加从库 E 服务器（192.168.77.14），同步 WordPress 项目数据库到从节点
 
 ![主从复制配置](/img/node-management-image15.png)
-
-#### 3. 配置腾讯云 COS，自定义保存路径，计划任务添加备份数据库
 
 ![数据库备份配置](/img/node-management-image16.png)
 
 ![备份任务设置](/img/node-management-image17.png)
 
+
+#### 3. 配置腾讯云 COS，自定义保存路径，计划任务添加备份数据库
+
 ![COS 存储配置](/img/node-management-image18.png)
 
 ![备份策略配置](/img/node-management-image19.png)
+
+![数据同步验证](/img/node-management-image20.png)
 
 ### 第五步：验证 E 服务器（192.168.77.14）- MySQL 从节点
 
 #### 1. 查看从节点数据库是否同步过来
 
-![数据同步验证](/img/node-management-image20.png)
-
 #### 2. 配置腾讯云 COS，自定义保存路径，计划任务添加备份数据库
 
 ![从节点备份配置](/img/node-management-image21.png)
 
+![COS 存储配置](/img/node-management-image18.png)
+
+![备份策略配置](/img/node-management-image19.png)
+
+![数据同步验证](/img/node-management-image20.png)
+
 ### 第六步：配置 A 服务器（192.168.77.10）- 添加节点管理
 
 #### 1. 添加两个节点：节点 A（192.168.77.11）、负载均衡节点 B（192.168.77.12）
-
-![节点管理界面](/img/node-management-image22.png)
 
 ![添加节点配置](/img/node-management-image23.png)
 
@@ -232,6 +240,8 @@ keywords: [宝塔面板, 节点管理, 负载均衡, 主从复制, 高可用, �
 
 ![TCP 负载均衡配置](/img/node-management-image25.png)
 
+![网站初始化](/img/node-management-image28.png)
+
 ![负载均衡详细设置](/img/node-management-image26.png)
 
 ![节点配置完成](/img/node-management-image27.png)
@@ -240,27 +250,26 @@ keywords: [宝塔面板, 节点管理, 负载均衡, 主从复制, 高可用, �
 
 ### 1. 访问负载均衡器网站 yolokk.cn，初始化数据库（填写机器 D 数据库主节点信息）
 
-![网站初始化](/img/node-management-image28.png)
-
-### 2. 查看访问日志详情
+![日志详细信息](/img/node-management-image30.png)
 
 ![访问日志界面](/img/node-management-image29.png)
 
-![日志详细信息](/img/node-management-image30.png)
+![节点切换测试](/img/node-management-image32.png)
+
+
+### 2. 查看访问日志详情
 
 ![日志分析结果](/img/node-management-image31.png)
 
 ### 3. 停止一个节点测试访问切换
-
 日志查看到轮询：从节点 `192.168.77.11` 访问之后，后面访问请求都是节点 B `192.168.77.12`
-
-![节点切换测试](/img/node-management-image32.png)
 
 ![切换结果验证](/img/node-management-image33.png)
 
+![TCP 负载测试](/img/node-management-image34.png)
+
 ### 4. 测试访问 TCP 负载，启动一个 TCP 监听端口服务
 
-![TCP 负载测试](/img/node-management-image34.png)
 
 ![TCP 监听配置](/img/node-management-image35.png)
 
