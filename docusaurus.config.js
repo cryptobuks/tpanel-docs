@@ -7,7 +7,7 @@ const darkCodeTheme = themes.dracula;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: '宝塔面板产品文档',
+  title: '宝塔面板文档',
   tagline: '安全高效的服务器运维面板',
   url: 'https://docs.bt.cn',
   baseUrl: '/',
