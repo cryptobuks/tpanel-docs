@@ -13,19 +13,19 @@ description: 脚本库
 
 1. 登录宝塔面板。点击左侧导航栏的`计划任务`，进入计划任务列表页面。
     
-    ![导航栏-计划任务](/img/sidebar-task.png)
+    ![导航栏-计划任务](/img/lts-sidebar-task.png)
 
 2. 点击顶部导航栏的`脚本库`，进入脚本库页面。
    
-   ![脚本库](/img/library.png)
+   ![脚本库](/img/lts-library.png)
 
 3. 点击`创建脚本`，进入创建脚本页面。
    
-   ![创建脚本](/img/create-script.png)
+   ![创建脚本](/img/lts-create-script.png)
 
 4. 填写脚本信息，点击`提交`，即可创建脚本。
    
-   ![填写脚本信息](/img/create-script-info.png)
+   ![填写脚本信息](/img/lts-create-script-info.png)
 
 :::info[说明]
 - 当前仅支持Python和Shell脚本

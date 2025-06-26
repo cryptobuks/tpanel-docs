@@ -1,0 +1,8 @@
+{
+  "label": "备份还原",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "数据备份与还原管理"
+  }
+} 
