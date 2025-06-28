@@ -20,7 +20,7 @@ const LinuxVersionComparison = () => {
             <td>1399元/年</td>
           </tr>
           <tr>
-            <th rowSpan="9">基础功能</th>
+            <th rowSpan="10">基础功能</th>
             <td>网站管理</td>
             <td>√</td>
             <td>√</td>
