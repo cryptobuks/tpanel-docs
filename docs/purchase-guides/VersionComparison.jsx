@@ -20,7 +20,7 @@ const LinuxVersionComparison = () => {
             <td>1399元/年</td>
           </tr>
           <tr>
-            <th rowSpan="8">基础功能</th>
+            <th rowSpan="10">基础功能</th>
             <td>网站管理</td>
             <td>√</td>
             <td>√</td>
@@ -69,7 +69,19 @@ const LinuxVersionComparison = () => {
             <td>√</td>
           </tr>
           <tr>
-            <th rowSpan="10">专业功能</th>
+            <td>堡塔APP</td>
+            <td>√</td>
+            <td>√</td>
+            <td>√</td>
+          </tr>
+          <tr>
+            <td>堡塔网站加速</td>
+            <td>√</td>
+            <td>√</td>
+            <td>√</td>
+          </tr>
+          <tr>
+            <th rowSpan="9">专业功能</th>
             <td>宝塔系统加固</td>
             <td></td>
             <td>√</td>
@@ -124,13 +136,7 @@ const LinuxVersionComparison = () => {
             <td>√</td>
           </tr>
           <tr>
-            <td>堡塔APP</td>
-            <td></td>
-            <td>√</td>
-            <td>√</td>
-          </tr>
-          <tr>
-            <th rowSpan="12">增强功能</th>
+            <th rowSpan="11">增强功能</th>
             <td>企业级防篡改</td>
             <td></td>
             <td></td>
@@ -162,12 +168,6 @@ const LinuxVersionComparison = () => {
           </tr>
           <tr>
             <td>数据库运维工具</td>
-            <td></td>
-            <td></td>
-            <td>√</td>
-          </tr>
-          <tr>
-            <td>堡塔站点加速</td>
             <td></td>
             <td></td>
             <td>√</td>
