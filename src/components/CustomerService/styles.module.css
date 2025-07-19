@@ -1,0 +1,170 @@
+.customerServiceContainer {
+  position: fixed;
+  bottom: 40px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* 客服图标按钮 */
+.serviceIcon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #20a53a, #1d9434);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(32, 165, 58, 0.3);
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.serviceIcon:hover {
+  background: linear-gradient(135deg, #1d9434, #167429);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(32, 165, 58, 0.4);
+}
+
+/* 展开的客服区域 */
+.customerService {
+  background: white;
+  border-radius: 6px;
+  box-shadow: none;
+  overflow: visible;
+  border: none;
+  max-width: 120px;
+  position: relative;
+}
+
+.customerServiceContent {
+  min-width: 112px;
+}
+
+/* 关闭按钮 - 位于右上角外侧 */
+.closeButton {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #666;
+  color: white;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  line-height: 1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.closeButton:hover {
+  background: #555;
+  transform: scale(1.1);
+}
+
+/* 白色内容区域 */
+.customerServiceBody {
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.qrCodeSection {
+  text-align: center;
+}
+
+.qrCodeContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 9px;
+}
+
+.qrCodeImage {
+  width: 90px;
+  height: 90px;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.scanText {
+  color: #333;
+  font-size: 9px;
+  font-weight: 500;
+  text-align: center;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .customerServiceContainer {
+    bottom: 30px;
+    right: 15px;
+  }
+  
+  .serviceIcon {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .customerService {
+    max-width: 105px;
+  }
+  
+  .customerServiceContent {
+    min-width: 98px;
+  }
+  
+  .customerServiceBody {
+    padding: 9px;
+  }
+  
+  .qrCodeImage {
+    width: 75px;
+    height: 75px;
+  }
+  
+  .closeButton {
+    width: 15px;
+    height: 15px;
+    font-size: 10px;
+    top: -4px;
+    right: -4px;
+  }
+  
+  .scanText {
+    font-size: 8px;
+  }
+}
+
+/* 深色模式支持 */
+[data-theme='dark'] .customerService {
+  background: #1a202c;
+}
+
+[data-theme='dark'] .customerServiceBody {
+  background: #1a202c;
+}
+
+[data-theme='dark'] .scanText {
+  color: #e2e8f0;
+}
+
+[data-theme='dark'] .closeButton {
+  background: #4a5568;
+  color: #e2e8f0;
+}
+
+[data-theme='dark'] .closeButton:hover {
+  background: #2d3748;
+} 

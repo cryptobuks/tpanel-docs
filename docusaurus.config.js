@@ -105,20 +105,24 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: '学习资源',
+            title: '相关链接',
             items: [
               {
-                label: '产品简介',
-                to: '/',
+                label: '宝塔面板',
+                href: 'https://www.bt.cn/',
+              },
+              {
+                label: '堡塔多机管理',
+                href: 'https://www.bt.cn/new/product_pc.html',
               },
             ],
           },
           {
-            title: '联系我们',
+            title: '自助工具',
             items: [
               {
-                label: '在线客服',
-                href: 'https://www.bt.cn/new/wechat_customer',
+                label: '域名检测',
+                href: 'https://tool.dnspod.cn/',
               },
             ],
           },
@@ -126,8 +130,8 @@ const config = {
             title: '了解更多',
             items: [
               {
-                label: 'GitHub',
-                href: 'ttps://github.com/aaPanel/BaoTa',
+                label: 'bilibili',
+                href: 'https://space.bilibili.com/608082032?spm_id_from=333.1007.0.0',
               },
             ],
           },
