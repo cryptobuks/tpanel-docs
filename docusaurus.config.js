@@ -140,7 +140,23 @@ const config = {
       },
     }),
   plugins: [
-    'docusaurus-plugin-zooming'
+    'docusaurus-plugin-zooming',
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['en', 'zh'],
+        highlightSearchTermsOnTargetPage: true,
+        explicitSearchResultPath: true,
+        searchBarPosition: 'right',
+        docsRouteBasePath: ['/'],
+        docsDir: ['docs'],
+        indexDocs: true,
+        indexBlog: false,
+        indexPages: false,
+        ignoreFiles: [],
+      },
+    ],
   ],
   markdown: {
     mermaid: true,

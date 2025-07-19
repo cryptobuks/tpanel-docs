@@ -61,3 +61,126 @@ h3 {
 .theme-doc-markdown h3 {
   font-size: 1.2rem !important;
 }
+
+/* 本地搜索样式 - @easyops-cn/docusaurus-search-local */
+.searchBox {
+  margin-right: 1rem;
+}
+
+.searchBox input {
+  border-radius: 20px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  padding: 8px 16px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: var(--ifm-background-color);
+  color: var(--ifm-color-emphasis-900);
+}
+
+.searchBox input:focus {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 2px rgba(32, 165, 58, 0.2);
+  outline: none;
+}
+
+.searchBox input::placeholder {
+  color: var(--ifm-color-emphasis-600);
+}
+
+/* 搜索结果容器 */
+.searchResult {
+  border-radius: 8px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.searchResult:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.searchResult h3 {
+  color: var(--ifm-color-primary);
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.searchResult p {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* 搜索高亮样式 */
+.search-highlight {
+  background-color: rgba(32, 165, 58, 0.2);
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* 搜索框在导航栏中的位置调整 */
+.navbar__items--right {
+  display: flex;
+  align-items: center;
+}
+
+/* 响应式搜索框 */
+@media (max-width: 768px) {
+  .searchBox {
+    margin-right: 0.5rem;
+  }
+  
+  .searchBox input {
+    width: 120px;
+    font-size: 13px;
+  }
+}
+
+/* 搜索下拉菜单样式 */
+.searchBox .searchBoxInput {
+  border-radius: 20px !important;
+  border: 1px solid var(--ifm-color-emphasis-300) !important;
+  padding: 8px 16px !important;
+  font-size: 14px !important;
+  transition: all 0.3s ease !important;
+  background: var(--ifm-background-color) !important;
+  color: var(--ifm-color-emphasis-900) !important;
+}
+
+.searchBox .searchBoxInput:focus {
+  border-color: var(--ifm-color-primary) !important;
+  box-shadow: 0 0 0 2px rgba(32, 165, 58, 0.2) !important;
+  outline: none !important;
+}
+
+.searchBox .searchBoxInput::placeholder {
+  color: var(--ifm-color-emphasis-600) !important;
+}
+
+/* 搜索结果列表样式 */
+.searchBox .searchBoxResult {
+  border-radius: 8px !important;
+  border: 1px solid var(--ifm-color-emphasis-200) !important;
+  background: var(--ifm-background-color) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  margin-top: 4px !important;
+}
+
+.searchBox .searchBoxResult:hover {
+  border-color: var(--ifm-color-primary) !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15) !important;
+}
+
+.searchBox .searchBoxResult h3 {
+  color: var(--ifm-color-primary) !important;
+  font-size: 16px !important;
+  margin-bottom: 4px !important;
+}
+
+.searchBox .searchBoxResult p {
+  color: var(--ifm-color-emphasis-700) !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
