@@ -29,3 +29,35 @@
 .footer {
   background-color:#262834;
 }
+
+/* 调整标题大小 */
+h1 {
+  font-size: 2rem !important;
+  margin-top: 2rem !important;
+  margin-bottom: 1rem !important;
+}
+
+h2 {
+  font-size: 1.5rem !important;
+  margin-top: 1.5rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+h3 {
+  font-size: 1.25rem !important;
+  margin-top: 1.25rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* 在文档页面中进一步调整标题大小 */
+.theme-doc-markdown h1 {
+  font-size: 1.8rem !important;
+}
+
+.theme-doc-markdown h2 {
+  font-size: 1.4rem !important;
+}
+
+.theme-doc-markdown h3 {
+  font-size: 1.2rem !important;
+}
