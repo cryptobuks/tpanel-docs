@@ -120,11 +120,7 @@ h3 {
   font-weight: bold;
 }
 
-/* 搜索框在导航栏中的位置调整 */
-.navbar__items--right {
-  display: flex;
-  align-items: center;
-}
+
 
 /* 响应式搜索框 */
 @media (max-width: 768px) {
@@ -133,7 +129,6 @@ h3 {
   }
   
   .searchBox input {
-    width: 120px;
     font-size: 13px;
   }
 }

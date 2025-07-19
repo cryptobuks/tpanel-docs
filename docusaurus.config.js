@@ -83,6 +83,10 @@ const config = {
             label: '文档',
           },
           {
+            type: 'search',
+            position: 'right',
+          },
+          {
             type: 'docsVersionDropdown',
             position: 'right',
             dropdownActiveClassDisabled: true,
@@ -148,7 +152,7 @@ const config = {
         language: ['en', 'zh'],
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
-        searchBarPosition: 'right',
+        searchBarPosition: 'left',
         docsRouteBasePath: ['/'],
         docsDir: ['docs'],
         indexDocs: true,
