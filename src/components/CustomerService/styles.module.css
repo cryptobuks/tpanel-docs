@@ -1,6 +1,6 @@
 .customerServiceContainer {
   position: fixed;
-  bottom: 40px;
+  bottom: 100px;
   right: 20px;
   z-index: 1000;
   display: flex;
@@ -19,7 +19,7 @@
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(32, 165, 58, 0.3);
+  box-shadow: none;
   transition: all 0.3s ease;
   color: white;
 }
@@ -27,7 +27,6 @@
 .serviceIcon:hover {
   background: linear-gradient(135deg, #1d9434, #167429);
   transform: scale(1.05);
-  box-shadow: 0 6px 16px rgba(32, 165, 58, 0.4);
 }
 
 /* 展开的客服区域 */
@@ -36,7 +35,6 @@
   border-radius: 6px;
   box-shadow: none;
   overflow: visible;
-  border: none;
   max-width: 120px;
   position: relative;
 }
@@ -63,7 +61,7 @@
   border-radius: 50%;
   transition: all 0.3s ease;
   line-height: 1;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  box-shadow: none;
 }
 
 .closeButton:hover {
@@ -108,8 +106,8 @@
 /* 响应式设计 */
 @media (max-width: 768px) {
   .customerServiceContainer {
-    bottom: 30px;
-    right: 15px;
+    bottom: 80px;
+    right: 20px;
   }
   
   .serviceIcon {

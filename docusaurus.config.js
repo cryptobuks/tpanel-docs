@@ -131,7 +131,15 @@ const config = {
             items: [
               {
                 label: 'bilibili',
-                href: 'https://space.bilibili.com/608082032?spm_id_from=333.1007.0.0',
+                href: 'https://space.bilibili.com/608082032',
+              },
+              {
+                label: '抖音',
+                href: 'https://www.douyin.com/user/MS4wLjABAAAA5vMnnyu_8jOfDapQGRMyeXRpMQnAD3NBRFiFDZWY4voyuXpnNoFM9nZ3dlB_DqKt',
+              },
+              {
+                label: '微信视频号',
+                href: 'https://www.bt.cn/static/new/images/wx-video.png',
               },
             ],
           },
