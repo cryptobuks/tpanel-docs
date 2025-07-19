@@ -157,7 +157,14 @@ const config = {
         ignoreFiles: [],
       },
     ],
+    [
+      '@docusaurus/plugin-google-gtag',
+      {
+        trackingID: 'G-XHLYG3FPPY',
+      },
+    ],
   ],
+
   markdown: {
     mermaid: true,
   },
