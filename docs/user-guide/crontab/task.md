@@ -11,11 +11,11 @@ description: 计划任务
 
 1. 登录宝塔面板。点击左侧导航栏的`计划任务`，进入计划任务列表页面。
     
-    ![导航栏-计划任务](/img/sidebar-task.png)
+    ![导航栏-计划任务](/img/lts-sidebar-task.png)
 
 2. 点击`添加任务`，进入添加计划任务页面。
     
-    ![添加计划任务](/img/add-task.png)
+    ![添加计划任务](/img/lts-add-task.png)
 
 3. 填写计划任务信息，点击`提交`即可创建计划任务。
    
