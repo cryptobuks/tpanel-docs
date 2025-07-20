@@ -121,8 +121,16 @@ const config = {
             title: '自助工具',
             items: [
               {
-                label: '域名检测',
+                label: '网站测速',
+                href: 'https://www.boce.com/',
+              },
+              {
+                label: 'DNSPod 域名检测',
                 href: 'https://tool.dnspod.cn/',
+              },
+              {
+                label: '阿里云域名检测',
+                href: 'https://boce.aliyun.com/home',
               },
             ],
           },
