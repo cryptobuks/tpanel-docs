@@ -101,5 +101,4 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/installSta
 Linux面板9.0稳定版（长期支持版），预计7.24首发  
 - 提供3年官方技术支持  
 - 追求安全和稳定性  
-- 每年7.24发布
-
+- 每年7.24发布 
