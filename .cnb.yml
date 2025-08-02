@@ -41,3 +41,7 @@ main:
             - https://cnb.cool/btpanel/secret/-/blob/main/edgeonepage.yml
           image: tencentcom/deploy-eopages:latest
           script: edgeone pages deploy ./build -n bt-docs -t $EO_SECRET
+        - name: build knowledge base
+          image: cnbcool/knowledge-base
+          settings:
+            include: "**/**.md"
