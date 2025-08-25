@@ -56,6 +56,11 @@ const config = {
               path: '/10.0/',
               banner: 'none',
             },
+            'domain': {
+              label: '域名注册',
+              path: '/domain/',
+              banner: 'none',
+            },
           },
         },
         blog: false,
