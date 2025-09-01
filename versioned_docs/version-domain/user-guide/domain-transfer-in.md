@@ -97,8 +97,9 @@ description: 域名转入指南 - 将域名从其他注册商转入到堡塔域�
 2. 原注册商不支持快速转出场景下，通常 5-7 个工作日内完成转入流程
 :::tip
 目前国内大部分注册商均支持快速转出，建议您在转入后咨询原注册商客服进行确认，以便尽快完成转入，以下为部分厂商参考：
-- [阿里云域名快速转出](https://help.aliyun.com/zh/dws/user-guide/transfer-a-domain-name-from-alibaba-cloud-to-another-registrar#0c7b0c9e9fahi)
+- 阿里云：[域名快速转出](https://help.aliyun.com/zh/dws/user-guide/transfer-a-domain-name-from-alibaba-cloud-to-another-registrar#0c7b0c9e9fahi)
 - 腾讯云：在提交转入申请后半小时后回到腾讯云控制台，找到**域名转移-域名转出**，点击**申请快速转出**。
+- 其他厂商：请联系原注册商客服确认。
 :::
 
 ## 转入状态说明
