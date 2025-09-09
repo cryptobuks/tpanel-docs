@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 description: 域名备案指南 - 完整的域名备案流程和注意事项
 ---
 
