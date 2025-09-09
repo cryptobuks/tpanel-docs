@@ -3,7 +3,7 @@ sidebar_position: 5
 description: 域名系统安全扩展（DNSSEC）配置 - 如何为域名配置DNSSEC以提高DNS安全性
 ---
 
-# 域名系统安全扩展（DNSSEC）配置
+# DNSSEC 配置
 
 ## 操作场景
 
