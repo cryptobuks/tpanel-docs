@@ -15,7 +15,6 @@ description: 域名系统安全扩展（DNSSEC）配置 - 如何为域名配置D
 - 宝塔作为域名注册商，只能添加DS记录到域名的注册信息中
 - 实际的DNSSEC签名需要由DNS服务商（如CloudFlare、阿里云DNS等）提供
 - 配置DNSSEC需要DNS服务商和注册商双方配合完成
-- **宝塔暂不支持用户自助配置DS记录，需要联系客服协助完成**
 :::
 
 ## 前提条件
@@ -112,25 +111,47 @@ flowchart TB
 2371 13 2 9388FDC839A35EA747E37A2B8A9D76BE2E56D0275F1A01F000148A916167B45B
 ```
 
-### 步骤3：联系宝塔客服添加DS记录
+### 步骤3：在堡塔域名管理控制台添加 DS 记录
+1. 登录[堡塔域名管理控制台](https://www.bt.cn/domain/dashboard)
+2. 进入“域名列表”页面，找到需要配置DNSSEC的域名
+3. 选择“管理”进入域名详情
+![域名列表页面](/img/dnssec-domain-list.png)
+4. 切换到**域名安全**选项卡，点击 **管理 DNSSEC**
+![DNSSEC 配置页面](/img/dnssec-config-page.png)
+5. 点击“添加DS记录”
+![添加DS记录](/img/dnssec-add-ds.png)
+   :::info 说明
+   - 如果您域名之前在其他注册商配置过DNSSEC，可点击“同步DS记录”尝试获取现有DS记录
+   :::
 
-由于DNSSEC配置涉及域名安全性，宝塔暂不支持用户自助配置DS记录。请按照以下步骤联系客服：
+6. 填写从DNS服务商获取的DS记录信息：
 
-1. 准备好从DNS服务商获取的DS记录信息：
-   - Key Tag：`2371`
-   - Algorithm：`13`
-   - Digest Type：`2`
-   - Digest：`9388FDC839A35EA747E37A2B8A9D76BE2E56D0275F1A01F000148A916167B45B`
+   - **Key Tag**：密钥标签（数字）
+   - **Algorithm**：加密算法
+   - **Digest Type**：摘要类型  
+   - **Digest**：摘要值（十六进制字符串）
+   ![填写DS记录信息](/img/dnssec-ds-info.png)
 
-2. 联系宝塔客服：
-   - **微信客服**：访问 https://www.bt.cn/new/wechat_customer
+   :::info 算法和摘要类型说明
+   **Algorithm（算法）支持的值：**
+   - `5`：RSASHA1
+   - `7`：RSASHA1-NSEC3-SHA1
+   - `8`：RSASHA256
+   - `10`：RSASHA512
+   - `12`：ECC-GOST
+   - `13`：ECDSAP256SHA256
+   - `14`：ECDSAP384SHA384
+   - `15`：ED25519
+   - `16`：ED448
 
-3. 向客服提供以下信息：
-   - 需要配置DNSSEC的域名
-   - 完整的DS记录信息（Key Tag、Algorithm、Digest Type、Digest）
-   - 您的宝塔账号信息
-
-4. 等待客服完成DS记录配置
+   **Digest Type（摘要类型）支持的值：**
+   - `1`：SHA1
+   - `2`：SHA256
+   - `3`：GOST
+   - `4`：SHA384
+   :::
+7. 保存配置并确认无误
+![DS记录添加成功](/img/dnssec-ds-added.png)
 
 ### 步骤4：验证DNSSEC配置
 
@@ -149,6 +170,30 @@ dig DS example.com
 dig +dnssec example.com
 ```
 
+预期输出：
+```bash
+root@VM-8-5-debian:~# dig DS dnstest.icu @8.8.8.8
+
+; <<>> DiG 9.20.11-4-Debian <<>> DS dnstest.icu @8.8.8.8
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63846
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;dnstest.icu.                   IN      DS
+
+;; ANSWER SECTION:
+dnstest.icu.            3600    IN      DS      2371 13 2 9388FDC839A35EA747E37A2B8A9D76BE2E56D0275F1A01F000148A91 6167B45B
+
+;; Query time: 7 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Sat Sep 13 11:18:59 CST 2025
+;; MSG SIZE  rcvd: 88
+```
+
 #### 验证结果说明
 - **成功**：显示验证通过，DNSSEC配置正确
 - **失败**：显示错误信息，需要检查配置
@@ -165,9 +210,10 @@ A：可能的原因和解决方案：
 ### Q：如何删除DNSSEC配置？
 
 A：删除步骤：
-1. 联系宝塔客服申请删除DS记录
-2. 在DNS服务商处关闭DNSSEC签名
-3. 等待DNS传播完成
+1. 登陆堡塔域名管理控制台，进入域名详情-域名安全-管理 DNSSEC 页面
+2. 删除已添加的DS记录
+3. 在DNS服务商处关闭DNSSEC签名
+4. 等待DNS传播完成
 
 ### Q：更换DNS服务商后需要重新配置DNSSEC吗？
 
