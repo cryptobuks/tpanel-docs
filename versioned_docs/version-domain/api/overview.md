@@ -21,6 +21,7 @@ https://dmp.bt.cn/
 :::
 
 ## API签名认证
+API 密钥可前往[堡塔域名管理后台](https://www.bt.cn/domain/domain-security) - "域名安全" 页面获取。
 
 ### 签名计算步骤
 
