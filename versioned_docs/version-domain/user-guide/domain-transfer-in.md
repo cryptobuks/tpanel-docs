@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 5
 description: 域名转入指南 - 将域名从其他注册商转入到堡塔域名服务
 ---
 
