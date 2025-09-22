@@ -1,0 +1,8 @@
+{
+  "label": "DNS管理",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "宝塔面板DNS管理相关API接口文档，包括域名管理和解析记录管理。"
+  }
+}

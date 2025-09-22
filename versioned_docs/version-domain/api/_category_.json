@@ -1,0 +1,10 @@
+{
+  "label": "API文档",
+  "position": 10,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "域名服务API接口文档，支持签名认证和域名管理功能"
+  }
+}
