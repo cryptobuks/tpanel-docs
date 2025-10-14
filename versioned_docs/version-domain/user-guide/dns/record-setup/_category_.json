@@ -1,0 +1,10 @@
+{
+  "label": "设置解析记录",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "设置各种类型的DNS解析记录，包括A记录、CNAME记录、MX记录等的详细操作指南"
+  }
+}

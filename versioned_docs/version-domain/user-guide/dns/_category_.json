@@ -1,0 +1,10 @@
+{
+  "label": "域名解析",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "DNS解析管理功能使用指南，包括DNS记录管理、解析设置等操作说明"
+  }
+}
