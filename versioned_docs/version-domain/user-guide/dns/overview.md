@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 description: 域名解析管理概览 - 了解DNS解析的基本概念和管理功能
+slug: /user-guide/dns/
 ---
 
 # 概览
