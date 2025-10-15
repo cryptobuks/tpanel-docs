@@ -75,11 +75,10 @@ ssh 终端输入 `mysql -uroot -p[复制的密码]` 这样进入数据库
 use mysql;
 update user set host='%' where user='root' \g;
 FLUSH PRIVILEGES;
+select user,host from user \g;
 ```
 
-# 验证是否正常
-
-`select user,host from user \g;`  
+*** 验证是否正常***
 ![验证远程连接图](/img/92796e52-0a26-4842-90ca-9a55c78dd283.png)
 
 ---
