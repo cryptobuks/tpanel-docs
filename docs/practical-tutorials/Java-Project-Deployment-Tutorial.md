@@ -6,6 +6,7 @@ keywords: [宝塔面板, MySQL, Java, 数据库, Tomcat, JDK, 部署]
 ---
 
 
+#宝塔面板Java项目部署教程
 本文介绍宝塔的 Java 项目，如何通过宝塔面板进行快速部署，以及两者之间部署有何需要注意的地方。
 
 # 环境准备
@@ -75,11 +76,10 @@ ssh 终端输入 `mysql -uroot -p[复制的密码]` 这样进入数据库
 use mysql;
 update user set host='%' where user='root' \g;
 FLUSH PRIVILEGES;
+select user,host from user \g;
 ```
 
-# 验证是否正常
-
-`select user,host from user \g;`  
+*** 验证是否正常***
 ![验证远程连接图](/img/92796e52-0a26-4842-90ca-9a55c78dd283.png)
 
 ---
@@ -130,8 +130,7 @@ Spring Boot 的部署过程跟 Tomcat 部署过程很相似，只不过不需要
 ![部署完成图](/img/93ad9c16-eef4-4e0e-b690-77cf6e864ef0.png)
 
 正常部署成功会出现端口  
-使用 ip:8080 访问看看  
-![访问SpringBoot图](/img/59c577e5-17c0-44bc-99ae-11c43394744e.png)
+使用 ip:8080 访问看是否正常，如正常，配置80端口访问
 
 **配置 80 端口访问**  
 ![配置80端口图](/img/4a3b3c04-f68e-4df7-9da0-6dd6dcf4cfd1.png)
