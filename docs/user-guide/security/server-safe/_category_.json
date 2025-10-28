@@ -1,0 +1,8 @@
+{
+  "label": "服务器安全",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "服务器安全配置和管理"
+  }
+}
