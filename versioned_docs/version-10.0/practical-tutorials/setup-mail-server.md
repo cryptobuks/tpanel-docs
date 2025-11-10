@@ -1,6 +1,6 @@
 ---
 sidebar_position: 5
-description: 使用宝塔面板搭建邮局服务教程
+description: 使用宝塔面板搭建邮局服务
 ---
 
 # 使用宝塔面板搭建邮局服务
