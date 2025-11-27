@@ -23,7 +23,6 @@ description: 安装面板
     ```bash
     if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/install_panel.sh;else wget -O install_panel.sh https://download.bt.cn/install/install_panel.sh;fi;bash install_panel.sh ed8484bec
     ```
-    - 正式版：推荐技术爱好者使用，每月都会更新新功能
     :::
     ![](/img/20241008113240.png)
 
