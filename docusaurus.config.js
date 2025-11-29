@@ -170,6 +170,56 @@ const config = {
     }),
   plugins: [
     'docusaurus-plugin-zooming',
+    // 正式版站点地图
+    [
+      '@docusaurus/plugin-sitemap',
+      /** @type {import('@docusaurus/plugin-sitemap').Options} */
+      ({
+        id: 'sitemap-latest',
+        changefreq: 'weekly',
+        priority: 0.8,
+        filename: 'sitemap-latest.xml',
+        createSitemapItems: async (params) => {
+          const { defaultCreateSitemapItems, ...rest } = params;
+          const items = await defaultCreateSitemapItems(rest);
+          return items.filter((item) => 
+            !item.url.includes('/10.0/') && !item.url.includes('/domain/')
+          );
+        },
+      }),
+    ],
+    // 10.0 稳定版站点地图
+    [
+      '@docusaurus/plugin-sitemap',
+      /** @type {import('@docusaurus/plugin-sitemap').Options} */
+      ({
+        id: 'sitemap-10',
+        changefreq: 'monthly',
+        priority: 0.7,
+        filename: 'sitemap-10.0.xml',
+        createSitemapItems: async (params) => {
+          const { defaultCreateSitemapItems, ...rest } = params;
+          const items = await defaultCreateSitemapItems(rest);
+          return items.filter((item) => item.url.includes('/10.0/'));
+        },
+      }),
+    ],
+    // 域名版站点地图
+    [
+      '@docusaurus/plugin-sitemap',
+      /** @type {import('@docusaurus/plugin-sitemap').Options} */
+      ({
+        id: 'sitemap-domain',
+        changefreq: 'weekly',
+        priority: 0.6,
+        filename: 'sitemap-domain.xml',
+        createSitemapItems: async (params) => {
+          const { defaultCreateSitemapItems, ...rest } = params;
+          const items = await defaultCreateSitemapItems(rest);
+          return items.filter((item) => item.url.includes('/domain/'));
+        },
+      }),
+    ],
     [
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
