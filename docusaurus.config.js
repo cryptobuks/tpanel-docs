@@ -88,6 +88,11 @@ const config = {
             label: '文档',
           },
           {
+            label: '官网',
+            position: 'left',
+            href: 'https://www.bt.cn/',
+          },
+          {
             type: 'search',
             position: 'right',
           },
