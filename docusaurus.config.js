@@ -82,12 +82,6 @@ const config = {
         },
         items: [
           {
-            type: 'doc',
-            docId: 'introduction',
-            position: 'left',
-            label: '文档',
-          },
-          {
             label: '官网',
             position: 'left',
             href: 'https://www.bt.cn/',
