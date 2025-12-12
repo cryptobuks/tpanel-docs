@@ -1,0 +1,8 @@
+{
+  "label": "容器编排",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "description": "Docker 容器编排相关功能"
+  }
+}
