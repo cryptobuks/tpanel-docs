@@ -41,34 +41,28 @@ keywords: [宝塔面板, Windows, Java, SpringBoot, JDK, 部署, renren-fast]
 导入项目官方提供的 SQL 文件，确认表都建立完成后，返回 Java 项目页面创建项目。
 
 ![导入SQL文件](/img/practical-tutorials/java-deploy-02.png)
+![创建项目](/img/practical-tutorials/java-deploy-03.png)
 
 ### 创建 Java 项目
 
-在宝塔面板中创建 Java 项目，配置相关参数。
-
-![创建项目](/img/practical-tutorials/java-deploy-03.png)
-
-### 查看项目日志
-
-创建项目后，查看项目日志确认启动成功。
+在宝塔面板中创建 Java 项目，配置相关参数。创建项目后，查看项目日志确认启动成功。
 
 ![项目日志](/img/practical-tutorials/java-deploy-04.png)
 
 ![启动成功](/img/practical-tutorials/java-deploy-05.png)
 
+![关联前端资源](/img/practical-tutorials/java-deploy-06.png)
 ### 配置前端资源
 
 在创建项目时，已设置关联前端资源，无需单独配置反向代理。
-
-![关联前端资源](/img/practical-tutorials/java-deploy-06.png)
+![访问测试](/img/practical-tutorials/java-deploy-07.png)
 
 ### 访问测试
 
 由于是本地测试，通过修改 hosts 文件访问测试站点。人人开源默认账号密码为 `admin`，`admin`。
 
-![访问测试](/img/practical-tutorials/java-deploy-07.png)
-
 ![登录界面](/img/practical-tutorials/java-deploy-08.png)
+![项目路径](/img/practical-tutorials/java-deploy-09.png)
 
 ## Java 部署核心功能解析
 
@@ -77,8 +71,6 @@ keywords: [宝塔面板, Windows, Java, SpringBoot, JDK, 部署, renren-fast]
 **功能解析**：
 
 核心指向 Java 项目可执行 JAR 包在服务器上的实际存储路径（也是项目运行的基础目录）。
-
-![项目路径](/img/practical-tutorials/java-deploy-09.png)
 
 ### 二、项目 JDK
 
