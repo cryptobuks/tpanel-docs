@@ -24,7 +24,7 @@ description: clamAV反病毒检测工具
 > 
 > CPU 要求：1 CPU，2.0 Ghz+ 
 > 
-> 内存要求：2 GiB+ 
+> 内存要求：3 GiB+ 
 > 
 > 服务器架构：至少 5GiB 可用磁盘空间
 
