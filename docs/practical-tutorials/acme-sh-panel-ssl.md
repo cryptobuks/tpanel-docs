@@ -55,11 +55,11 @@ acme.sh --set-default-ca --server letsencrypt
 2. 在终端中执行以下命令，使用 acme.sh 申请 IP 证书，请将 `YOUR_IP_ADDRESS` 替换为您的服务器公网 IP 地址：
 
 ```bash
-acme.sh --issue --cert-profile shortlived  -d YOUR_IP_ADDRESS --webroot /www/wwwroot/YOUR_IP_ADDRESS/
+acme.sh --issue --cert-profile shortlived --days 3 -d YOUR_IP_ADDRESS --webroot /www/wwwroot/YOUR_IP_ADDRESS/
 ```
 例如：
 ```bash
-acme.sh --issue --cert-profile shortlived  -d 114.132.47.153 --webroot /www/wwwroot/114.132.47.153/
+acme.sh --issue --cert-profile shortlived --days 3 -d 114.132.47.153 --webroot /www/wwwroot/114.132.47.153/
 ```
 ![申请 IP 证书](/img/practical-tutorials/acme-sh-panel-ssl/issue-ip-cert.png)
 
