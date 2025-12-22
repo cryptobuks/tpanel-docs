@@ -40,7 +40,6 @@ tags: [MySQL, 数据库, 接管, 迁移]
 
 :::warning 密码错误
 若不知道 Root 密码，可通过以下方式重置：
-- 参考 [MySQL Root 密码修改](/user-guide/database/mysql/root-paas-change) 教程
 - 停止 MySQL 服务后以安全模式启动进行重置
 :::
 
