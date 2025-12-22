@@ -1,5 +1,5 @@
 ---
-sidebar_position: 10
+sidebar_position: 11
 description: 宝塔面板命令行工具使用指南，通过 bt 命令快速管理面板
 tags: [命令行, bt命令, 面板管理]
 ---
