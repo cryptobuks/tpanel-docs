@@ -100,9 +100,56 @@ description: clamAV反病毒检测工具
 | Spyware        | 间谍软件，用于监视用户活动并发送给攻击者的恶意软件。         |
 
 
-### 3.5 故障排查
-1. 如果 clamav 服务无法启动，请执行以下指令，并检查相关日志
+## 四、故障排查
+### 1.服务启动没有反应
+
+请执行以下指令，并检查相关日志，等待执行成功，再检查服务是否正常启动
 ```shell
 bash /www/server/panel/plugin/bt_clamav/install.sh install
 ```
-等待执行成功，再检查服务是否正常启动
+
+
+### 2.提示"未检测到ClamAV服务，请先安装ClamAV"
+> 若上面方法，执行后依旧无法启动服务，则需要手动安装ClamAV服务
+
+①edHat / CentOS
+```shell
+# 1、安装 epel 源
+yum install -y epel-release
+
+# 2、安装 ClamAV
+yum install clamav clamd clamav-update -y
+
+# 3、启动 ClamAV 服务
+freshclam
+systemctl start clamd@scan.service
+systemctl start clamav-freshclam.service
+
+# 4、开机自启动
+systemctl enable clamd@scan.service
+systemctl enable clamav-freshclam.service
+
+# 5、查看 ClamAV 服务状态
+systemctl status clamd@scan.service
+systemctl status clamav-freshclam.service
+```
+
+
+②Ubuntu / Debian
+```shell
+# 1、安装 ClamAV
+sudo apt install clamav clamav-daemon -y
+
+# 2、启动 ClamAV 服务
+freshclam
+sudo systemctl start clamav-daemon
+sudo systemctl start clamav-freshclam.service
+
+# 3、开机自启动
+sudo systemctl enable clamav-daemon
+sudo systemctl enable clamav-freshclam.service
+
+# 4、查看 ClamAV 服务状态
+sudo systemctl status clamav-daemon
+sudo systemctl status clamav-freshclam.service
+```
