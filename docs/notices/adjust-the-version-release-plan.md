@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 description: 关于宝塔面板调整版本发布计划的公告
 tags: [版本发布, 稳定版, LTS]
 ---
