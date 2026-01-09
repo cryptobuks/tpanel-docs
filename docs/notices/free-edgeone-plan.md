@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 description: 宝塔联合腾讯云 EdgeOne 推出免费套餐活动，免费领取全球 CDN 加速和 DDoS 防护
 tags: [EdgeOne, CDN, 安全防护, 免费套餐]
 ---
