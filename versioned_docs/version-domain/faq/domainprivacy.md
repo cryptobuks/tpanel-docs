@@ -9,7 +9,7 @@ description: 域名隐私保护相关
 ## .cn 域名是否支持隐私保护？
 
 :::info
-根据 CNNIC 的相关决定，`.cn` 的域名隐私保护服务已开始收费，如您有需要，请联系客服。
+根据 CNNIC 的相关决定，`.cn` 的域名隐私保护服务已开始收费，如您有需要，请参考[开启CNNIC域名隐私保护服务](../user-guide/cnnic-privacy-protection.md)
 :::  
 
 ## 宝塔注册的域名是否支持域名隐私保护？
