@@ -118,10 +118,10 @@ description: 域名转出 - 将域名从宝塔转移到其他注册商
 3. 在弹出的确认窗口中，点击"确定"按钮完成快速转出操作
 ![确认快速转出](/img/domain/confirm-quick-transfer-out.png)
 
-:::tip 提示
-如下图所示，快速转出成功后域名将立即转入新注册商，但仍需等待目标注册商完成入库操作，具体时间请咨询目标注册商。
-![快速转出成功](/img/domain/quick-transfer-out-success.png)
-:::
+   :::tip 提示
+   如下图所示，快速转出成功后域名将立即转入新注册商，但仍需等待目标注册商完成入库操作，具体时间请咨询目标注册商。
+   ![快速转出成功](/img/domain/quick-transfer-out-success.png)
+   :::
 
 ## 联系客服
 
