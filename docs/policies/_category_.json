@@ -1,0 +1,10 @@
+{
+  "label": "政策与规范",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "政策与规范相关文档"
+  }
+}
