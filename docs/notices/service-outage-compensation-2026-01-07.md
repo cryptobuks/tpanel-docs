@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 description: 关于2026年1月7日官网云端服务异常的说明与补偿公告
 tags: [公告, 服务异常, 补偿方案]
 ---
