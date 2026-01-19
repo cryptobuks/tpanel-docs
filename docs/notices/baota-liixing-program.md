@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 description: 宝塔砺行计划正式上线！面向在校学生的实践支持计划，助力学生在真实环境中学习服务器运维技术
 tags: [学生计划, 专业版授权, 实践支持, 砺行计划]
 ---

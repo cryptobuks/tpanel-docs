@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 description: 宝塔「砺行计划」申请入口调整及续期说明
 tags: [砺行计划, 学生计划, 申请流程]
 ---
