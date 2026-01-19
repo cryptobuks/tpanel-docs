@@ -22,9 +22,13 @@ ESA（Edge Security Acceleration）是阿里云推出的 **CDN + 安全一体化
 
 ## 领取方式
 
-### 第一步:通过宝塔面板领取免费站点额度
+### 第一步:安装并打开阿里云 ESA 插件
 
-在宝塔面板中安装 **阿里云 ESA 插件**,进入插件后即可看到 **免费站点领取入口**。
+1. 在宝塔面板软件商店中安装 **阿里云 ESA 插件**。
+
+![安装阿里云 ESA 插件](/img/notices/free-aliyun-esa-plan/install-plugin.png)
+
+2. 进入插件后即可看到 **免费站点领取入口**。
 
 ![免费站点领取入口](/img/notices/free-aliyun-esa-plan/free-entrance.png)
 
@@ -37,7 +41,7 @@ ESA（Edge Security Acceleration）是阿里云推出的 **CDN + 安全一体化
 - 通过宝塔面板,可 **额外领取 2 个免费站点额度**
 :::
 
-::: warning 注意
+:::warning 注意
 - 提交申请后,资格将在 **2 个工作日内自动发放，请耐心等待**。
 - 每个阿里云用户仅限领取一次,请勿重复提交申请。
 :::
