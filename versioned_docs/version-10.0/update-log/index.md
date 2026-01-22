@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1
-description: Linux面板更新日志
+description: Linux（LTS稳定版）面板更新日志
 ---
-# Linux面板更新日志
+# Linux面板（LTS稳定版）更新日志
 宝塔面板更新日志，包括新版本发布、功能更新、BUG修复等。
 
 ## Linux面板10.0.0（LTS 公测版）
