@@ -34,8 +34,8 @@ main:
             cd build
             rm -rf .git
             git init
-            git config --global user.name "CI Bot"
-            git config --global user.email "ci-bot@bt.cn"
+            git config --global user.name "$CNB_TOKEN_USERNAME"
+            git config --global user.email "NTJtoXLfly46L9TfTzsDjF+yolokk@noreply.cnb.cool"
             git remote add origin https://$CNB_TOKEN_USERNAME:$CNB_TOKEN@cnb.cool/btpanel/docs.git
             git add -A
             git commit -m "chore: 自动部署构建 [skip ci]"
