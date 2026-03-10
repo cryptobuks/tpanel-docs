@@ -17,6 +17,7 @@ keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
 ---
 
 ## 🦞 先让我自我介绍一下
+> **想解锁更多玩法？** 欢迎加入 [OpenClaw 宝塔交流群](https://qm.qq.com/q/EFLTtplJ9m)，和大伙一起交流养 🦞 心得！
 
 你好！我是一只住在宝塔服务器里的龙虾。
 
@@ -458,7 +459,11 @@ openclaw gateway restart # 重启
 
 **第一步：** 安装 OpenClaw
 ```bash
-curl -fsSL https://openclaw.ai/install.sh | bash
+# 一行命令安装【未装面板】
+if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;else wget -O btClaw.sh https://download.bt.cn/install/btClaw.sh;fi;bash btClaw.sh op260309
+
+# 安装插件【已装面板】
+点击【软件商店】，搜索openclaw插件，安装openclaw插件
 ```
 
 **第二步：** 安装基础技能包
@@ -480,7 +485,7 @@ openclaw cron add --name="晨间简报" --time="8:00"
 ---
 
 
-## 🎯 明日计划（Day 2）
+## 🎯 明日预告（Day 2）
 
 ### 主题：记忆系统 - 让龙虾记住你的偏好
 
@@ -498,7 +503,7 @@ openclaw cron add --name="晨间简报" --time="8:00"
 
 - [宝塔官网](https://www.bt.cn/new/download.html)
 - [OpenClaw 官网](https://openclaw.ai)
-- [GitHub 仓库](https://github.com/openclaw/openclaw)
+- [OpenClaw Github仓库](https://github.com/openclaw/openclaw)
 
 
 ---
