@@ -1,4 +1,11 @@
-# 堡塔龙虾养成计划 Day 2
+---
+# Day 2：给龙虾注入灵魂，是一种什么体验？
+sidebar_label: Day 2：给🦞注入灵魂
+sidebar_position: 2
+description: OpenClaw 安装与初体验记录
+keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+---
+# Day 2：给龙虾注入灵魂，是一种什么体验？
 
 ## 给龙虾注入灵魂，是一种什么体验？
 
