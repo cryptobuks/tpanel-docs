@@ -5,11 +5,28 @@ description: OpenClaw 相关教程合集，包括 Docker 应用使用、模型�
 
 # OpenClaw 教程合集
 
-OpenClaw 是宝塔面板推出的 AI 助手应用，支持 Docker 一键部署，并可灵活接入 QQ、飞书、企业微信等即时通讯工具。以下是全部相关教程汇总。
+OpenClaw 是宝塔面板推出的 AI 助手应用，支持 Docker 一键部署，并可灵活接入 QQ、飞书、企业微信等即时通讯工具。以下是全部相关教程汇总，帮助你快速上手从部署到落地的全流程。
 
-| 教程名称 | 简介 | 链接 |
-|---------|------|------|
-| OpenClaw Docker 应用使用教程 | OpenClaw Docker 应用的安装、使用方法及常见问题解决方案 | [查看教程](https://docs.bt.cn/practical-tutorials/openclaw-docker-usage) |
-| OpenClaw 配置自定义模型供应商 | 在 OpenClaw 中接入自定义 AI 模型供应商 | [查看教程](https://mp.weixin.qq.com/s/KG-tLyVbJpVWjpELMnXS9w) |
-| OpenClaw 配置 QQ 和飞书机器人 | 配置 QQ 机器人与飞书机器人，实现群聊 AI 对话 | [查看教程](https://docs.bt.cn/practical-tutorials/openclaw-qq-feishu-bot) |
-| OpenClaw 配置企业微信 | 将 OpenClaw 接入企业微信，实现企业内部 AI 助手 | [查看教程](https://mp.weixin.qq.com/s/5rxeY1SgyCCwqbXTHo5Vtg) |
+## 快速养虾
+> 新服务器从部署到接入，把 AI 服务器变成一件简单的事
+[前往官网了解](https://www.bt.cn/new/openclaw.html)
+
+## 前置准备
+使用 OpenClaw 需先安装 Docker 环境，安装步骤如下：
+1. 登录宝塔面板，点击左侧 **软件商店**
+2. 搜索 **OpenClaw** 
+3. 安装完成后，在 Docker 应用内搜索 **OpenClaw**（若未找到，点击右上角 **「更新软件列表/支付状态」** 刷新）
+
+## 核心教程汇总
+
+| 教程名称 | 核心简介 | 操作链接 |
+| :--- | :--- | :--- |
+| OpenClaw Docker 应用使用教程 | 涵盖应用安装、启动停止、日志查看、端口配置、常见问题排查 | [查看完整教程](https://docs.bt.cn/practical-tutorials/openclaw-docker-usage) |
+| OpenClaw 配置自定义模型供应商 | 替换默认模型，接入 Kimi、OpenAI 等自定义 AI 模型供应商（支持网页端/配置文件两种方式） | [查看完整教程](https://mp.weixin.qq.com/s/KG-tLyVbJpVWjpELMnXS9w) |
+| OpenClaw 配置 QQ 和飞书机器人 | 分步配置 QQ/飞书机器人，实现群聊问答、自动化操作 | [查看完整教程](https://docs.bt.cn/practical-tutorials/openclaw-qq-feishu-bot) |
+| OpenClaw 配置企业微信机器人 | 接入企业微信/钉钉渠道，满足团队内部 AI 协作需求（需插件 v1.2.0+） | [查看完整教程](https://mp.weixin.qq.com/s/5rxeY1SgyCCwqbXTHo5Vtg) |
+
+## 补充说明
+1. 教程按「部署 → 配置 → 集成」逻辑排序，建议新手按顺序学习；
+2. 所有教程均基于最新版 OpenClaw 插件编写，若使用旧版本请先更新；
+3. 遇到问题可通过 [OpenClaw 官方交流群] 574292667 反馈。
