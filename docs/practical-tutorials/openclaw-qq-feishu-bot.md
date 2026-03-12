@@ -20,95 +20,41 @@ tags: [OpenClaw, Clawdbot, QQ机器人, 飞书机器人, AI助手]
 
 ## 配置 QQ 机器人
 
-![配置 QQ 机器人](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-01.png)
-
 ### 步骤 1：打开 QQ 开放平台，注册账号
 
-打开 [QQ 开放平台](https://q.qq.com/)，注册账号，如已注册可直接登陆。
+打开 [QQ 开放平台-龙虾专用页面](https://q.qq.com/qqbot/openclaw/login.html)，注册账号，如已注册可直接登陆。
 
-![QQ 开放平台首页](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-02.png)
+![QQ 开放平台](/img/openclaw-qq-feishu-bot/qq-open-platform.png)
 
 ### 步骤 2：按提示完成登录
 
-按提示完成登录。
-
-![完成登录](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-03.png)
+按提示完成登录，首次可能需要注册
 
 ### 步骤 3：创建机器人
 
-登录后点击**机器人**，创建机器人。
+登录后点击**创建机器人**
 
-![创建机器人入口](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-04.png)
+![创建机器人](/img/openclaw-qq-feishu-bot/qq-create-bot.png)
 
-### 步骤 4：填写机器人基础信息
 
-填写机器人基础信息。
+### 步骤 4：获取 APPID 和 AppSecret
 
-![填写基础信息](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-05.png)
+创建完成后页面会显示 APPID 和 AppSecret，点击**复制**。
+![获取 APPID 和 AppSecret](/img/openclaw-qq-feishu-bot/qq-get-appid.png)
 
-### 步骤 5：进入机器人详情
+### 步骤 5：将信息填写到插件并启用
 
-创建完成后点击刚刚创建的机器人。
+将获取到的信息填写到插件，并启用，启用后点击**保存配置**。
+![填写插件信息](/img/openclaw-qq-feishu-bot/qq-fill-plugin.png)
 
-![进入机器人详情](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-06.png)
-
-### 步骤 6：获取 APPID 和 AppSecret
-
-点击**开发管理**，获取 APPID、AppSecret。
-
-![获取 APPID 和 AppSecret](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-07.png)
-
-### 步骤 7：配置 IP 白名单
-
-点击**编辑 IP 白名单**，填写服务器 IP 并保存。
-
-![配置 IP 白名单](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-08.png)
-
-### 步骤 8：将信息填写到插件并启用
-
-将获取到的信息填写到插件，并保存启用。
-
-![填写插件配置](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-09.png)
-
-### 步骤 9：保存配置
-
-点击**保存配置**。
-
-![保存配置](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-10.png)
-
-### 步骤 10：等待安装插件
+### 步骤 6：等待安装插件
 
 等待安装插件。
 
-![等待安装](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-11.png)
+### 步骤 7：开始对话
+机器人会被自动添加到你的 QQ 聊天列表，点击即可开始对话。
+![QQ 聊天对话](/img/openclaw-qq-feishu-bot/qq-chat.png)
 
-![安装中](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-12.png)
-
-### 步骤 11：配置沙箱
-
-回到 QQ 机器人平台，点击**沙箱配置**。
-
-![沙箱配置](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-13.png)
-
-### 步骤 12：选择群聊
-
-选择需要使用的群聊。
-
-![选择群聊](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-14.png)
-
-### 步骤 13：在 QQ 群中添加机器人
-
-在此处添加完成后，回到 QQ **群管理 → 添加机器人**，在**其他**页面找到机器人。
-
-![QQ 群添加机器人](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-15.jpg)
-
-### 步骤 14：开始对话
-
-添加后即可在群聊中进行对话。
-
-![群聊对话效果](/img/wechat-7UDrXQqyGoGxaQK4d5i4FQ/img-16.png)
-
-到这里，Clawdbot 已经成功接入 QQ，从配置文件里的一个服务，变成了可以在群聊中响应消息的机器人。
 
 ---
 
