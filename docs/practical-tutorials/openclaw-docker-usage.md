@@ -30,13 +30,14 @@ tags: [OpenClaw, Docker, 机器人, 问题排查]
 
 ### 机器人配置
 
-OpenClaw 支持接入 QQ 机器人和飞书机器人。机器人的 ID 和密钥需要在对应平台的开放平台获取。
+OpenClaw 支持接入 QQ 机器人、飞书机器人、企业微信机器人和钉钉机器人。机器人的 ID 和密钥需要在对应平台的开放平台获取。
 
 **相关平台：**
 
 - **QQ 开放平台：** https://q.qq.com
 - **飞书开放平台：** https://open.feishu.cn/?lang=zh-CN
-
+- **企业微信开放平台：** https://work.weixin.qq.com/
+- **钉钉开放平台：** https://open.dingtalk.com/
 ![机器人配置](/img/practical-tutorials/openclaw-docker/image-20260205112923176.png)
 
 ### 安装配置
@@ -55,7 +56,7 @@ OpenClaw 支持接入 QQ 机器人和飞书机器人。机器人的 ID 和密钥
 
 OpenClaw 默认使用宝塔 AI 助手赠送的模型，每日限额 50 个 Token。
 
-如需使用其他大模型，可以在【安装配置】中修改 API 配置。
+如需使用其他大模型，可以在【访问信息页面】中修改 API 配置。
 
 ![大模型配置](/img/practical-tutorials/openclaw-docker/image-20260206030340541.png)
 
