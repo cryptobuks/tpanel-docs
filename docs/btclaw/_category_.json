@@ -1,8 +1,10 @@
 {
   "label": "宝塔🦞养成计划",
-  "position": 2,
+  "position": 0,
+  "collapsible": true,
+  "collapsed": false,
   "link": {
-    "type": "generated-index",
-    "description": "记录使用 宝塔🦞 养成计划的点点滴滴"
+    "type": "doc",
+    "id": "btclaw/index"
   }
 }
