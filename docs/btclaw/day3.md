@@ -1,11 +1,11 @@
 ---
 # Day 3：给龙虾注入灵魂，是一种什么体验？
-sidebar_label: Day 3：武装宝塔🦞
+sidebar_label: Day 3：武装龙虾技能库
 sidebar_position: 3
 description: OpenClaw 安装与初体验记录
 keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
 ---
-# Day 3：武装宝塔🦞
+# Day 3：武装龙虾技能库
 
 **发布日期：** 2026-03-11  
 **养成状态：** 🦞 虾宝期  

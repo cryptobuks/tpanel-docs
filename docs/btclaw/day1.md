@@ -1,6 +1,6 @@
 ---
 # Day 1：我花 15 分钟装了个 宝塔🦞，它真的能干活
-sidebar_label: Day 1：初识 宝塔🦞
+sidebar_label: Day 1：初识 OpenClaw龙虾
 sidebar_position: 1
 description: OpenClaw 安装 初体验记录
 keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
