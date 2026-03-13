@@ -1,5 +1,5 @@
 ---
-sidebar_position: 11
+sidebar_position: 1
 description: SSH 终端工具
 ---
 # 终端
@@ -8,13 +8,13 @@ description: SSH 终端工具
 
 本文将为您介绍如何在宝塔面板中使用终端。
 
-:::tip[提示] 
-    **如果您在桌面环境管理服务器，可下载[堡塔多机管理](https://www.bt.cn/new/product_pc.html)，统一管理多台SSH和宝塔面板**
+:::tip[提示]
+    **如果您在桌面环境管理服务器，可下载[堡塔多机管理](https://www.bt.cn/new/product_pc.html)，统一管理多台 SSH 和宝塔面板**
 
-    🚀一键装面板并绑定 😍避免每次密码登录 👍内置高效SSH终端 🔒支持代理访问
+    🚀一键装面板并绑定 😍避免每次密码登录 👍内置高效 SSH 终端 🔒支持代理访问
 
     - 一键安装宝塔面板并绑定好，即装即用
-    - 多端支持(Windows/MAC/Linux)简单易用
+    - 多端支持（Windows / MAC / Linux）简单易用
 :::
 
 ## 什么是终端？
@@ -23,7 +23,7 @@ description: SSH 终端工具
 
 ## 操作指南
 
-登录宝塔面板，在左侧菜单栏中点击`终端`。
+登录宝塔面板，在左侧菜单栏中点击【终端】。
 
 ![终端](/img/xterm-sidebar.png)
 
@@ -31,8 +31,8 @@ description: SSH 终端工具
 
 ![正常连接终端](/img/xterm-terminal.png)
 
-若出现了如下的情况，请自行填写对应的信息，尝试连接终端。
+若出现了如下情况，请自行填写对应信息，尝试连接终端。
 
 ![手动连接终端](/img/xterm-terminal2.png)
 
-**在终端界面中，您可以执行各种Linux命令，管理您的服务器。**
+**在终端界面中，您可以执行各种 Linux 命令，管理您的服务器。**
