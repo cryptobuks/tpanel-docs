@@ -170,7 +170,7 @@ main：东莞 25 度，晴天。要出门吗？
 
 ---
 
-## 🔧 四个步骤（25 分钟）
+## 🔧 三个步骤（25 分钟）
 ```bash
 1. 飞书开放平台创建 N 个应用 → 拿到 App ID + App Secret
 2. 每个应用开启"机器人能力" + "长连接事件订阅"（im.message.receive_v1）+ 发版
@@ -277,27 +277,7 @@ appSecret: <xxx>
 
 ![alt text](../../static/img/btclaw/day_5_4.png)
 
-### 步骤 4：重启并验证（4 分钟）
-
-```bash
-# 重启 Gateway
-openclaw gateway restart
-```
-
-等 5 秒，然后验证：
-
-```bash
-# 验证 Agent 列表和绑定
-openclaw agents list --bindings
-
-# 验证通道状态
-openclaw channels status --probe
-
-# 查看实时日志（可选）
-openclaw logs --follow
-```
-
-**最终测试：**
+### 步骤 3：验证（4 分钟）
 1. 在飞书找到 "OpenClaw Main" 机器人，发消息："你好"
 2. 在飞书找到 "OpenClaw 内容总监" 机器人，发消息："帮我写篇文章"
 3. 确认两个机器人回复风格不同
@@ -416,28 +396,6 @@ openclaw logs --follow
 
 ---
 
-### 场景 2：一键搭建技能
-
-可以把上述流程封装成技能，以后只需要说：
-
-```
-新建 Bot: code-assistant
-职能：代码助手
-模型：bailian/qwen3.5-plus
-appId: cli_xxxx
-appSecret: xxxx
-```
-
-自动执行：
-1. 备份配置
-2. 创建 Agent
-3. 添加飞书账号 + 填入凭证
-4. 绑定路由
-5. 重启 + 验证
-
-（这个技能谁来写？要不你来？）
-
----
 
 *最后更新：2026-03-13*  
 *作者：Bacon 大王*  

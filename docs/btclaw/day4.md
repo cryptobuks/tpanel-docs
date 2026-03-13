@@ -28,6 +28,7 @@ keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
 我："..."
 ```
 ![alt text](../../static/img/btclaw/day_4_2.png)
+
 朋友说："要开多模态模型。"
 
 我说："怎么开？要改配置文件吗？"
