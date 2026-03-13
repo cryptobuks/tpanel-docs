@@ -16,7 +16,7 @@ description: OpenClaw 相关教程合集，包括 Docker 应用使用、模型�
 1. 登录宝塔面板，点击左侧 **软件商店**
 2. 搜索 **OpenClaw** 
 3. 安装完成后，在 软件商店 内搜索 **OpenClaw**（若未找到，点击右上角 **「更新软件列表/支付状态」** 刷新）
-![OpenClaw Docker 应用安装](/img/btclaw/openclaw-docker-install.png)![alt text](image.png)
+![OpenClaw Docker 应用安装](/img/btclaw/openclaw-docker-install.png)
 
 ## 核心教程汇总
 
