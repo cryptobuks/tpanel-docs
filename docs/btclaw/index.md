@@ -33,4 +33,3 @@ description: OpenClaw 相关教程合集，包括 Docker 应用使用、模型�
 2. 所有教程均基于最新版 OpenClaw 插件编写，若使用旧版本请先更新；
 3. 遇到问题可通过 [OpenClaw 官方交流群] 2166066712 反馈。
 <img src="/img/btclaw/qq-group.jpg" alt="扫码加入交流群" width="200" />
-![alt text](38462ced14f039719d8a0a8f592b526a_720.png)
