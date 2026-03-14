@@ -13,7 +13,7 @@ keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
 **预计耗时：** 10 分钟
 
 ---
-> **想解锁更多玩法？** 欢迎加入 [OpenClaw 宝塔交流群](https://qm.qq.com/q/EFLTtplJ9m)，和大伙一起交流养 🦞 心得！
+> **想解锁更多玩法？** 欢迎加入 [OpenClaw 宝塔交流群](https://qm.qq.com/q/jCbCLeSTlu)，和大伙一起交流养 🦞 心得！
 
 ## 📖 故事：我发了张截图，龙虾说看不懂
 
