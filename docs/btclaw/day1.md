@@ -92,7 +92,15 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;
 
 ---
 
-### 步骤 3：测试（3 分钟）
+### 步骤 2：安装配置（5 分钟）
+1、打开 OpenClaw(Docker应用) 的配置按钮
+2、在当前的 安装配置 页面，点击 安装应用
+![alt text](e96fdf7158d1fd59e9c756a4741901f7.png)
+
+
+### 步骤 3：配置机器人（5 分钟）
+可选飞书机器人、QQ机器人、钉钉机器人、企业微信机器人和Telegram机器人，这里已配置飞书机器人为例。
+
 
 1. 在飞书找到你的机器人
 2. 发消息："你好"
