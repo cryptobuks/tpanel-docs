@@ -63,7 +63,7 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;
 
 ---
 
-## 🔧 三个步骤（10 分钟）
+## 🔧 四个步骤（15 分钟）
 
 ### 步骤 1：安装（2 分钟）
 
@@ -95,6 +95,7 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;
 1. 打开 [飞书开放平台](https://open.feishu.cn/)
 2. 创建应用 → 开启机器人 → 复制 App ID 和 Secret
 3. 粘贴，保存。
+
 ![alt text](../../static/img/btclaw/day_2_feishu.png)
 
 **坑：** 别忘了点"发布"。我忘了，debug 了 10 分钟。
