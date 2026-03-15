@@ -81,7 +81,16 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;
 
 ---
 
-### 步骤 2：配置飞书（5 分钟）
+### 步骤 2：安装配置（5 分钟）
+1、打开 OpenClaw(Docker应用) 的配置按钮
+2、配置大模型api地址、模型秘钥和默认模型（如不会填可无视本条）。
+3、在当前的 安装配置 页面，点击 安装应用
+![alt text](../../static/img/btclaw/day_2_2.png)
+
+---
+
+### 步骤 3：配置机器人（5 分钟）
+可选飞书机器人、QQ机器人、钉钉机器人、企业微信机器人和Telegram机器人，这里使用飞书机器人为例。
 
 1. 打开 [飞书开放平台](https://open.feishu.cn/)
 2. 创建应用 → 开启机器人 → 复制 App ID 和 Secret
@@ -92,7 +101,8 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;
 
 ---
 
-### 步骤 3：测试（3 分钟）
+
+### 步骤 4：测试（3 分钟）
 
 1. 在飞书找到你的机器人
 2. 发消息："你好"
