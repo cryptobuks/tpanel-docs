@@ -63,7 +63,7 @@ if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/btClaw.sh;
 
 ---
 
-## 🔧 三个步骤（10 分钟）
+## 🔧 四个步骤（15 分钟）
 
 ### 步骤 1：安装（2 分钟）
 
