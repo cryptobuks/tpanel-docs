@@ -182,7 +182,7 @@ const config = {
           const { defaultCreateSitemapItems, ...rest } = params;
           const items = await defaultCreateSitemapItems(rest);
           return items.filter((item) => 
-            !item.url.includes('/10.0/') && !item.url.includes('/domain/')
+            !item.url.includes('/10.0/') && !item.url.includes('/domain/') && !item.url.includes('/tags')
           );
         },
       }),
