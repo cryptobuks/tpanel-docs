@@ -98,7 +98,7 @@ description: 端口规则
    - CentOS 7+：使用`firewalld`防火墙，面板会读取所有规则（包括命令行添加的）。  
    - Debian/Ubuntu：使用`ufw`防火墙，规则同步至系统。  
 2. **云服务商安全组**：务必在腾讯云、阿里云等控制台放行对应端口，否则防火墙规则可能失效。[常用服务器厂商安全组放行方法](/getting-started/allow-panel-port-access#%E5%B8%B8%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%8E%82%E5%95%86%E7%9A%84%E6%94%BE%E8%A1%8C%E6%96%B9%E6%B3%95)
-3. **企业版功能**：“指定域名来源”“地区规则”等为企业版专享，需升级后使用。[企业版功能对比](/purchase-guides/package-version-comparison)
+
 
 
 ## 常见问题处理
