@@ -297,16 +297,20 @@ AGENTS.md 和 MEMORY.md 可以用默认模板。
 
 ```
 workspace/                       # 多 Agent 共用配置  
-├── AGENTS.md                    # 通用行为准则（所有 Agent 共享）  
-├── MEMORY.md                    # 长期记忆（仅主会话加载）  
+├── AGENTS.md                    # 通用行为准则
+├── MEMORY.md                    # 长期记忆
+├── SOUL.md                      # 灵魂（职责、风格、边界）  
+├── IDENTITY.md                  # 身份（名字、角色、人设）  
+└── USER.md                      # 用户画像（称呼、偏好、习惯）
 
-workspace-content/               # 其余 Agent 专属配置  
+workspace-xxxx/                  # 其余 Agent 专属配置  
+├── AGENTS.md                    # 通用行为准则
+├── MEMORY.md                    # 长期记忆
 ├── SOUL.md                      # 灵魂（职责、风格、边界）  
 ├── IDENTITY.md                  # 身份（名字、角色、人设）  
 └── USER.md                      # 用户画像（称呼、偏好、习惯）
 ```
 
-或者共用一套文件，在 SOUL.md 里区分角色。
 
 ---
 
