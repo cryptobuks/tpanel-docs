@@ -27,6 +27,7 @@ description: OpenClaw 相关教程合集，包括 Docker 应用使用、模型�
 | OpenClaw 配置 QQ 和飞书机器人 | 分步配置 QQ/飞书机器人，实现群聊问答、自动化操作 | [查看完整教程](https://docs.bt.cn/practical-tutorials/openclaw-qq-feishu-bot) |
 | OpenClaw 配置企业微信机器人 | 接入企业微信/钉钉渠道，满足团队内部 AI 协作需求（需插件 v1.2.0+） | [查看完整教程](https://mp.weixin.qq.com/s/5rxeY1SgyCCwqbXTHo5Vtg) |
 | OpenClaw 常见错误排查 | 安装、初始化、运行及使用过程中的常见报错与解决方案，含各大模型 API 地址汇总 | [查看完整教程](https://docs.bt.cn/faq/openclaw-troubleshooting) |
+| OpenClaw 宿主机版插件上线 | 宿主机安装、面板内管理，集成 AI 对话、角色管理、模型管理、技能市场、消息平台接入等核心能力 | [查看完整教程](https://mp.weixin.qq.com/s/XIVkFQudSfcFKwPZFgGbVw) |
 
 ## 补充说明
 1. 教程按「部署 → 配置 → 集成」逻辑排序，建议新手按顺序学习；
