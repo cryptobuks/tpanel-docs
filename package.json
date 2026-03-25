@@ -22,7 +22,6 @@
     "@easyops-cn/docusaurus-search-local": "^0.52.2",
     "@mdx-js/react": "^3.1.1",
     "clsx": "^2.1.1",
-    "docusaurus-plugin-llms": "^0.3.0",
     "docusaurus-plugin-zooming": "^1.0.0",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.2.3",
@@ -30,7 +29,9 @@
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.9.2",
-    "@docusaurus/types": "^3.9.2"
+    "@docusaurus/types": "^3.9.2",
+    "fast-glob": "^3.3.3",
+    "gray-matter": "^4.0.3"
   },
   "browserslist": {
     "production": [

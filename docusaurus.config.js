@@ -168,7 +168,7 @@ const config = {
       },
     }),
   plugins: [
-    ['docusaurus-plugin-llms', { generateLLMsFullTxt: false }],
+    require.resolve('./plugins/docusaurus-plugin-llm-docs'),
     'docusaurus-plugin-zooming',
     // 正式版站点地图
     [
