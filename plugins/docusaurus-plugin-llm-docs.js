@@ -4,7 +4,7 @@ const matter = require('gray-matter');
 const fg = require('fast-glob');
 
 const DOC_SOURCES = [
-  { dir: 'docs', outDir: '', label: '宝塔面板文档（最新版）' },
+  { dir: 'docs', outDir: '', label: '宝塔面板文档（正式版）' },
   { dir: 'versioned_docs/version-10.0', outDir: '10.0', label: '宝塔面板文档（10.0 LTS）' },
   { dir: 'versioned_docs/version-domain', outDir: 'domain', label: '域名服务文档' },
 ];
