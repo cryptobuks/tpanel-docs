@@ -4,14 +4,14 @@ const matter = require('gray-matter');
 const fg = require('fast-glob');
 
 const DOC_SOURCES = [
-  { dir: 'docs', outDir: 'docs', label: 'Docs (latest)' },
-  { dir: 'versioned_docs/version-10.0', outDir: 'docs/10.0', label: 'Docs (10.0)' },
-  { dir: 'versioned_docs/version-domain', outDir: 'docs/domain', label: 'Docs (domain)' },
+  { dir: 'docs', outDir: '', label: '宝塔面板文档（最新版）' },
+  { dir: 'versioned_docs/version-10.0', outDir: '10.0', label: '宝塔面板文档（10.0 LTS）' },
+  { dir: 'versioned_docs/version-domain', outDir: 'domain', label: '域名服务文档' },
 ];
 
 // ── 内容清洗 ──────────────────────────────────────────────
 
-function cleanContent(raw) {
+function cleanContent(raw, siteUrl) {
   const codeBlocks = [];
   let text = raw.replace(/^(`{3,})[^\n]*\n[\s\S]*?\n\1\s*$/gm, (match) => {
     const idx = codeBlocks.length;
@@ -25,6 +25,17 @@ function cleanContent(raw) {
   text = text.replace(/<\/?[A-Z][A-Za-z]*\b[^>]*>/g, '');
   text = text.replace(/^:::(\w+)\[([^\]]+)\]\s*$/gm, '> **$2**');
   text = text.replace(/^:::(\w+)\s*$/gm, '');
+
+  // 补全图片和链接中以 / 开头的相对路径为绝对 URL
+  text = text.replace(/(!?\[[^\]]*\])\((\/[^)]+)\)/g, (match, label, urlPath) => {
+    return `${label}(${siteUrl}${urlPath})`;
+  });
+
+  // 补全相对路径引用 static 目录的图片（如 ../../static/img/foo.png → siteUrl/img/foo.png）
+  text = text.replace(/(!?\[[^\]]*\])\((?:\.\.\/)*static\/((?:img|file)\/[^)]+)\)/g, (match, label, assetPath) => {
+    return `${label}(${siteUrl}/${assetPath})`;
+  });
+
   text = text.replace(/\n{3,}/g, '\n\n');
 
   for (let i = 0; i < codeBlocks.length; i++) {
@@ -41,7 +52,7 @@ function formatFileName(relPath) {
     .replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
-function processFile(filePath, source, siteDir, outDir) {
+function processFile(filePath, source, siteDir, outDir, siteUrl) {
   const raw = fs.readFileSync(filePath, 'utf-8');
   const { data: frontmatter, content } = matter(raw);
 
@@ -57,7 +68,7 @@ function processFile(filePath, source, siteDir, outDir) {
   const description = frontmatter.description || '';
   const sidebarPosition = frontmatter.sidebar_position ?? Infinity;
 
-  const cleaned = cleanContent(content);
+  const cleaned = cleanContent(content, siteUrl);
 
   let output = `# ${title}\n\n`;
   if (description) {
@@ -66,19 +77,21 @@ function processFile(filePath, source, siteDir, outDir) {
   output += cleaned + '\n';
 
   const outRelPath = relPath.replace(/\.mdx?$/, '.md.txt');
-  const outPath = path.join(outDir, source.outDir, outRelPath);
+  const outSubDir = source.outDir ? path.join(outDir, source.outDir) : outDir;
+  const outPath = path.join(outSubDir, outRelPath);
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, output, 'utf-8');
 
-  const urlPath = `/${source.outDir}/${outRelPath}`.replace(/\/+/g, '/');
+  const prefix = source.outDir ? `/${source.outDir}` : '';
+  const urlPath = `${prefix}/${outRelPath}`.replace(/\/+/g, '/');
 
   return { title, description, urlPath, sidebarPosition, relPath };
 }
 
 function generateIndex(allDocs, siteUrl, outDir) {
-  let output = `# ${siteUrl} 文档索引\n\n`;
-  output += `> 面向 AI 的文档入口，请按需读取下列 Markdown 文件\n\n`;
+  let output = `# 宝塔产品文档索引\n\n`;
+  output += `> 面向 AI 的文档入口，涵盖宝塔面板、域名服务、版本文档及相关插件与扩展能力文档，请按需读取下列 Markdown 文件。\n\n`;
 
   for (const { label, docs } of allDocs) {
     if (docs.length === 0) continue;
@@ -132,7 +145,7 @@ module.exports = function pluginLlmDocs() {
         const docs = [];
         for (const file of files) {
           try {
-            const info = processFile(file, source, siteDir, outDir);
+            const info = processFile(file, source, siteDir, outDir, siteUrl);
             docs.push(info);
           } catch (err) {
             console.error(`[llm-docs] 处理失败: ${file}\n  ${err.message}`);
