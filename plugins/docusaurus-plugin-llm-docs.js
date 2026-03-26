@@ -157,6 +157,61 @@ module.exports = function pluginLlmDocs() {
       }
 
       generateIndex(allSections, siteUrl, outDir);
+
+      // 生成按版本分组的扁平 md 文件（独立于 build 目录）
+      const llmsDir = path.join(siteDir, 'llms-docs');
+      const VERSION_DIRS = [
+        { label: 'latest', sources: ['docs'] },
+        { label: '10.0', sources: ['versioned_docs/version-10.0'] },
+        { label: 'domain', sources: ['versioned_docs/version-domain'] },
+      ];
+
+      for (const ver of VERSION_DIRS) {
+        const verDir = path.join(llmsDir, ver.label);
+        fs.mkdirSync(verDir, { recursive: true });
+
+        const matchingSources = DOC_SOURCES.filter((s) => ver.sources.includes(s.dir));
+        for (const source of matchingSources) {
+          const srcDir = path.join(siteDir, source.dir);
+          if (!fs.existsSync(srcDir)) continue;
+
+          const files = await fg(['**/*.md', '**/*.mdx'], {
+            cwd: srcDir,
+            absolute: true,
+            ignore: ['**/node_modules/**'],
+          });
+
+          for (const file of files) {
+            try {
+              const raw = fs.readFileSync(file, 'utf-8');
+              const { data: frontmatter, content } = matter(raw);
+              const relPath = path.relative(srcDir, file);
+
+              let title = frontmatter.title;
+              if (!title) {
+                const headingMatch = content.match(/^#\s+(.+)$/m);
+                title = headingMatch ? headingMatch[1].trim() : formatFileName(relPath);
+              }
+              const description = frontmatter.description || '';
+              const cleaned = cleanContent(content, siteUrl);
+
+              let output = `# ${title}\n\n`;
+              if (description) output += `> ${description}\n\n`;
+              output += cleaned + '\n';
+
+              // 扁平化文件名：getting-started/quick-installation.md → getting-started-quick-installation.md
+              const flatName = relPath.replace(/\.mdx?$/, '.md').replace(/[\\/]/g, '-');
+              fs.writeFileSync(path.join(verDir, flatName), output, 'utf-8');
+            } catch (err) {
+              console.error(`[llm-docs] 扁平 md 生成失败: ${file}\n  ${err.message}`);
+            }
+          }
+        }
+
+        const fileCount = fs.readdirSync(verDir).length;
+        console.log(`[llm-docs] llms/${ver.label}/: ${fileCount} 个文件`);
+      }
+
       console.log(`[llm-docs] 完成！共处理 ${totalCount} 篇文档`);
     },
   };
