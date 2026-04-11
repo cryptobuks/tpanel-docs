@@ -197,4 +197,4 @@ npm run start
 <tr><td>email</td><td>E-mail、Email</td></tr>
 <tr><td>IP</td><td>Ip、ip</td></tr>
 </tbody>
-</table>
+</table>  
