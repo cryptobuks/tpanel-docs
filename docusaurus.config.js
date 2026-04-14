@@ -169,7 +169,6 @@ const config = {
     }),
   plugins: [
     require.resolve('./plugins/docusaurus-plugin-llm-docs'),
-    'docusaurus-plugin-zooming',
     // 正式版站点地图
     [
       '@docusaurus/plugin-sitemap',
