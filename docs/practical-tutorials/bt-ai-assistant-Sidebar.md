@@ -145,7 +145,7 @@ AI 助手支持多助手切换，不同助手专注不同领域：
 
 此外面板导入自己的技能包，点击【导入技能包】即可
 
-![image-20260415141228606](/img/practical-tutorials/bt-ai-assistant/image-20260415141228606.png)
+![导入技能](/img/practical-tutorials/bt-ai-assistant/image-20260415141228606.png)
 
 
 
