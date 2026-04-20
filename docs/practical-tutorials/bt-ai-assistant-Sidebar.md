@@ -64,6 +64,23 @@
 
 ![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/PixPin_2026-04-15_14-30-47.gif)
 
+当鼠标悬停在 CPU 、内存、流量、磁盘IO还有网站的站点上时，会出现 AI 分析按钮
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/负载.png)
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/cpu.png)
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/内存.png)
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/流量.png)
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/磁盘io.png)
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/网站流量.png)
+
+以及在终端中查看日志时支持选中的文本内容直接调用 AI 进行分析
+
+![开启AI分析按钮](/img/practical-tutorials/bt-ai-assistant/PixPin_2026-04-20_17-05-45.gif)
 
 
 ### 二、AI 对话功能
