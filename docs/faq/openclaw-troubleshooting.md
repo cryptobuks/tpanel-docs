@@ -351,3 +351,55 @@ OpenClaw 的 gateway 建立 WebSocket 连接时，请求 URL 未携带 device id
 ```bash
 openclaw gateway restart
 ```
+
+### 修改容器内配置文件
+
+OpenClaw 的角色设定、身份信息和 Agent 配置分别存储在容器内的以下文件中：
+
+- `SOUL.md`：角色设定文件
+- `IDENTITY.md`：身份信息文件
+- `AGENTS.md`：Agent 配置文件
+
+#### 文件默认路径
+
+配置文件的默认目录为：
+
+```
+/home/node/clawd/
+```
+
+#### 进入容器
+
+通过 OpenClaw 插件安装的应用运行在 Docker 容器中，需要先以 root 身份进入容器：
+
+```bash
+docker exec -it -u root <容器ID> /bin/bash
+```
+
+查看容器 ID 可执行：
+
+```bash
+docker ps
+```
+
+#### 编辑配置文件
+
+进入容器后，使用文本编辑器修改文件。以下以 `nano` 为例：
+
+```bash
+nano /home/node/clawd/SOUL.md
+nano /home/node/clawd/IDENTITY.md
+nano /home/node/clawd/AGENTS.md
+```
+
+:::tip 提示
+如容器内无 `nano`，可使用 `vi` 编辑器。修改完成后记得保存文件。
+:::
+
+#### 搜索文件位置
+
+如不确定文件的实际路径，可在容器内执行以下命令搜索：
+
+```bash
+find / -name SOUL.md 2>/dev/null
+```
