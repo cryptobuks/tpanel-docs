@@ -4,12 +4,21 @@ $:
     - services:
         - docker
       docker:
-        build: 
+        build:
           dockerfile: .ide/Dockerfile
       stages:
         - name: Install dependencies
           script: |
             npm i
+  # NPC 事件：支持在 Issue 和 PR 评论中 @宝塔小助 触发问答
+  issue.comment@npc:
+    - stages:
+        - name: npc go
+          type: npc:go
+  pull_request.comment@npc:
+    - stages:
+        - name: npc go
+          type: npc:go
 
 main:
   push:
