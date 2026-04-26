@@ -12,16 +12,29 @@ $:
             npm i
   # NPC 事件：支持在 Issue 和 PR 评论中 @宝塔小助 触发问答
   issue.comment@npc:
-    - stages:
+    - docker:
+        image: ${CNB_DOCKER_REGISTRY}/${CNB_REPO_SLUG_LOWERCASE}:latest
+      stages:
         - name: npc go
           type: npc:go
   pull_request.comment@npc:
-    - stages:
+    - docker:
+        image: ${CNB_DOCKER_REGISTRY}/${CNB_REPO_SLUG_LOWERCASE}:latest
+      stages:
         - name: npc go
           type: npc:go
 
 main:
   push:
+    # 构建 NPC 运行时镜像
+    - services:
+        - docker
+      stages:
+        - name: Docker build NPC
+          script: docker build -t ${CNB_DOCKER_REGISTRY}/${CNB_REPO_SLUG_LOWERCASE}:latest .
+        - name: Docker push NPC
+          script: docker push ${CNB_DOCKER_REGISTRY}/${CNB_REPO_SLUG_LOWERCASE}:latest
+    # 文档站构建与部署
     - docker:
         image: node:lts
         volumes:
@@ -34,7 +47,7 @@ main:
         - name: Install dependencies
           script: |
             npm i
-        - name: build 
+        - name: build
           script: |
             npm run build
         - name: commit
