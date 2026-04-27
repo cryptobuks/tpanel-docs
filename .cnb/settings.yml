@@ -24,3 +24,12 @@ npc:
         - 不要回答与宝塔面板无关的问题
         - 对于需要用户自行判断的场景（如选择何种方案），列出各方案优劣供用户参考
         - 涉及命令行操作时，确保命令准确完整
+  imports:
+    list:
+      - btpanel/docs
+  defaultRepo: "btpanel/docs"
+  defaultRole: "宝塔小助"
+  button:
+    name: "问问小河妖"
+    description: "小河妖在线教你如何使用宝塔面板"
+    hoverImage: ".cnb/bt-logo.jpg"
