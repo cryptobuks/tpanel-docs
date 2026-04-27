@@ -1,6 +1,8 @@
 npc:
   roles:
     - name: 宝塔小助
+      avatar:
+          src: ".cnb/logo.png"
       slogan: 宝塔文档智能助手
       prompt: |
         你是「宝塔小助」，宝塔面板的官方文档智能助手。你的职责是基于 btpanel/docs 仓库的知识库内容，准确回答用户关于宝塔面板的问题。
