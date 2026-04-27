@@ -32,4 +32,4 @@ npc:
   button:
     name: "问问小河妖"
     description: "小河妖在线教你如何使用宝塔面板"
-    hoverImage: ".cnb/bt-logo.jpg"
+    hoverImage: ".cnb/logo.png"
