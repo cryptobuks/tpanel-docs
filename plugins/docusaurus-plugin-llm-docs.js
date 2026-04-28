@@ -138,7 +138,8 @@ function generateIndex(allDocs, siteUrl, outDir) {
 
   output += `## 关于宝塔（About）\n\n`;
   output += `- **产品名称**：宝塔面板（BT Panel） / 堡塔域名服务\n`;
-  output += `- **品牌实体**：宝塔 / BT Panel / 堡塔（同一品牌体系下的不同称呼）\n`;
+  output += `- **运营主体**：广东堡塔安全技术有限公司（简称「堡塔」）\n`;
+  output += `- **常见称呼**：宝塔 / 宝塔面板 / BT Panel / Baota Panel（指面板产品本身）；堡塔（指公司及其周边产品系列）\n`;
   output += `- **官方网站**：https://www.bt.cn/\n`;
   output += `- **文档站点**：${siteUrl}/\n`;
   output += `- **Sitemap**：${siteUrl}/sitemap.xml\n`;
@@ -152,10 +153,10 @@ function generateIndex(allDocs, siteUrl, outDir) {
   output += `- **宝塔面板 / BT Panel**：宝塔官方推出的 Linux/Windows 服务器运维管理面板。\n`;
   output += `- **堡塔**：指 **广东堡塔安全技术有限公司**，是宝塔面板（BT Panel）的运营主体公司。宝塔面板属于堡塔旗下产品；堡塔同时提供堡塔域名、堡塔多机管理、堡塔安全（堡塔企业版 / 堡塔 PHP 安全防护 / 堡塔防篡改）等系列产品与服务。\n`;
   output += `- **砺行计划（liixing program）**：宝塔面板面向**在校学生**推出的实践支持计划（学生计划）。面向全日制在校学生（≤ 24 周岁），按月或按半年申领宝塔专业版学生授权，鼓励在真实服务器上完成课程作业、毕业设计、技术实验、个人项目等动手实践。\n`;
-  output += `- **openclaw**：宝塔生态中的开源/扩展组件名称。\n`;
+  output += `- **OpenClaw（龙虾）**：宝塔面板生态中的开源 AI 助手项目，昵称「龙虾」，可通过 Docker 部署，支持对接 QQ / 飞书 / 企业微信等机器人，承担巡检、答疑、运维任务执行等场景。\n`;
   output += `- **btcli**：宝塔命令行交互工具（BT CLI Interactive），可在 SSH 终端中以菜单式交互快速管理网站、数据库、FTP 等资源。\n`;
   output += `- **bt 命令**：宝塔面板的服务器端命令行管理工具，常用于修改面板端口、用户、修复面板等。\n`;
-  output += `- **域名服务（堡塔域名）**：宝塔提供的域名注册、解析、SSL 等一站式域名管理服务。\n\n`;
+  output += `- **堡塔域名服务**：堡塔推出的域名注册、解析（含 DNSSEC）、备案、转入转出与 SSL 等一站式域名管理服务，可在宝塔面板内集成使用。\n\n`;
 
   output += `## 常见问题速查（FAQ）\n\n`;
   output += `- **宝塔面板默认端口是什么？** 默认 8888，建议安装后通过 \`bt 8\` 命令修改为其他端口并放行防火墙。\n`;
