@@ -12,7 +12,7 @@ description: 创建 PHP 网站
 
 登录宝塔面板，在左侧菜单栏中点击`网站-PHP项目`，点击`添加站点`。
 
-![](/img/20241009143113.png)
+![宝塔面板网站菜单 - PHP 项目添加站点入口](/img/20241009143113.png)
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -20,7 +20,7 @@ import TabItem from '@theme/TabItem';
 <Tabs>
   <TabItem value="传统项目（通用）" label="传统项目（通用）" default>
 
-  ![](/img/20241009143756.png)
+  ![传统 PHP 项目添加站点表单](/img/20241009143756.png)
 
   :::info[说明]
   - 域名：填写站点域名，如`bt.cn`,`www.bt.cn`等，多个域名请换行填写，支持泛域名`*.bt.cn`，如需自定义端口请填写`域名:端口`，如`www.bt.cn:8080`。
@@ -36,7 +36,7 @@ import TabItem from '@theme/TabItem';
   <TabItem value="swoole 异步项目" label="swoole 异步项目">
   Swoole 是一个高性能高并发的 PHP 协程框架，可以编写 TCP、UDP、HTTP、WebSocket 等服务
 
-  ![](/img/20241009150006.png)
+  ![Swoole 异步项目创建表单](/img/20241009150006.png)
 
   :::info[说明]
   - 绑定域名：填写站点域名，如`bt.cn`,`www.bt.cn`等，多个域名请换行填写，支持泛域名`*.bt.cn`，如需自定义端口请填写`域名:端口`，如`www.bt.cn:8080`。
@@ -54,7 +54,7 @@ import TabItem from '@theme/TabItem';
   <TabItem value="thinkphp异步项目" label="thinkphp异步项目">
   ThinkPHP是一款高性能、易用的PHP框架，支持多种技术栈和场景，拥有强大的生态和合作伙伴
 
-  ![](/img/20241014120330.png)
+  ![ThinkPHP 异步项目创建表单](/img/20241014120330.png)
 
   :::info[说明]
   - 绑定域名：填写站点域名，如`bt.cn`,`www.bt.cn`等，多个域名请换行填写，支持泛域名`*.bt.cn`，如需自定义端口请填写`域名:端口`，如`www.bt.cn:8080`。
@@ -77,7 +77,7 @@ import TabItem from '@theme/TabItem';
   异步项目当前仅支持 Nginx
   :::
 
-  ![](/img/20241014120805.png)
+  ![PHP 异步项目创建表单](/img/20241014120805.png)
 
   :::info[说明]
   - 绑定域名：填写站点域名，如`bt.cn`,`www.bt.cn`等，多个域名请换行填写，支持泛域名`*.bt.cn`，如需自定义端口请填写`域名:端口`，如`www.bt.cn:8080`。
@@ -94,7 +94,7 @@ import TabItem from '@theme/TabItem';
   <TabItem value="一键部署" label="一键部署❤">
   宝塔面板支持部分开源项目一键部署，您只需要填写域名，即可一键部署。
   
-  ![](/img/20241014121539.png)
+  ![开源项目一键部署表单](/img/20241014121539.png)
 
   :::info[说明]
   - 绑定域名：填写站点域名，如`bt.cn`,`www.bt.cn`等，多个域名请换行填写，支持泛域名`*.bt.cn`，如需自定义端口请填写`域名:端口`，如`www.bt.cn:8080`。
@@ -106,13 +106,13 @@ import TabItem from '@theme/TabItem';
   <TabItem value="应用环境包" label="应用环境包">
   部分应用开发者提供了预构建的环境包，具体请咨询对应开发者。
 
-  ![](/img/20241014142330.png)
+  ![应用环境包创建表单](/img/20241014142330.png)
 
   </TabItem>
   <TabItem value="批量创建" label="批量创建">
   批量创建站点
 
-  ![](/img/20241014142558.png)
+  ![批量创建站点表单](/img/20241014142558.png)
 
   :::info[说明]
   - 批量格式：域名|根目录|FTP|数据库|PHP版本

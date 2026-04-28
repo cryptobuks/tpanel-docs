@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 安装面板
+title: 快速安装宝塔面板（BT Panel）
+description: 宝塔面板（BT Panel）10.0 Linux 版一键安装教程，适用于 CentOS、Ubuntu、Debian、AlmaLinux、RockyLinux 等主流发行版，完成后获得 8888 端口的 Web 可视化运维管理面板。
+keywords: [宝塔面板, BT Panel, 10.0, 安装, Linux, 一键安装]
+tags: [安装, 快速开始]
 ---
 # 安装面板
 ## 操作场景
@@ -29,7 +32,7 @@ description: 安装面板
     ```
     - 稳定版：推荐公司、企事业单位及生产环境使用，特别注重安全和稳定性，只修BUG，不加新功能
     :::
-    ![](/img/bt-install.png)
+    ![粘贴宝塔面板安装命令后回车执行示例](/img/bt-install.png)
 
 3. 安装程序执行后将会提示`Do you want to install Bt-Panel to the /www directory now?(y/n)`，输入`y`回车确认，等待面板自动安装完成
 4. 安装完成后，终端将会提示相关登录信息，如下图所示

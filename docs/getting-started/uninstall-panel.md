@@ -1,6 +1,9 @@
 ---
 sidebar_position: 10
-description: 安全卸载宝塔面板的步骤与注意事项
+title: 安全卸载宝塔面板
+description: 介绍如何使用官方脚本安全卸载宝塔面板（BT Panel），包含面板本体、Nginx/MySQL/PHP 等环境及项目文件的清理顺序与注意事项，避免留下残余进程。
+keywords: [宝塔面板, BT Panel, 卸载面板, 面板清理, 环境卸载]
+tags: [运维, 面板设置]
 ---
 # 如何卸载宝塔面板
 

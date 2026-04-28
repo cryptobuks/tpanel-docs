@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 如何在宝塔面板中创建站点
+title: 在宝塔面板中快速创建站点
+description: 介绍如何在宝塔面板（BT Panel）10.0 中快速创建一个 Web 站点，包含绑定域名、设置根目录、选择 PHP 版本、创建 FTP 与数据库账号的完整流程。
+keywords: [宝塔面板, BT Panel, 创建站点, 绑定域名, PHP 站点, FTP, 数据库]
+tags: [站点管理, 快速开始]
 ---
 # 快速创建站点
 本文将介绍如何在宝塔面板中快速创建网站。

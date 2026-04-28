@@ -1,6 +1,9 @@
 ---
 sidebar_position: 8
-description: 更新宝塔面板
+title: 如何更新宝塔面板
+description: 介绍如何将宝塔面板（BT Panel）10.0 升级到最新版本，含面板界面一键更新与 SSH 命令行手动更新两种方式，以及更新失败时的常见原因与处理。
+keywords: [宝塔面板, BT Panel, 10.0, 面板更新, 版本升级]
+tags: [运维, 面板设置]
 ---
 # 如何更新面板
 ## 操作场景

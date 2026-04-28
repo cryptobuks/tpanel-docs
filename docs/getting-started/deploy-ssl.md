@@ -1,6 +1,9 @@
 ---
 sidebar_position: 4
-description: 如何为站点部署 SSL 证书
+title: 在宝塔面板中为站点部署 SSL 证书
+description: 介绍如何在宝塔面板（BT Panel）中为站点申请并部署 SSL 证书（含 Let's Encrypt 免费证书与付费证书），实现网站 HTTPS 加密访问与自动续期。
+keywords: [宝塔面板, BT Panel, SSL 证书, HTTPS, Let's Encrypt, 证书部署]
+tags: [SSL, 安全, 快速开始]
 ---
 # 部署 SSL 证书
 SSL 证书是用于加密网站数据传输的加密证书，它能够保证网站数据传输的安全性，防止数据被窃取或篡改。宝塔面板支持为站点部署 SSL 证书，您可以通过`站点设置`中的`SSL 证书`功能来为站点部署 SSL 证书。

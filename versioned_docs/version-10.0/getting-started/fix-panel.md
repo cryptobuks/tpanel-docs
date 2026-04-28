@@ -1,6 +1,9 @@
 ---
 sidebar_position: 9
-description: 遇到异常时，可尝试修复宝塔面板
+title: 如何修复宝塔面板
+description: 介绍宝塔面板（BT Panel）10.0 出现面板打不开、服务异常、插件报错等问题时的修复脚本与手动恢复步骤，适用于 Linux 与 Windows 面板。
+keywords: [宝塔面板, BT Panel, 10.0, 面板修复, 面板报错, 服务异常]
+tags: [故障排查, 运维]
 ---
 # 如何修复面板
 ## 操作场景

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 安装Nginx/Apache/MySQL/PHP等基础环境
+title: 在宝塔面板中安装基础环境
+description: 介绍首次登录宝塔面板（BT Panel）后如何一键安装 LNMP / LAMP 等基础环境，包含 Nginx、Apache、MySQL、PHP、phpMyAdmin 等常用套件的选型与安装。
+keywords: [宝塔面板, BT Panel, LNMP, LAMP, Nginx, Apache, MySQL, PHP]
+tags: [环境安装, 快速开始]
 ---
 # 安装基础环境
 本文档将为您介绍如何安装网站常用基础环境，包括Nginx/Apache/MySQL/PHP等，通常来讲首次登录面板后会弹出引导提示您安装基础环境，如您当时未安装，您也可以通过本文档指引进行安装。
