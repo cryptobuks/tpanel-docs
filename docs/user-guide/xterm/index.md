@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "终端"
-description: 宝塔面板（BT Panel）SSH 终端模块「终端」操作指南。SSH 终端工具。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 终端]
-tags: [终端]
+title: "宝塔面板在线 SSH 终端与 Web Shell"
+description: 介绍宝塔面板（BT Panel）内置的在线 SSH 终端（Web Shell / xterm）使用方法，无需本地客户端即可在浏览器中连接服务器，执行命令、传输文件与查看进程。
+keywords: [宝塔面板, BT Panel, SSH 终端, Web Shell, xterm, 服务器连接]
+tags: [SSH终端, Web Shell, 远程连接]
 ---
 # 终端
 

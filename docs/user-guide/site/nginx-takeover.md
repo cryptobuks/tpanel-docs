@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "Nginx 接管"
-description: 通过宝塔面板的 Nginx 接管功能，轻松接管本机通过其他方式安装的 Nginx 服务，实现统一管理
-keywords: [宝塔面板, "BT Panel", 网站管理, Nginx, 接管]
-tags: [宝塔面板, Nginx, 接管, 运维, 网站管理]
+title: "宝塔面板 Nginx 接管本机已装 Nginx"
+description: 通过宝塔面板（BT Panel）Nginx 接管功能，将本机通过其他方式（源码 / yum / apt）安装的 Nginx 服务纳入面板管理，实现配置可视化、站点统一运维与插件免重装。
+keywords: [宝塔面板, BT Panel, Nginx 接管, 外部 Nginx, Nginx 管理, 网站运维]
+tags: [网站管理, Nginx, 接管, 运维]
 ---
 
 # Nginx 接管

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "安装 Web 服务器"
-description: 宝塔面板（BT Panel）网站管理模块「安装 Web 服务器」操作指南。安装 Web 服务器。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, Web, 安装, 服务器]
-tags: [网站管理, Web, 安装, 服务器]
+title: "宝塔面板安装 Web 服务器（Nginx / Apache）"
+description: 介绍如何在宝塔面板（BT Panel）中安装 Nginx、Apache、PHP、MySQL 等 Web 服务器与运行环境，包含一键 LNMP/LEMP/LAMP 选择、版本选型、编译安装与快速安装差异。
+keywords: [宝塔面板, BT Panel, 安装 Nginx, 安装 Apache, LNMP, LEMP, LAMP, Web 服务器, PHP, MySQL]
+tags: [网站管理, Nginx, Apache, LNMP, 运行环境]
 ---
 # 安装 Web 服务器
 

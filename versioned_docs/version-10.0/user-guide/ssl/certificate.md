@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "证书管理"
-description: 宝塔面板（BT Panel）SSL 证书管理模块「证书管理」操作指南。证书管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", SSL证书, 证书管理]
-tags: [SSL证书, 证书管理]
+title: "宝塔面板 SSL 证书申请与管理"
+description: 介绍如何在宝塔面板（BT Panel）中申请、续签、上传与一键部署 SSL/HTTPS 证书，支持 Let's Encrypt、LiteSSL、阿里云 / 腾讯云 / TrustAsia 等多品牌证书，含证书同步与多平台部署。
+keywords: [宝塔面板, BT Panel, SSL 证书, HTTPS, Let's Encrypt, LiteSSL, 证书部署, 证书续签]
+tags: [SSL证书, HTTPS, 证书管理]
 ---
 
 # 证书管理

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "添加站点"
-description: 宝塔面板（BT Panel）网站管理模块「添加站点」操作指南。创建 PHP 网站。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 添加站点]
-tags: [网站管理, 添加站点]
+title: "宝塔面板添加网站（创建 PHP 站点）"
+description: 详细介绍如何在宝塔面板（BT Panel）中添加网站，包含域名绑定、根目录设置、PHP 版本选择、数据库创建与 FTP 账号设置等完整步骤，适用于 WordPress 与 PHP 类项目快速上线。
+keywords: [宝塔面板, BT Panel, 添加网站, 创建站点, PHP 网站, WordPress, 域名绑定]
+tags: [网站管理, 添加网站, PHP, WordPress]
 ---
 # 添加站点
 

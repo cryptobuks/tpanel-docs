@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
-title: "反向代理"
-description: 宝塔面板（BT Panel）网站管理模块「反向代理」操作指南。反向代理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 反向代理]
-tags: [网站管理, 反向代理]
+title: "宝塔面板反向代理配置指南"
+description: 详细介绍如何在宝塔面板（BT Panel）中为网站配置反向代理（Nginx Reverse Proxy），包含代理 URL、添加请求头、发送域名、WebSocket 与缓存设置，适用于后端服务、API 网关与 Node.js 项目。
+keywords: [宝塔面板, BT Panel, 反向代理, Nginx Reverse Proxy, proxy_pass, WebSocket, 代理配置]
+tags: [网站管理, 反向代理, Nginx, WebSocket]
 ---
 # 反向代理
 

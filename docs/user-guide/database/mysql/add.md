@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "添加数据库"
-description: 宝塔面板（BT Panel）数据库管理模块「添加数据库」操作指南。添加数据库。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 数据库, 添加数据库]
-tags: [数据库, 添加数据库]
+title: "宝塔面板添加 MySQL 数据库"
+description: 介绍如何在宝塔面板（BT Panel）中添加与创建 MySQL 数据库，包含数据库名、账号与密码设置、访问权限限制、从备份文件恢复与与网站绑定的完整步骤。
+keywords: [宝塔面板, BT Panel, MySQL, 添加数据库, 创建数据库, 数据库账号, 数据库访问权限]
+tags: [数据库, MySQL, 添加数据库]
 ---
 
 # 添加数据库

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "计划任务"
-description: 宝塔面板（BT Panel）计划任务模块「计划任务」操作指南。计划任务。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 计划任务]
-tags: [计划任务]
+title: "宝塔面板计划任务 cron 设置指南"
+description: 详细介绍如何在宝塔面板（BT Panel）中创建与管理计划任务，支持 Shell 脚本、网站备份、数据库备份、日志切割与访问 URL 等多种任务类型，简化 cron 配置并提供执行日志查看。
+keywords: [宝塔面板, BT Panel, 计划任务, cron, 定时任务, Shell 脚本, 网站备份, 日志切割]
+tags: [计划任务, cron, 定时任务]
 ---
 
 # 计划任务
