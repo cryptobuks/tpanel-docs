@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "Docker 网站部署教程"
-description: 宝塔面板（BT Panel）Docker 容器管理模块「Docker 网站部署教程」操作指南。Docker网站使用教程。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", Docker, 网站部署教程]
-tags: [Docker, 网站部署教程]
+title: "Docker 网站部署教程·PHP/Java/Python/Go"
+description: 使用宝塔面板 Docker 管理器部署 PHP、Java、Python、Go 网站项目的实战教程，含 WordPress + MySQL 容器创建、项目文件上传、数据库连接与访问测试全流程。
+keywords: [Docker 部署网站, Docker WordPress 部署, Docker Java 项目, Docker Python 部署, 宝塔 Docker 建站]
+tags: [Docker, 网站部署, 容器建站]
 ---
 
 # Docker 网站部署教程

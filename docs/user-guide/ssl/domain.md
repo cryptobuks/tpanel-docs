@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "域名管理"
-description: 宝塔面板（BT Panel）SSL 证书管理模块「域名管理」操作指南。域名管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", SSL证书, 域名管理]
-tags: [SSL证书, 域名管理]
+title: "SSL 域名与 DNS 接口管理"
+description: 在宝塔面板 SSL 证书管理中维护域名列表与 DNS 服务商 API 接口，为 Let's Encrypt 、泛域名证书与 DNS-01 验证提供自动認证能力。
+keywords: [SSL DNS 接口, 泛域名证书, DNS-01 验证, Let's Encrypt 申请, 宝塔面板 SSL]
+tags: [SSL 证书, DNS 接口]
 ---
 
 # 域名管理

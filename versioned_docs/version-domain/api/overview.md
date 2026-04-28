@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "概览"
-description: 宝塔面板（BT Panel）API 接口模块「概览」操作指南。域名服务API接口概览。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 概览]
-tags: [API, 概览]
+title: "堆塔域名 API 概览与签名认证"
+description: 堆塔域名 API 调用总览：接口地址 https://dmp.bt.cn/，仅支持 HTTPS，每账号每日 2000 次限额，含 HMAC-SHA256 签名计算示例与 API 密钥获取入口说明。
+keywords: [堆塔域名 API, dmp.bt.cn, HMAC-SHA256 签名, API 调用限额, 堆塔 DNS API]
+tags: [域名 API, 接口概览]
 ---
 
 # 概览

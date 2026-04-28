@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: "脚本库"
-description: 宝塔面板（BT Panel）计划任务模块「脚本库」操作指南。脚本库。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+description: 在宝塔面板（BT Panel）「计划任务 → 脚本库」中使用官方脚本或上传自定义 Python / Shell 脚本，支持脚本参数、返回类型与编码声明，供计划任务反复调用。
 keywords: [宝塔面板, "BT Panel", 计划任务, 脚本库]
-tags: [计划任务, 脚本库]
+tags: [计划任务, 脚本管理]
 ---
 
 # 脚本库

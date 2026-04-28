@@ -1,12 +1,12 @@
 ---
 sidebar_position: 2
-title: "域名解析托管到宝塔"
-description: 宝塔面板（BT Panel）面板使用模块「域名解析托管到宝塔」操作指南。域名解析托管到宝塔 - 将域名的解析权托管在宝塔并进行管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用]
-tags: [面板使用]
+title: "将域名解析托管到堆塔"
+description: 在堆塔域名后台添加二级域名并将 NS 修改为 ns1.baotadns.com 与 ns2.baotadns.com，实现将 DNS 解析权托管到堆塔 DNS，24–48 小时内生效，供后续解析记录增删改查。
+keywords: [域名托管堆塔 DNS, baotadns NS, 堆塔域名解析托管, 添加域名, NS 服务器修改]
+tags: [域名使用, DNS 托管]
 ---
 
-# 域名解析托管到宝塔
+# 域名解析托管到堆塔
 
 ## 操作场景
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-title: "自动部署"
-description: 宝塔面板（BT Panel）SSL 证书管理模块「自动部署」操作指南。自动部署。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", SSL证书, 自动部署]
-tags: [SSL证书, 自动部署]
+title: "SSL 证书自动部署"
+description: 宝塔面板 9.4.0+ SSL 自动部署教程：上传证书至宝塔云端，官网后台创建同步任务获取密钥，目标服务器创建部署任务为多个站点自动同步及更新证书。
+keywords: [SSL 自动部署, SSL 证书同步, 宝塔云端证书托管, SSL 多服务器同步, 证书自动更新]
+tags: [SSL 证书, 自动部署]
 ---
 
 # 自动部署

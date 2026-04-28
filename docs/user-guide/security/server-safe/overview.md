@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
 title: "服务器安全概览"
-description: 宝塔面板（BT Panel）安全防护模块「服务器安全概览」操作指南。服务器安全概览 - 查看和管理服务器安全状态。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, 服务器安全概览]
-tags: [安全防护, 服务器安全概览]
+description: 宝塔面板服务器安全模块提供综合安全评分，包含 SSH 防爆破、root 登录限制、密码复杂度、面板 SSL、动态口令与登录告警等检查项，并展示 SSH 登录记录供追溯异常。
+keywords: [服务器安全评分, SSH 防爆破, 面板安全加固, 动态口令 TOTP, SSH 登录记录]
+tags: [服务器安全, 安全评分]
 slug: /user-guide/security/server-safe/
 ---
 

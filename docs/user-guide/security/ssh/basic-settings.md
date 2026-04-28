@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "基础设置"
-description: 宝塔面板（BT Panel）安全防护模块「基础设置」操作指南。基础设置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, 基础设置]
-tags: [安全防护, 基础设置]
+title: "SSH 基础设置"
+description: 在宝塔面板中修改 SSH 端口、启用/禁用 root 登录与密码/密钥登录、开启 SSH 登录告警，并查看实时登录成功与失败记录，加固远程运维访问。
+keywords: [SSH 端口修改, SSH 密钥登录, root 登录限制, SSH 登录告警, 宝塔面板 SSH]
+tags: [SSH 管理, 远程运维]
 ---
 
 # 基础设置

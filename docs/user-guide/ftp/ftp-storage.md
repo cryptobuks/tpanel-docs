@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: "FTP 存储空间"
-description: 使用宝塔面板 FTP 存储空间功能，将备份数据存放至另一台服务器，解决本地存储空间不足的问题
-keywords: [宝塔面板, "BT Panel", FTP, 存储空间]
-tags: [FTP, 存储空间, 备份, 运维]
+description: 使用宝塔面板 FTP 存储空间功能，将站点、数据库与文件备份数据通过 FTP 上传至独立的远端服务器，缓解本地磁盘容量瓶颈并实现异地备份与异机容灾。
+keywords: [FTP 存储空间, 宝塔面板异地备份, FTP 远程备份, 备份扩容, 远端 FTP 服务器]
+tags: [FTP, 备份还原]
 ---
 
 # FTP 存储空间

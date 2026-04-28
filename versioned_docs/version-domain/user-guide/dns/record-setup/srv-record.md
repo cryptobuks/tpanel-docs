@@ -1,9 +1,9 @@
 ---
 sidebar_position: 7
-title: "设置SRV记录"
-description: 宝塔面板（BT Panel）面板使用模块「设置SRV记录」操作指南。设置SRV记录 - 标识某台服务器使用了某个服务。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, SRV, 设置, 记录]
-tags: [面板使用, SRV, 设置, 记录]
+title: "添加 SRV 记录：发布服务位置与端口"
+description: 通过 SRV 记录发布服务名.协议类型（如 _sip._tcp）与优先级/权重/端口/主机名，常用于 VoIP、Active Directory 、SIP 等服务发现场景。
+keywords: [SRV 记录设置, _sip._tcp, 服务发现 DNS, AD 域服务器, 堆塔 SRV]
+tags: [DNS 记录设置, SRV 记录]
 ---
 
 # 设置SRV记录

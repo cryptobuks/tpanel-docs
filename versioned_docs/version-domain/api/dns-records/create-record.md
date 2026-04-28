@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
-title: "创建解析记录"
-description: 宝塔面板（BT Panel）API 接口模块「创建解析记录」操作指南。创建解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 创建解析记录]
-tags: [API, 创建解析记录]
+title: "API·创建 DNS 解析记录"
+description: POST /api/v1/dns/record/create 接口，为指定域名创建 A/AAAA/CNAME/MX/TXT/NS/SRV 等类型解析记录，支持设置 MX 优先级、TTL、线路 view_id 与备注。
+keywords: [DNS API 创建记录, A 记录 API, CNAME API, MX TTL 参数, dns/record/create]
+tags: [域名 API, 解析记录]
 ---
 
 # 创建解析记录

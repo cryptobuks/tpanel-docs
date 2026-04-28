@@ -1,9 +1,9 @@
 ---
 sidebar_position: 7
-title: "默认文档"
-description: 宝塔面板（BT Panel）网站管理模块「默认文档」操作指南。站点默认文档。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 默认文档]
-tags: [网站管理, 默认文档]
+title: "站点默认文档设置"
+description: 在宝塔面板站点配置中管理 index.php、index.html、default.html 等默认文档，调整匹配优先级、新增自定义首页文件，确保根 URL 访问时返回正确的入口页面。
+keywords: [默认文档, index.php 设置, 站点首页文件, 宝塔面板默认页面, 首页优先级]
+tags: [站点配置, 默认文档]
 ---
 # 默认文档
 

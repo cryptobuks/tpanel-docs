@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "域名状态"
-description: 宝塔面板（BT Panel）常见问题排查模块「域名状态」操作指南。域名状态相关 - 了解各种域名状态的含义和解决方法。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 常见问题, 域名状态]
-tags: [常见问题, 域名状态]
+title: "WHOIS 域名状态含义与处理方法"
+description: 详解 WHOIS 中常见域名状态 OK/addPeriod/autoRenewPeriod/clientHold/serverHold/INACTIVE 等含义与应对方法，区分注册商 client 与注册局 server 发起的状态锁。
+keywords: [域名状态, WHOIS 状态查询, clientHold, serverHold, addPeriod 含义]
+tags: [域名 FAQ, 域名状态]
 ---
 
 # 域名状态

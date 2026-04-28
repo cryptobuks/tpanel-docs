@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
 title: "Docker 容器编排备份与还原"
-description: 宝塔面板（BT Panel）Docker 容器管理模块「Docker 容器编排备份与还原」操作指南。Docker 容器编排备份与还原，实现跨服务器迁移。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", Docker]
-tags: [Docker, 容器编排, 备份, 还原, 迁移]
+description: 宝塔面板 Docker Compose 容器编排备份与跨服务器迁移教程，以 WordPress + MySQL 为例演示从 CentOS 备份、下载还原点并在 Debian 12 上传还原的完整流程。
+keywords: [Docker 容器编排备份, docker compose 迁移, 跨服务器容器还原, WordPress MySQL 备份, CentOS 迁移 Debian]
+tags: [Docker, 容器编排, 备份还原, 跨服务器迁移]
 ---
 
 # Docker 容器编排备份与还原

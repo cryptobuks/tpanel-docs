@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "API密钥管理"
-description: 宝塔面板（BT Panel）API 接口模块「API密钥管理」操作指南。API密钥管理 - 创建和管理域名服务API密钥。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 密钥管理]
-tags: [API, 密钥管理]
+title: "堆塔域名 API 密钥管理"
+description: 在堆塔域名管理控制台创建与管理 API 密钥（Access Key + Secret Key + Account ID），支持 IP 白名单与不同权限范围，用于安全调用域名/DNS 接口。
+keywords: [堆塔域名 API, AccessKey SecretKey, API IP 白名单, 域名 API 密钥, DNS API 调用]
+tags: [域名 API, 密钥管理]
 ---
 
 # API密钥管理

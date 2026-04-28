@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-title: "网站目录"
-description: 宝塔面板（BT Panel）网站管理模块「网站目录」操作指南。设置站点目录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 网站目录]
-tags: [网站管理, 网站目录]
+title: "网站目录与运行目录"
+description: 在宝塔面板调整站点部署目录、设置运行目录（ThinkPHP/Laravel）、防跨站攻击、Git 同步、网站配额与 Nginx WebDav，为站点提供完整的目录管控能力。
+keywords: [网站运行目录, ThinkPHP 运行目录, 防跨站攻击 open_basedir, Git 同步部署, Nginx WebDav]
+tags: [站点配置, 网站目录]
 ---
 # 网站目录
 

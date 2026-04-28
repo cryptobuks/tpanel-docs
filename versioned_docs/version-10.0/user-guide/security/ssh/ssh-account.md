@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "SSH系统账号管理"
-description: 宝塔面板（BT Panel）安全防护模块「SSH系统账号管理」操作指南。SSH系统账号管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, SSH, 系统账号管理]
-tags: [安全防护, SSH, 系统账号管理]
+title: "SSH 系统账号管理"
+description: 宝塔面板企业版提供的 SSH 系统账号管理功能，支持创建系统用户、重置密码、开启防入侵与命令日志记录，集中管理远程登录账号生命周期。
+keywords: [SSH 账号管理, 创建系统用户, SSH 防入侵, SSH 命令审计, 宝塔面板企业版]
+tags: [SSH 管理, 账号管理]
 ---
 
 # SSH系统账号管理

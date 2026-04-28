@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
-title: "伪静态"
-description: 宝塔面板（BT Panel）网站管理模块「伪静态」操作指南。伪静态配置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 伪静态]
-tags: [网站管理, 伪静态]
+title: "站点伪静态规则配置"
+description: 宝塔面板提供 WordPress、ThinkPHP、Laravel、Discuz 等预置伪静态规则，同时支持 Apache/Nginx 自定义伪静态编辑，优化 SEO 与 URL 友好性。
+keywords: [Nginx 伪静态, WordPress 伪静态, ThinkPHP 伪静态, URL rewrite 规则, 宝塔面板伪静态]
+tags: [站点配置, 伪静态]
 ---
 # 伪静态
 

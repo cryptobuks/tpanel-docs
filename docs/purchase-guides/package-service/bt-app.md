@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: 堡塔 APP（宝塔手机客户端）
-description: 宝塔面板（BT Panel）堡塔 APP 手机客户端，支持 iOS 与 Android，随时随地管理服务器站点、数据库、FTP、文件、服务与资源监控。
+description: 堡塔 APP 是宝塔面板（BT Panel）官方手机客户端，支持 iOS 与 Android 两端，可随时随地管理服务器站点、数据库、FTP、文件、计划任务与服务，并实时查看 CPU、内存、磁盘等资源监控。
 keywords: [宝塔面板, BT Panel, 堡塔 APP, 手机管理, iOS, Android, 远程运维]
 tags: [付费插件, 移动运维, APP]
 ---

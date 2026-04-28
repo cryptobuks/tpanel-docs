@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
-title: "设置MX记录"
-description: 宝塔面板（BT Panel）面板使用模块「设置MX记录」操作指南。设置MX记录 - 设置邮件服务器。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, MX, 设置, 记录]
-tags: [面板使用, MX, 设置, 记录]
+title: "添加 MX 记录：配置邮件服务器"
+description: 通过 MX 记录为域名指定邮件服务器主机，详解主机记录选择（@ 与 mail）、MX 优先级与主/备邮件服务器的 fallback 机制，适用于企业邮箱、外挂邮箱场景。
+keywords: [MX 记录设置, 邮件服务器解析, MX 优先级, 企业邮箱 MX, 堆塔 MX 记录]
+tags: [DNS 记录设置, MX 记录]
 ---
 
 # 设置MX记录

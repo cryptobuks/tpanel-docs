@@ -1,9 +1,9 @@
 ---
 sidebar_position: 7
-title: "隐私保护"
-description: 宝塔面板（BT Panel）常见问题排查模块「隐私保护」操作指南。域名隐私保护相关。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 常见问题, 隐私保护]
-tags: [常见问题, 隐私保护]
+title: "域名隐私保护 FAQ"
+description: 说明 .cn 域名隐私保护需 CNNIC 开启付费服务与堆塔域名默认隐私保护机制，介绍 ICANN、欧盟 GDPR 与 Verisign 对 .com / .net 域名 WHOIS 信息的合规处理。
+keywords: [域名隐私保护, .cn 隐私保护, CNNIC 隐私保护, WHOIS 隐藏信息, GDPR 域名信息]
+tags: [域名 FAQ, 隐私保护]
 ---
 # 隐私保护
 

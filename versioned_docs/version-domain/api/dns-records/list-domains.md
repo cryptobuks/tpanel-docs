@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "获取用户DNS域名列表"
-description: 宝塔面板（BT Panel）API 接口模块「获取用户DNS域名列表」操作指南。获取用户DNS域名列表。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, DNS, 获取用户, 域名列表]
-tags: [API, DNS, 获取用户, 域名列表]
+title: "API·获取用户 DNS 域名列表"
+description: POST /api/v1/dns/manage/list_domains 接口，分页获取账户下的域名列表，支持按 full_domain 与 remark 关键字搜索，适用于批量查询与同步。
+keywords: [list_domains API, 域名分页查询, 堆塔域名列表, 域名关键字搜索, DNS API]
+tags: [域名 API, 域名列表]
 ---
 
 # 获取用户DNS域名列表

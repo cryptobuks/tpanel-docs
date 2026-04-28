@@ -1,9 +1,9 @@
 ---
 sidebar_position: 18
-title: "其他设置"
-description: 宝塔面板（BT Panel）网站管理模块「其他设置」操作指南。其他设置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 其他设置]
-tags: [网站管理, 其他设置]
+title: "站点其他设置·Composer/Tomcat/安全请求头"
+description: 宝塔面板站点「其他设置」集成 PHP Composer 依赖管理一键安装与执行、Tomcat 应用服务器关联、Nginx 安全请求头（X-Frame-Options、CSP 等）配置，统一处理一些低频但关键的运维项。
+keywords: [PHP Composer 依赖, Tomcat 配置, Nginx 安全请求头, XSS 防护, 宝塔面板站点设置]
+tags: [站点配置, Composer, Tomcat]
 ---
 # 其他设置
 

@@ -3,7 +3,7 @@ sidebar_position: 10
 title: 克隆 Git 仓库创建网站并实现自动更新
 description: 介绍如何在宝塔面板（BT Panel）中使用 Git 仓库克隆创建网站并配置 Webhook，实现代码推送后站点自动更新，适用于 GitHub、GitLab、Gitee 仓库。
 keywords: [宝塔面板, BT Panel, Git, GitHub, GitLab, Webhook, 自动部署]
-tags: [Git, GitHub, Webhook, 自动部署]
+tags: [实战教程]
 ---
 
 # 克隆 Git 仓库创建网站并实现自动更新

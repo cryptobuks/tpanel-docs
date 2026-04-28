@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "禁Ping"
-description: 宝塔面板（BT Panel）安全防护模块「禁Ping」操作指南。禁Ping。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, Ping]
-tags: [安全防护, Ping]
+title: "禁 Ping"
+description: 在宝塔面板系统防火墙一键开启禁 Ping，让服务器不响应 ICMP 请求，防止外部频繁探测与扫描导致资源消耗与信息泄露。
+keywords: [服务器禁 Ping, ICMP 屏蔽, 防止 ping 扫描, 宝塔面板防火墙, 隐藏服务器]
+tags: [服务器安全, 防火墙]
 ---
 
 # 禁Ping

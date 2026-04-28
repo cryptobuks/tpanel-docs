@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "概览"
-description: 宝塔面板（BT Panel）面板使用模块「概览」操作指南。域名解析管理概览 - 了解DNS解析的基本概念和管理功能。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, 概览]
-tags: [面板使用, 概览]
+title: "域名解析总览与记录类型说明"
+description: 介绍 DNS 解析原理与堆塔域名支持的记录类型（A、AAAA、CNAME、MX、TXT、NS、SRV、CAA 等）及各自适用场景，为后续解析设置提供选型依据。
+keywords: [DNS 解析记录类型, 堆塔域名解析, A 记录与 CNAME, MX 记录, NS 记录]
+tags: [域名使用, DNS 总览]
 slug: /user-guide/dns/
 ---
 

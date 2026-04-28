@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: 域名解析服务器修改到 DNSPod
-description: 宝塔面板（BT Panel）实战教程模块「域名解析服务器修改到腾讯云 DNSPod」操作指南。详细介绍如何将域名的DNS解析服务器从当前堡塔默认DNS修改为DNSPod，包括操作步骤、注意事项和生效时间。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [域名解析, DNSPod, DNS服务器, 域名管理, 宝塔域名, 宝塔面板, "BT Panel", 实战教程]
-tags: [实战教程, DNSPod]
+title: "域名 DNS 服务器修改到腾讯云 DNSPod"
+description: 完整演示如何在腾讯云 DNSPod 控制台添加域名、获取分配的 NS 服务器地址，并在堆塔域名后台修改 NS 记录实现从默认 DNS 迁移至 DNSPod。
+keywords: [域名修改 DNSPod, dnspod NS 设置, 腾讯云 DNS 迁移, DNSPod 托管, 堆塔域名 NS]
+tags: [实战教程, DNS 迁移, DNSPod]
 ---
 
 # 域名解析服务器修改到腾讯云 DNSPod

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 6
-title: "域名故障"
-description: 宝塔面板（BT Panel）常见问题排查模块「域名故障」操作指南。域名故障相关（Serverhold、Cilenthold、无法访问等）。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 常见问题, 域名故障]
-tags: [常见问题, 域名故障]
+title: "域名无法访问与 ServerHold/ClientHold 故障排查"
+description: 域名无法访问时通过 DNSPod 检测工具诊断，针对新注册与非新注册域名的 ServerHold、ClientHold 状态分别提供实名审核、命名审核与客服介入处理路径。
+keywords: [域名 ServerHold, 域名 ClientHold, 域名无法访问, 域名故障排查, DNSPod 检测]
+tags: [域名 FAQ, 域名故障]
 ---
 # 域名故障
 

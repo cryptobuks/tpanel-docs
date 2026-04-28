@@ -3,7 +3,7 @@ sidebar_position: 3
 title: 宝塔 Linux 面板 Java 项目部署教程
 description: 宝塔面板（BT Panel）Linux 环境下部署 Java 项目的完整教程，包含 Tomcat 与 Spring Boot 两种部署方式、JDK 安装、MySQL 数据库配置与反向代理设置。
 keywords: [宝塔面板, BT Panel, Java, Tomcat, Spring Boot, JDK, MySQL, 项目部署]
-tags: [Java, 项目部署, Tomcat, Spring Boot]
+tags: [实战教程]
 ---
 
 # Java 项目部署教程（linux 面板）

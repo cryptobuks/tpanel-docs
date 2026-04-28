@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "启用防火墙"
-description: 宝塔面板（BT Panel）安全防护模块「启用防火墙」操作指南。启用防火墙。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, 启用防火墙]
-tags: [安全防护, 启用防火墙]
+title: "启用系统防火墙"
+description: 在宝塔面板系统防火墙模块通过一键开关启用或关闭 Linux 系统防火墙（firewalld 或 iptables），快速生效服务器边界访问控制能力，作为后续放行端口、配置规则的前置步骤。
+keywords: [开启防火墙, 宝塔面板 firewall, firewalld 启用, iptables 开关, Linux 防火墙]
+tags: [系统防火墙, 服务器安全]
 ---
 
 # 启用防火墙

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 38
 title: OpenClaw Docker 应用使用教程
-description: 宝塔面板（BT Panel）OpenClaw Docker 应用的安装与使用方法，包含镜像拉取、容器启动、机器人接入与常见问题解决方案。
+description: 宝塔面板（BT Panel）OpenClaw Docker 应用的完整安装与使用教程，包含镜像拉取、容器启动参数、Clawdbot 机器人接入流程，以及容器日志、端口占用与升级失败等常见问题解决方案。
 keywords: [宝塔面板, BT Panel, OpenClaw, Docker, AI 机器人, Clawdbot]
 tags: [OpenClaw, Docker, 机器人, 问题排查]
 ---

@@ -3,7 +3,7 @@ sidebar_position: 11
 title: Dify 应用低版本迁移帮助
 description: 在宝塔面板（BT Panel）Docker 环境中将 Dify 从 1.1.0 升级迁移至 1.1.3 的完整步骤与注意事项，含数据备份、环境变量处理与迁移验证。
 keywords: [宝塔面板, BT Panel, Docker, Dify, 应用迁移, 版本升级]
-tags: [Docker, Dify, 应用迁移]
+tags: [实战教程]
 ---
 
 # Docker 应用 Dify 低版本迁移帮助

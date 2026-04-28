@@ -1,9 +1,9 @@
 ---
 sidebar_position: 8
-title: "删除解析记录"
-description: 宝塔面板（BT Panel）API 接口模块「删除解析记录」操作指南。删除解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 删除解析记录]
-tags: [API, 删除解析记录]
+title: "API·删除 DNS 解析记录"
+description: POST /api/v1/dns/record/delete 接口，以 record_id、domain_id、domain_type 为参数删除指定 DNS 解析记录，删除后立即停止解析且不可恢复，调用前需确认。
+keywords: [DNS API 删除记录, dns/record/delete, record_id 参数, 堆塔 DNS 接口, 不可逆删除]
+tags: [域名 API, 解析记录]
 ---
 
 # 删除解析记录

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "设置禁止更新锁"
-description: 宝塔面板（BT Panel）面板使用模块「设置禁止更新锁」操作指南。设置禁止更新锁 - 保护域名信息不被恶意修改。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, 设置禁止更新锁]
-tags: [面板使用, 设置禁止更新锁]
+title: "设置域名禁止更新锁（clientUpdateProhibited）"
+description: 开启 clientUpdateProhibited 锁后，域名联系人信息、DNS 服务器设置、状态变更等信息均不可被修改，适用于防止账号被盗后 DNS 被篡改场景。
+keywords: [禁止更新锁, clientUpdateProhibited, 域名防篡改, 域名信息锁定, 堆塔更新锁]
+tags: [域名安全, 更新锁]
 ---
 
 # 设置禁止更新锁

@@ -3,7 +3,7 @@ sidebar_position: 7
 title: 宝塔面板调整版本发布计划公告
 description: 宝塔面板（BT Panel）调整版本发布计划：每年 7 月 24 日发布稳定版（LTS 长期支持版），取消测试版发布，以保证版本质量与用户体验。
 keywords: [宝塔面板, BT Panel, 版本发布, LTS, 稳定版, 公告]
-tags: [版本发布, 稳定版, LTS]
+tags: [官方公告]
 ---
 # 关于宝塔面板调整版本发布计划的公告
 

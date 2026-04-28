@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-title: "设置CNAME记录"
-description: 宝塔面板（BT Panel）面板使用模块「设置CNAME记录」操作指南。设置CNAME记录 - 将域名指向另一个域名。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, CNAME, 设置, 记录]
-tags: [面板使用, CNAME, 设置, 记录]
+title: "添加 CNAME 记录：别名指向其他域名"
+description: 使用 CNAME 将主机记录别名指向另一个域名，适用 CDN 加速、企业邮箱等场景；提醒 @ 记录对 MX 的影响与多线路、权重、TTL 配置。
+keywords: [CNAME 记录设置, 域名别名, CDN CNAME, 企业邮箱 CNAME, 堆塔 CNAME]
+tags: [DNS 记录设置, CNAME 记录]
 ---
 
 # 设置CNAME记录

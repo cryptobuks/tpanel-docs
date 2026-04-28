@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "总览"
-description: 宝塔面板（BT Panel）Docker 容器管理模块「总览」操作指南。总览运行容器和服务器状态。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", Docker, 总览]
-tags: [Docker, 总览]
+title: "Docker 总览"
+description: 在宝塔面板 Docker 总览页集中查看服务器 CPU、内存资源使用情况与全部运行中容器的运行状态，快速掌握 Docker 环境负载。
+keywords: [宝塔面板 Docker 总览, BT Panel Docker, 容器资源监控, Docker 运行状态, 服务器 CPU 内存]
+tags: [Docker, 资源监控]
 ---
 # 总览
 

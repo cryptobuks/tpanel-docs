@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "设置AAAA记录"
-description: 宝塔面板（BT Panel）面板使用模块「设置AAAA记录」操作指南。设置AAAA记录 - 将域名指向IPv6地址。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, AAAA, 设置, 记录]
-tags: [面板使用, AAAA, 设置, 记录]
+title: "添加 AAAA 记录：域名指向 IPv6 地址"
+description: 在堡塔域名解析后台添加 AAAA 记录将主机记录指向 IPv6 地址，详解主机记录、默认与运营商分线路设置、IPv6 记录值填写规范与 TTL 选型，适用于双栈与纯 IPv6 站点接入场景。
+keywords: [AAAA 记录设置, 域名 IPv6 解析, IPv6 DNS 记录, 堆塔 AAAA 记录]
+tags: [DNS 记录设置, AAAA 记录]
 ---
 
 # 设置AAAA记录

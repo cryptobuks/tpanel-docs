@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
-title: "SSL"
-description: 宝塔面板（BT Panel）网站管理模块「SSL」操作指南。配置站点 SSL 证书。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, SSL]
-tags: [网站管理, SSL]
+title: "网站 SSL 证书部署"
+description: 在宝塔面板为网站部署第三方 SSL 证书、生成 Let's Encrypt 免费证书与导入 PEM/KEY，启用 HTTPS 加密与强制跳转，保障传输安全与 SEO。
+keywords: [网站 SSL 部署, Let's Encrypt 免费证书, HTTPS 启用, PEM 证书导入, 宝塔面板 SSL]
+tags: [站点配置, SSL 证书, HTTPS]
 ---
 # SSL
 

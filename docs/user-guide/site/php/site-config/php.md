@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
-title: "PHP"
-description: 宝塔面板（BT Panel）网站管理模块「PHP」操作指南。配置站点 PHP 环境。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, PHP]
-tags: [网站管理, PHP]
+title: "站点 PHP 环境配置"
+description: 在宝塔面板为站点切换 PHP 版本、开启 Session 隔离、配置站点防护，实时监控木马与漏洞入侵行为，支持多 PHP 版本并行与纯静态运行。
+keywords: [站点 PHP 版本切换, PHP Session 隔离, 站点木马防护, PHP-FPM 配置, 宝塔面板 PHP]
+tags: [站点配置, PHP 管理]
 ---
 # PHP
 

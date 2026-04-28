@@ -1,9 +1,9 @@
 ---
 sidebar_position: 7
-title: "DNSSEC 配置"
-description: 宝塔面板（BT Panel）面板使用模块「DNSSEC 配置」操作指南。域名系统安全扩展（DNSSEC）配置 - 如何为域名配置DNSSEC以提高DNS安全性。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, DNSSEC, 配置]
-tags: [面板使用, DNSSEC, 配置]
+title: "为域名配置 DNSSEC 与 DS 记录"
+description: 在堆塔作为注册商为域名添加 DS 记录以启用 DNSSEC，配合三方 DNS 服务商（CloudFlare、阿里云 DNS 等）的签名能力防范 DNS 劫持与缓存污染，含原理与前提条件说明。
+keywords: [DNSSEC 配置, DS 记录添加, 防止 DNS 劫持, DNS 安全扩展, 堆塔 DNSSEC]
+tags: [域名使用, DNS 安全, DNSSEC]
 ---
 
 # DNSSEC 配置

@@ -3,7 +3,7 @@ sidebar_position: 1
 title: 宝塔面板常见问题汇总
 description: 宝塔面板（BT Panel）使用过程中的高频问题与解决方案汇总，涵盖登录、安装、升级、服务异常、网络、管理控制台等高频场景，供用户与 AI 快速检索。
 keywords: [宝塔面板, 常见问题, FAQ, 故障排查, 问题解决]
-tags: [FAQ, 常见问题, 故障排查]
+tags: [常见问题 FAQ, 故障排查]
 ---
 
 # 常见问题汇总

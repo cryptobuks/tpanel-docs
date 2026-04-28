@@ -1,8 +1,8 @@
 ---
 sidebar_position: 2
-title: "应用商店"
-description: 宝塔面板（BT Panel）Docker 容器管理模块「应用商店」操作指南。部署和管理 Docker 应用。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", Docker, 应用商店]
+title: "Docker 应用商店"
+description: 宝塔面板 Docker 应用商店提供 200+ 一键安装应用，包括建站、数据库、开源工具与企业服务镜像，免配置完成部署并集中管理已安装应用。
+keywords: [宝塔 Docker 应用商店, Docker 一键部署, 安装 docker 应用, docker compose 镜像, 宝塔一键安装]
 tags: [Docker, 应用商店]
 ---
 # 应用商店

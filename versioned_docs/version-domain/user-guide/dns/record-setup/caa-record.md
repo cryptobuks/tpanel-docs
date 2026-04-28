@@ -1,9 +1,9 @@
 ---
 sidebar_position: 8
-title: "设置CAA记录"
-description: 宝塔面板（BT Panel）面板使用模块「设置CAA记录」操作指南。设置CAA记录 - 授权指定CA机构为域名签发SSL证书。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, CAA, 设置, 记录]
-tags: [面板使用, CAA, 设置, 记录]
+title: "添加 CAA 记录：授权指定 CA 签发 SSL"
+description: 在堆塔 DNS 后台添加 CAA 记录，授权指定 CA 机构为域名签发 SSL 证书，防止证书错误签发；说明 flag/tag/value 格式、issue/issuewild/iodef 与多条记录用法。
+keywords: [CAA 记录设置, SSL 证书授权 CA, CAA flag tag value, 防止证书错误签发, 堆塔 CAA]
+tags: [DNS 记录设置, CAA 记录]
 ---
 
 # 设置CAA记录

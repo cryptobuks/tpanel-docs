@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "安全检测"
-description: 宝塔面板（BT Panel）安全防护模块「安全检测」操作指南。安全检测。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, 安全检测]
-tags: [安全防护, 安全检测]
+title: "Linux 主机安全检测"
+description: 宝塔面板 Linux 安全检测一键运行十二项检查：账号弱口令、SSHD 漏洞、后门、挑矿进程、Rootkit、历史命令与系统日志异常，辅助黑客入侵溯源。
+keywords: [Linux 安全检测, 服务器入侵排查, rootkit 检测, 挑矿进程检测, 宝塔面板后门扫描]
+tags: [主机安全, 安全扫描]
 ---
 
 # 安全检测

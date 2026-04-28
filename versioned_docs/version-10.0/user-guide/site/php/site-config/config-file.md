@@ -1,9 +1,9 @@
 ---
 sidebar_position: 8
-title: "配置文件"
-description: 宝塔面板（BT Panel）网站管理模块「配置文件」操作指南。此处为站点主配置文件，若您不了解配置规则，请勿随意修改。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 配置文件]
-tags: [网站管理, 配置文件]
+title: "站点 Nginx/Apache 配置文件"
+description: 在宝塔面板直接编辑站点 Nginx 或 Apache 主配置文件，灵活调优服务器与增加自定义指令，适用于高级用户定制站点访问与性能参数。
+keywords: [Nginx 配置文件, Apache 配置文件, 站点配置修改, 宝塔面板 Nginx, 自定义站点指令]
+tags: [站点配置, Nginx]
 ---
 # 配置文件
 

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: "AI 终端"
-description: 宝塔面板（BT Panel）SSH 终端模块「AI 终端」操作指南。通过自然语言与 AI 对话，自动生成并执行 Linux 命令，让运维更高效。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: ["AI 终端", 宝塔面板, 智能运维, 自然语言, "Linux 命令", "BT Panel", 终端, AI]
-tags: ["AI 终端", 终端, 智能运维, AI]
+description: 宝塔面板 v11.6 推出的 AI 终端功能，支持以中文自然语言描述需求，自动生成并执行 Linux 命令，高危操作需明确授权，大幅降低运维门槛。
+keywords: [宝塔 AI 终端, 自然语言运维, AI 生成 Linux 命令, 智能 SSH 终端, 宝塔面板 v11.6]
+tags: [终端, AI 运维]
 ---
 
 # AI 终端

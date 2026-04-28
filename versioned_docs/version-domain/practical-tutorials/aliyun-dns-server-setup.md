@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: 域名解析服务器修改到阿里云 DNS
-description: 宝塔面板（BT Panel）实战教程模块「域名解析服务器修改到阿里云 DNS」操作指南。详细介绍如何将域名的DNS解析服务器从当前堡塔默认DNS修改为阿里云 DNS，包括操作步骤、注意事项和生效时间。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [域名解析, 阿里云DNS, DNS服务器, 域名管理, 宝塔域名, 宝塔面板, "BT Panel", 实战教程, DNS]
-tags: [实战教程, DNS]
+title: "域名 DNS 服务器修改到阿里云 DNS"
+description: 完整演示如何在阿里云 DNS 控制台添加域名、获取 ns1.alidns.com 与 ns2.alidns.com，并在堆塔域名后台修改 NS 记录实现从默认 DNS 迁移至阿里云。
+keywords: [域名修改阿里云 DNS, alidns NS 设置, DNS 服务器迁移, 阿里云 DNS 托管, 堆塔域名 NS]
+tags: [实战教程, DNS 迁移, 阿里云 DNS]
 ---
 
 # 域名解析服务器修改到阿里云 DNS

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
 title: "端口防扫描"
-description: 宝塔面板（BT Panel）安全防护模块「端口防扫描」操作指南。端口防扫描。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, 端口防扫描]
-tags: [安全防护, 端口防扫描]
+description: 宝塔面板基于 fail2ban 实现端口防扫描，自动识别并封禁恶意 IP 对服务器的高频端口探测，预防端口渗透与暴力破解攻击。
+keywords: [端口防扫描, fail2ban 配置, 防止端口扫描, IP 自动封禁, 宝塔面板安全]
+tags: [服务器安全, fail2ban]
 ---
 
 # 端口防扫描

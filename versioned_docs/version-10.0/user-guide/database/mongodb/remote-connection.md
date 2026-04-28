@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: "宝塔面板 MongoDB 如何远程数据库"
-description: 宝塔面板（BT Panel）数据库管理模块「宝塔面板 MongoDB 如何远程数据库」操作指南。MongoDB如何远程数据库。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+description: 在宝塔面板（BT Panel）数据库模块为 MongoDB 添加远程数据库连接，含默认 27017 端口、管理员账号与密码填写、服务器互访问权限检查与安装后 MongoDB 默认不开启远程权限说明。
 keywords: [宝塔面板, "BT Panel", 数据库, MongoDB, 如何远程数据库]
-tags: [数据库, MongoDB, 宝塔面板, 如何远程数据库]
+tags: [MongoDB 数据库]
 ---
 
 # 宝塔面板 MongoDB 如何远程数据库

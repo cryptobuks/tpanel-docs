@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "添加外部域名"
-description: 宝塔面板（BT Panel）API 接口模块「添加外部域名」操作指南。添加外部域名。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 添加外部域名]
-tags: [API, 添加外部域名]
+title: "API·添加外部域名"
+description: POST /api/v1/dns/manage/add_external_domain 接口详解，将其他注册商的域名接入堆塔域名管理系统并启用 DNS 解析，包含 full_domain、remark 参数与响应示例。
+keywords: [add_external_domain API, 外部域名接入, 堆塔 DNS 托管, 域名 API 参数, ns_status]
+tags: [域名 API, 域名管理]
 ---
 
 # 添加外部域名

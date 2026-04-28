@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: 宝塔面板无法连接官网问题排查
-description: 宝塔 Linux 面板无法连接官网的常见原因排查与解决方案，涵盖网络、DNS、hosts、代理、离线模式等问题
+description: 宝塔 Linux 面板无法连接官网的完整排查指南，覆盖网络可达性、DNS 解析、hosts 篡改、代理与防火墙、离线模式开关等场景，并给出对应的诊断命令与修复操作。
 keywords: [宝塔面板, 无法连接官网, 网络错误, DNS 解析, hosts, 代理, 离线模式]
 tags: [宝塔面板, 常见问题, 网络故障, 故障排查]
 ---

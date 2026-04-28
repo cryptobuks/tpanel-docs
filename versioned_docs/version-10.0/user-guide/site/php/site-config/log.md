@@ -1,9 +1,9 @@
 ---
 sidebar_position: 16
-title: "网站日志"
-description: 宝塔面板（BT Panel）网站管理模块「网站日志」操作指南。站点日志。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, 网站日志]
-tags: [网站管理, 网站日志]
+title: "网站响应/错误日志与安全分析"
+description: 在宝塔面板查看站点响应日志、错误日志与日志安全分析，含 IP 归属地、UA、状态码、Referer、响应字节数与关键字告警配置。
+keywords: [网站访问日志, Nginx access log, 错误日志分析, IP 归属地查询, 日志关键字告警]
+tags: [站点配置, 网站日志]
 ---
 # 网站日志
 

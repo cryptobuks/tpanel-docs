@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: "宝塔面板 SQL Server 如何远程数据库"
-description: 宝塔面板（BT Panel）数据库管理模块「宝塔面板 SQL Server 如何远程数据库」操作指南。SQL Server如何远程数据库。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+description: 在宝塔面板（BT Panel）数据库模块为 SQL Server 添加远程数据库连接，含默认 1433 端口、管理员账号密码与服务器互访问预检、面板默认不开启远程权限说明。
 keywords: [宝塔面板, "BT Panel", 数据库, SQL, Server, 如何远程数据库]
-tags: [数据库, SQL, Server, 宝塔面板, 如何远程数据库]
+tags: [SQL Server 数据库]
 ---
 
 # 宝塔面板 SQL Server 如何远程数据库

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: 使用 acme.sh 为宝塔面板配置免费 IP HTTPS 证书（面板 SSL）
-description: 详细介绍如何使用 acme.sh 为宝塔面板申请和配置基于 IP 地址的免费 HTTPS 证书，保护面板访问安全。
+description: 完整教程：在 Linux 服务器上通过 acme.sh 为宝塔面板申请与续签基于 IP 地址（无需域名）的免费 HTTPS 证书，并自动写入面板 SSL 配置，全面提升面板登录链路的安全性。
 keywords: [宝塔面板, acme.sh, SSL证书, IP证书, HTTPS, 面板安全]
 tags: [SSL, acme.sh, 安全, 面板配置]
 ---

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: "修改 FTP 用户"
-description: 宝塔面板（BT Panel）FTP 管理模块「修改 FTP 用户」操作指南。如何修改 FTP 用户密码、根目录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", FTP, 修改, 用户]
-tags: [FTP, 修改, 用户]
+description: 在宝塔面板 FTP 用户列表中针对已创建的 FTP 账号修改登录密码、变更根目录指向、调整可访问范围的完整操作步骤，适用于权限收紧、跨站点目录切换与凭据轮换等运维场景。
+keywords: [宝塔面板 FTP, 修改 FTP 密码, 变更 FTP 根目录, FTP 用户管理, FTP 账号调整]
+tags: [FTP, 账号管理]
 ---
 # 修改 FTP 用户
 

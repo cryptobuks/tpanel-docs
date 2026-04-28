@@ -1,9 +1,9 @@
 ---
 sidebar_position: 5
-title: "获取解析记录列表"
-description: 宝塔面板（BT Panel）API 接口模块「获取解析记录列表」操作指南。获取解析记录列表。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 获取解析记录列表]
-tags: [API, 获取解析记录列表]
+title: "API·获取解析记录列表"
+description: POST /api/v1/dns/record/list 接口，获取指定域名下 DNS 解析记录列表，支持按 record/value/type/state/remark 多维度筛选与分页返回。
+keywords: [DNS 解析记录列表, dns/record/list API, 解析记录筛选, 堆塔 DNS 查询, record state]
+tags: [域名 API, 解析记录]
 ---
 
 # 获取解析记录列表

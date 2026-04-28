@@ -3,7 +3,7 @@ sidebar_position: 1
 title: "宝塔面板软件商店一键安装软件"
 description: 介绍如何在宝塔面板（BT Panel）软件商店中一键安装 Nginx、Apache、MySQL、PHP、Docker、Node.js 与业务插件等运行环境与应用，含版本选择、编译/极速安装与依赖处理。
 keywords: [宝塔面板, BT Panel, 软件商店, 应用商店, 一键安装, 运行环境, 插件安装]
-tags: [软件商店, 一键安装, 运行环境]
+tags: [软件商店, 一键部署]
 ---
 # 安装软件
 

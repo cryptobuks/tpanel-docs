@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-title: "clamAV反病毒检测工具"
-description: 宝塔面板（BT Panel）安全防护模块「clamAV反病毒检测工具」操作指南。clamAV反病毒检测工具。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 安全防护, clamAV, 反病毒检测工具]
-tags: [安全防护, clamAV, 反病毒检测工具]
+title: "ClamAV 反病毒检测工具"
+description: 宝塔面板集成开源 ClamAV 反病毒引擎，支持多线程扫描、自定义检测目录、感染文件隔离/删除/修复、定时扫描与病毒库自动更新，适用于邮件网关与 Linux 服务器反病毒扫查。
+keywords: [ClamAV 反病毒, Linux 服务器扫毒, 宝塔面板病毒扫描, ClamAV 隔离目录, 病毒库更新]
+tags: [服务器安全, ClamAV, 反病毒]
 ---
 
 

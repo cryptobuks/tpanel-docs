@@ -1,9 +1,9 @@
 ---
 sidebar_position: 4
-title: "删除外部域名"
-description: 宝塔面板（BT Panel）API 接口模块「删除外部域名」操作指南。删除外部域名。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 删除外部域名]
-tags: [API, 删除外部域名]
+title: "API·删除外部域名"
+description: POST /api/v1/dns/manage/remove_domain 接口，从堆塔域名管理系统中移除外部域名，同时清除该域名的所有解析记录，不可逆调用前需确认。
+keywords: [remove_domain API, 删除外部域名, 堆塔 DNS 接口, 域名迁出, dns/manage/remove_domain]
+tags: [域名 API, 域名管理]
 ---
 
 # 删除外部域名

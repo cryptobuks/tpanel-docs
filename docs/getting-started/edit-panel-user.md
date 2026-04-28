@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: 修改宝塔面板账号及密码
-description: 介绍如何修改宝塔面板（BT Panel）默认账号与密码，含面板界面修改、忘记密码后使用 `bt 5` / `bt 6` 命令行重置的完整方法。
+description: 介绍宝塔面板（BT Panel）默认账号与密码的修改方法，覆盖控制台界面操作、忘记密码后通过 SSH 执行 `bt 5` 重置面板密码、`bt 6` 重置面板用户名的完整命令行方案。
 keywords: [宝塔面板, BT Panel, 面板账号, 面板密码, bt 5, bt 6, 密码重置]
 tags: [面板设置, 安全, 快速开始]
 ---

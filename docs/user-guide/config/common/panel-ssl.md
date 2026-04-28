@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
 title: "面板SSL"
-description: 宝塔面板（BT Panel）面板配置模块「面板SSL」操作指南。面板SSL。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+description: 在宝塔面板（BT Panel）「设置 → 面板 SSL」使用面板自签证书或为面板绑定域名申请可信 SSL，含为系统添加自签证书信任、Windows / macOS / Linux 各系统下的安装与验证步骤。
 keywords: [宝塔面板, "BT Panel", 面板配置, SSL, 面板]
-tags: [面板配置, SSL, 面板]
+tags: [面板基础设置]
 ---
 
 # 面板SSL

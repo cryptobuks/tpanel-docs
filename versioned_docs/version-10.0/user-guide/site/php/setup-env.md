@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
-title: "安装 PHP 环境"
-description: 宝塔面板（BT Panel）网站管理模块「安装 PHP 环境」操作指南。安装 PHP 环境。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 网站管理, PHP, 安装, 环境]
-tags: [网站管理, PHP, 安装, 环境]
+title: "安装 PHP 运行环境"
+description: 在宝塔面板软件商店「运行环境」中安装 PHP，选择快速安装或编译安装两种方式，灵活部署多个 PHP 版本供不同站点使用，后期可拓展常用扩展。
+keywords: [宝塔面板安装 PHP, PHP 运行环境, PHP 编译安装, 多版本 PHP, 宝塔 PHP 扩展]
+tags: [PHP 环境, 建站环境]
 ---
 # 安装 PHP 环境
 

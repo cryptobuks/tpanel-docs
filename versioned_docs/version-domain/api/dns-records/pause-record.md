@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
-title: "暂停解析记录"
-description: 宝塔面板（BT Panel）API 接口模块「暂停解析记录」操作指南。暂停解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 暂停解析记录]
-tags: [API, 暂停解析记录]
+title: "API·暂停 DNS 解析记录"
+description: POST /api/v1/dns/record/pause 接口，暂停指定 DNS 解析记录使其停止解析但保留记录信息，与删除不同可随时通过启动接口恢复。
+keywords: [DNS API 暂停记录, dns/record/pause, 解析记录停止, 堆塔 DNS 调用, record_id]
+tags: [域名 API, 解析记录]
 ---
 
 # 暂停解析记录

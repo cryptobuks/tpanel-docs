@@ -1,9 +1,9 @@
 ---
 sidebar_position: 1
 title: "BasicAuth认证"
-description: 宝塔面板（BT Panel）面板配置模块「BasicAuth认证」操作指南。BasicAuth认证。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+description: 为宝塔面板（BT Panel）开启 BasicAuth 基本 HTTP 身份认证，在面板账号密码之前增加一层账号密码验证，有效防止面板被扫描发现，含开启、关闭与忘密后使用 bt 命令紧急解除。
 keywords: [宝塔面板, "BT Panel", 面板配置, BasicAuth, 认证]
-tags: [面板配置, BasicAuth, 认证]
+tags: [面板安全]
 ---
 
 # BasicAuth认证

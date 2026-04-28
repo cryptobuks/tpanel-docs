@@ -1,9 +1,9 @@
 ---
 sidebar_position: 7
-title: "更新解析记录"
-description: 宝塔面板（BT Panel）API 接口模块「更新解析记录」操作指南。更新解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 更新解析记录]
-tags: [API, 更新解析记录]
+title: "API·更新 DNS 解析记录"
+description: POST /api/v1/dns/record/update 接口，修改已有 DNS 记录的主机名、记录值、类型、MX 优先级、TTL 与线路 view_id，所有修改项可选且仅提交变更部分。
+keywords: [DNS API 更新记录, dns/record/update, 修改解析记录, 堆塔 DNS 接口, record_id]
+tags: [域名 API, 解析记录]
 ---
 
 # 更新解析记录

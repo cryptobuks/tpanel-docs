@@ -1,9 +1,9 @@
 ---
 sidebar_position: 10
-title: "启动解析记录"
-description: 宝塔面板（BT Panel）API 接口模块「启动解析记录」操作指南。启动解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 启动解析记录]
-tags: [API, 启动解析记录]
+title: "API·启动 DNS 解析记录"
+description: POST /api/v1/dns/record/start 接口，恢复已暂停（disabled）的 DNS 解析记录使其重新生效；用于已启用记录时会返回状态冲突错误。
+keywords: [DNS API 启动记录, dns/record/start, 解析记录恢复, 堆塔 DNS 接口, record disabled]
+tags: [域名 API, 解析记录]
 ---
 
 # 启动解析记录

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-title: "FAQ"
-description: 宝塔面板（BT Panel）软件商店模块「FAQ」操作指南。FAQ。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 软件商店, FAQ]
-tags: [软件商店, FAQ]
+title: "软件商店常见问题 FAQ"
+description: 宝塔面板软件商店使用问题集：包含升级专业版/企业版后无法安装对应权益软件的原因与「更新软件列表和支付状态」同步账号权益的解决方案。
+keywords: [宝塔面板软件商店 FAQ, 专业版软件安装失败, 软件列表账号权益, 更新支付状态, 软件商店同步]
+tags: [软件商店, 常见问题]
 ---
 # FAQ
 

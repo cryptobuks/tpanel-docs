@@ -1,9 +1,9 @@
 ---
 sidebar_position: 9
-title: "仓库"
-description: 宝塔面板（BT Panel）Docker 容器管理模块「仓库」操作指南。Docker 仓库管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", Docker, 仓库]
-tags: [Docker, 仓库]
+title: "Docker 镜像仓库管理"
+description: 宝塔面板默认集成 Docker 官方仓库，同时支持添加阿里云、腾讯云、私有 Harbor 等第三方或自建镜像仓库，加速拉取与集中管理镜像。
+keywords: [宝塔面板 Docker 仓库, 添加镜像仓库, 私有 docker registry, harbor 镜像仓库, 阿里云镜像加速]
+tags: [Docker, 镜像仓库]
 ---
 # 仓库
 

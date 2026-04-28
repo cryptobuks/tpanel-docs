@@ -1,9 +1,9 @@
 ---
 sidebar_position: 5
-title: "设置TXT记录"
-description: 宝塔面板（BT Panel）面板使用模块「设置TXT记录」操作指南。设置TXT记录 - 对域名进行标识和说明。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, TXT, 设置, 记录]
-tags: [面板使用, TXT, 设置, 记录]
+title: "添加 TXT 记录：SPF、验证与说明"
+description: 使用 TXT 记录为域名增加文本标识与 SPF 反垃圾邮件设置（如 v=spf1 a mx ~all），同时适用于域名所有权验证、三方服务验证场景。
+keywords: [TXT 记录设置, SPF 反垃圾邮件, 域名验证 TXT, DKIM TXT, 堆塔 TXT]
+tags: [DNS 记录设置, TXT 记录]
 ---
 
 # 设置TXT记录

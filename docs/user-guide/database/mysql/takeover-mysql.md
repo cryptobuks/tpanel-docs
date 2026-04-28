@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "接管服务器已有 MySQL"
-description: 宝塔面板（BT Panel）数据库管理模块「接管服务器已有 MySQL」操作指南。接管服务器已存在的 MySQL 到宝塔面板，实现统一管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+description: 宝塔面板（BT Panel）11.4+ 「读取本地数据库」功能使用指南：将服务器已存在的 MySQL 接管到面板统一管理，含输入 root 密码接入、库表识别与从他工具迁入场景。
 keywords: [宝塔面板, "BT Panel", 数据库, MySQL, 接管服务器已有]
 tags: [MySQL, 数据库, 接管, 迁移, 接管服务器已有]
 ---

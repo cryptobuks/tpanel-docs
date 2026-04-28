@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-title: "设置禁止转移锁"
-description: 宝塔面板（BT Panel）面板使用模块「设置禁止转移锁」操作指南。设置禁止转移锁 - 防止域名被恶意转移到其他注册商。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", 面板使用, 设置禁止转移锁]
-tags: [面板使用, 设置禁止转移锁]
+title: "设置域名禁止转移锁（clientTransferProhibited）"
+description: 在堆塔为单个域名开启 clientTransferProhibited 锁，防止域名被恶意转出到其他注册商；提醒与禁止更新锁互斥、开关入口与适用范围。
+keywords: [禁止转移锁, clientTransferProhibited, 域名防盗转, 域名锁定, 堆塔转移锁]
+tags: [域名安全, 转移锁]
 ---
 
 # 设置禁止转移锁

@@ -1,9 +1,9 @@
 ---
 sidebar_position: 3
-title: "检查域名状态"
-description: 宝塔面板（BT Panel）API 接口模块「检查域名状态」操作指南。检查域名状态。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
-keywords: [宝塔面板, "BT Panel", API, 检查域名状态]
-tags: [API, 检查域名状态]
+title: "API·检查域名状态"
+description: POST /api/v1/dns/manage/check_domain_status 接口，查询指定域名的注册信息、NS 当前/期望记录与解析状态，适用于判断 NS 是否已指向堆塔云解析。
+keywords: [check_domain_status API, NS 记录检测, 域名状态查询, 堆塔 DNS API, domain_type]
+tags: [域名 API, 域名状态]
 ---
 
 # 检查域名状态
