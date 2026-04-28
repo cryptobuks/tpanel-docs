@@ -27,7 +27,7 @@ tags: [命令行, btcli, 网站管理, 数据库管理, FTP]
 btcli
 ```
 
-![启动btci](/img/getting-started/btci-tool/image-20260121174330211.png)
+![启动 btcli](/img/getting-started/btci-tool/image-20260121174330211.png)
 
 ## 功能模块
 

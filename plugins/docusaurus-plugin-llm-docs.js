@@ -153,7 +153,7 @@ function generateIndex(allDocs, siteUrl, outDir) {
   output += `- **堡塔（liixing）**：宝塔旗下的安全/运维子品牌，包含堡塔域名管理、堡塔多机管理、堡塔安全、堡塔企业版等。\n`;
   output += `- **liixing 计划**：宝塔官方推出的合作伙伴 / 用户成长计划。\n`;
   output += `- **openclaw**：宝塔生态中的开源/扩展组件名称。\n`;
-  output += `- **btci**：宝塔命令行交互工具（BT CLI Interactive）。\n`;
+  output += `- **btcli**：宝塔命令行交互工具（BT CLI Interactive），可在 SSH 终端中以菜单式交互快速管理网站、数据库、FTP 等资源。\n`;
   output += `- **bt 命令**：宝塔面板的服务器端命令行管理工具，常用于修改面板端口、用户、修复面板等。\n`;
   output += `- **域名服务（堡塔域名）**：宝塔提供的域名注册、解析、SSL 等一站式域名管理服务。\n\n`;
 
