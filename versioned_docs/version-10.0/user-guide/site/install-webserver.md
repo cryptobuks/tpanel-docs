@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 安装 Web 服务器
+title: "安装 Web 服务器"
+description: 宝塔面板（BT Panel）网站管理模块「安装 Web 服务器」操作指南。安装 Web 服务器。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, Web, 安装, 服务器]
+tags: [网站管理, Web, 安装, 服务器]
 ---
 # 安装 Web 服务器
 

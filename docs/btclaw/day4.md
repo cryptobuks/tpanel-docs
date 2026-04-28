@@ -1,9 +1,10 @@
 ---
-# Day 4：让龙虾看懂图片
 sidebar_label: Day 4：让龙虾看懂图片
 sidebar_position: 4
-description: 通过对话配置多模态模型，让龙虾能分析图片内容
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+title: "Day 4：让 OpenClaw 龙虾看懂图片——配置多模态模型"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 4：通过对话配置多模态视觉模型，让 OpenClaw 龙虾能识别与分析图片内容，应用于运维截图问诊与日志图分析等场景。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 多模态, 视觉模型, 图片识别]
+tags: [OpenClaw, AI助手, 多模态, 视觉模型]
 ---
 # Day 4：让龙虾看懂图片
 

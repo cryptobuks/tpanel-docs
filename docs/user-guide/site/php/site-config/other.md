@@ -1,6 +1,9 @@
 ---
 sidebar_position: 18
-description: 其他设置
+title: "其他设置"
+description: 宝塔面板（BT Panel）网站管理模块「其他设置」操作指南。其他设置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 其他设置]
+tags: [网站管理, 其他设置]
 ---
 # 其他设置
 

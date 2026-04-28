@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 域名解析管理概览 - 了解DNS解析的基本概念和管理功能
+title: "概览"
+description: 宝塔面板（BT Panel）面板使用模块「概览」操作指南。域名解析管理概览 - 了解DNS解析的基本概念和管理功能。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, 概览]
+tags: [面板使用, 概览]
 slug: /user-guide/dns/
 ---
 

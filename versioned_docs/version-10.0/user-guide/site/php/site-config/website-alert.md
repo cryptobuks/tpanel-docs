@@ -1,6 +1,9 @@
 ---
 sidebar_position: 17
-description: 网站拨测告警
+title: "网站告警"
+description: 宝塔面板（BT Panel）网站管理模块「网站告警」操作指南。网站拨测告警。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 网站告警]
+tags: [网站管理, 网站告警]
 ---
 # 网站告警
 

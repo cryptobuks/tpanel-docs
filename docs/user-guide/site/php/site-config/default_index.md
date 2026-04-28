@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: 站点默认文档
+title: "默认文档"
+description: 宝塔面板（BT Panel）网站管理模块「默认文档」操作指南。站点默认文档。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 默认文档]
+tags: [网站管理, 默认文档]
 ---
 # 默认文档
 

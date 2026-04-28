@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: FAQ
+title: "FAQ"
+description: 宝塔面板（BT Panel）软件商店模块「FAQ」操作指南。FAQ。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 软件商店, FAQ]
+tags: [软件商店, FAQ]
 ---
 # FAQ
 

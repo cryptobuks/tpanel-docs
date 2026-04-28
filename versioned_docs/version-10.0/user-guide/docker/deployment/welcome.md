@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 应用商店介绍
+title: "什么是应用商店"
+description: 宝塔面板（BT Panel）Docker 容器管理模块「什么是应用商店」操作指南。应用商店介绍。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", Docker, 什么是应用商店]
+tags: [Docker, 什么是应用商店]
 ---
 
 # 什么是应用商店

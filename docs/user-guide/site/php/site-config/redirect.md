@@ -1,6 +1,9 @@
 ---
 sidebar_position: 11
-description: 配置域名重定向规则
+title: "重定向"
+description: 宝塔面板（BT Panel）网站管理模块「重定向」操作指南。配置域名重定向规则。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 重定向]
+tags: [网站管理, 重定向]
 ---
 # 重定向
 

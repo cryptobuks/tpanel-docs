@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 禁Ping
+title: "禁Ping"
+description: 宝塔面板（BT Panel）安全防护模块「禁Ping」操作指南。禁Ping。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, Ping]
+tags: [安全防护, Ping]
 ---
 
 # 禁Ping

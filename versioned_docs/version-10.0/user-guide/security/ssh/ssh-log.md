@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: SSH登录日志
+title: "SSH登录日志"
+description: 宝塔面板（BT Panel）安全防护模块「SSH登录日志」操作指南。SSH登录日志。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, SSH, 登录日志]
+tags: [安全防护, SSH, 登录日志]
 ---
 # SSH登录日志
 

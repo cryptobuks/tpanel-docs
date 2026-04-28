@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 安装 MySQL
+title: "安装 MySQL"
+description: 宝塔面板（BT Panel）数据库管理模块「安装 MySQL」操作指南。安装 MySQL。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 数据库, MySQL, 安装]
+tags: [数据库, MySQL, 安装]
 ---
 
 # 安装 MySQL

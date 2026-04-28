@@ -1,9 +1,10 @@
 ---
-# Day 1：我花 15 分钟装了个 宝塔🦞，它真的能干活
 sidebar_label: Day 1：初识 OpenClaw龙虾
 sidebar_position: 1
-description: OpenClaw 安装 初体验记录
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+title: "Day 1：在宝塔面板安装 OpenClaw 龙虾的初体验"
+description: 宝塔面板（BT Panel）OpenClaw（龙虾）AI 助手系列 Day 1：15 分钟在宝塔面板中通过 Docker 完成 OpenClaw 安装，记录从零部署、初次启动到首次对话调通的全过程与踩坑笔记。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, Docker, 安装教程]
+tags: [OpenClaw, AI助手, Docker, 入门]
 ---
 # Day 1：在宝塔安装🦞，是一种什么体验？
 

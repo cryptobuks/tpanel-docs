@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 域名证书下载
+title: "域名证书下载"
+description: 宝塔面板（BT Panel）面板使用模块「域名证书下载」操作指南。域名证书下载。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, 域名证书下载]
+tags: [面板使用, 域名证书下载]
 ---
 
 # 域名证书下载

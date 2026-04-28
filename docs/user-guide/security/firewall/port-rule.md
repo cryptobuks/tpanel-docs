@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 端口规则
+title: "端口规则"
+description: 宝塔面板（BT Panel）安全防护模块「端口规则」操作指南。端口规则。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, 端口规则]
+tags: [安全防护, 端口规则]
 ---
 
 # 端口规则

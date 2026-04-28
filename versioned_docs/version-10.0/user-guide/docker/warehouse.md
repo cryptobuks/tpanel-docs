@@ -1,6 +1,9 @@
 ---
 sidebar_position: 9
-description: Docker 仓库管理
+title: "仓库"
+description: 宝塔面板（BT Panel）Docker 容器管理模块「仓库」操作指南。Docker 仓库管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", Docker, 仓库]
+tags: [Docker, 仓库]
 ---
 # 仓库
 

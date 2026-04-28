@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 面板SSL
+title: "面板SSL"
+description: 宝塔面板（BT Panel）面板配置模块「面板SSL」操作指南。面板SSL。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, SSL, 面板]
+tags: [面板配置, SSL, 面板]
 ---
 
 # 面板SSL

@@ -1,7 +1,9 @@
 ---
 sidebar_position: 12
-description: 使用 btcli 命令行交互工具快速管理网站、数据库和 FTP，无需登录面板后台
-tags: [命令行, btcli命令, 网站管理, 数据库管理, FTP管理]
+title: 宝塔面板 btcli 交互式命令行工具
+description: 宝塔面板（BT Panel）v11.5 新增交互式命令行工具 btcli，可在 SSH 终端快速管理网站、数据库与 FTP，适用于无法访问面板后台与脚本化运维场景。
+keywords: [宝塔面板, BT Panel, btcli, 交互式命令行, 网站管理, 数据库管理, FTP]
+tags: [命令行, btcli, 网站管理, 数据库管理, FTP]
 ---
 
 # 宝塔面板命令行管理工具（btcli）

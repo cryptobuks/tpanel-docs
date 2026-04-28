@@ -1,6 +1,9 @@
 ---
 sidebar_position: 10
-description: 配置站点 PHP 环境
+title: "PHP"
+description: 宝塔面板（BT Panel）网站管理模块「PHP」操作指南。配置站点 PHP 环境。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, PHP]
+tags: [网站管理, PHP]
 ---
 # PHP
 

@@ -1,9 +1,10 @@
 ---
-# Day 10：龙虾终于长脑子了 — 记忆模块
 sidebar_label: Day 10：龙虾终于长脑子了
 sidebar_position: 10
-description: 搞定 OpenClaw 记忆模块，让龙虾该记的记、该忘的忘
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 记忆, MEMORY.md, memory]
+title: "Day 10：OpenClaw 龙虾长脑子了——记忆模块 MEMORY.md"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 10：搞定 OpenClaw 记忆模块 MEMORY.md，让龙虾按规则记住关键信息、忘掉过期内容，构建可持续进化的运维 AI 助手。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 记忆模块, MEMORY.md]
+tags: [OpenClaw, AI助手, 记忆模块, MEMORY]
 ---
 
 # Day 10：龙虾终于长脑子了 — 记忆模块

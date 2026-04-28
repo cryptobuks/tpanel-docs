@@ -1,6 +1,9 @@
 ---
 sidebar_position: 4
-description: 临时访问授权
+title: "临时访问授权"
+description: 宝塔面板（BT Panel）面板配置模块「临时访问授权」操作指南。临时访问授权。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, 临时访问授权]
+tags: [面板配置, 临时访问授权]
 ---
 
 # 临时访问授权

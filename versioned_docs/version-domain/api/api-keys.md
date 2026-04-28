@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: API密钥管理 - 创建和管理域名服务API密钥
+title: "API密钥管理"
+description: 宝塔面板（BT Panel）API 接口模块「API密钥管理」操作指南。API密钥管理 - 创建和管理域名服务API密钥。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 密钥管理]
+tags: [API, 密钥管理]
 ---
 
 # API密钥管理

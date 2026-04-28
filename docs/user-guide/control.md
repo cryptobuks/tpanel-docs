@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 系统状态监控和面板日报
+title: "监控"
+description: 宝塔面板（BT Panel）面板使用模块「监控」操作指南。系统状态监控和面板日报。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, 监控]
+tags: [面板使用, 监控]
 ---
 # 监控
 

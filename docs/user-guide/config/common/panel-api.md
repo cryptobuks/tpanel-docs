@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 面板API
+title: "面板API"
+description: 宝塔面板（BT Panel）面板配置模块「面板API」操作指南。面板API。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, API, 面板]
+tags: [面板配置, API, 面板]
 ---
 
 # 面板API

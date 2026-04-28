@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: 域名隐私保护相关
+title: "隐私保护"
+description: 宝塔面板（BT Panel）常见问题排查模块「隐私保护」操作指南。域名隐私保护相关。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 常见问题, 隐私保护]
+tags: [常见问题, 隐私保护]
 ---
 # 隐私保护
 

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 管理站点绑定的域名
+title: "域名管理"
+description: 宝塔面板（BT Panel）网站管理模块「域名管理」操作指南。管理站点绑定的域名。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 域名管理]
+tags: [网站管理, 域名管理]
 ---
 # 域名管理
 

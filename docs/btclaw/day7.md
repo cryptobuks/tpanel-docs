@@ -1,9 +1,10 @@
 ---
-# Day 7：给龙虾小弟装上眼睛
 sidebar_label: Day 7：给龙虾小弟装上眼睛
 sidebar_position: 7
-description: 给龙虾小弟装上眼睛
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+title: "Day 7：给 OpenClaw 龙虾小弟装上眼睛（联网搜索与浏览）"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 7：为龙虾小弟接入联网搜索与网页浏览能力，让 AI 助手能实时获取最新信息，应用于资料查询、新闻汇总与故障排查。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 联网搜索, 网页浏览]
+tags: [OpenClaw, AI助手, 联网搜索, 网页浏览]
 ---
 # Day7：给龙虾小弟装上眼睛
 

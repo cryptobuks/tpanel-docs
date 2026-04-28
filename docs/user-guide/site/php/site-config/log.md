@@ -1,6 +1,9 @@
 ---
 sidebar_position: 16
-description: 站点日志
+title: "网站日志"
+description: 宝塔面板（BT Panel）网站管理模块「网站日志」操作指南。站点日志。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 网站日志]
+tags: [网站管理, 网站日志]
 ---
 # 网站日志
 

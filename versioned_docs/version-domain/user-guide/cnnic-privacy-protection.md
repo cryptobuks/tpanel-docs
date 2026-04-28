@@ -1,6 +1,9 @@
 ---
 sidebar_position: 8
-description: CNNIC域名隐私保护 - 保护.cn和.中国域名的WHOIS查询信息隐私
+title: "开启CNNIC域名隐私保护服务"
+description: 宝塔面板（BT Panel）面板使用模块「开启CNNIC域名隐私保护服务」操作指南。CNNIC域名隐私保护 - 保护.cn和.中国域名的WHOIS查询信息隐私。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, CNNIC, 开启, 域名隐私保护服务]
+tags: [面板使用, CNNIC, 开启, 域名隐私保护服务]
 ---
 
 # 开启CNNIC域名隐私保护服务

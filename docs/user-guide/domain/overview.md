@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 域名管理概述
+title: "域名管理"
+description: 宝塔面板（BT Panel）域名管理模块「域名管理」操作指南。域名管理概述。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 域名, 域名管理]
+tags: [域名, 域名管理]
 ---
 
 # 域名管理

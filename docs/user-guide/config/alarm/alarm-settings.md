@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 告警设置
+title: "告警设置"
+description: 宝塔面板（BT Panel）面板配置模块「告警设置」操作指南。告警设置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, 告警设置]
+tags: [面板配置, 告警设置]
 ---
 
 # 告警设置

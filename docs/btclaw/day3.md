@@ -1,9 +1,10 @@
 ---
-# Day 3：给龙虾注入灵魂，是一种什么体验？
 sidebar_label: Day 3：武装龙虾技能库
 sidebar_position: 3
-description: OpenClaw 安装与初体验记录
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+title: "Day 3：武装 OpenClaw 龙虾的技能库（MCP / 工具集）"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 3：为龙虾武装 MCP 工具、技能集与外部能力，让 AI 助手能调用宝塔面板 API、Shell 命令与外部服务，扩展运维能力。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, MCP, 技能, 工具]
+tags: [OpenClaw, AI助手, MCP, 工具]
 ---
 # Day 3：武装龙虾技能库
 

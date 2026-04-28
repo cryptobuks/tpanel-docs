@@ -1,6 +1,8 @@
 ---
 sidebar_position: 11
-description: 宝塔面板命令行工具使用指南，通过 bt 命令快速管理面板
+title: 宝塔面板命令行工具使用指南
+description: 宝塔面板（BT Panel）提供强大的 bt 命令行工具，可在 SSH 终端快速完成面板重启、密码修改、端口调整、防火墙释放、账号重置与面板修复等运维操作，无需登录后台。
+keywords: [宝塔面板, BT Panel, bt 命令, 命令行, SSH, 面板修复, 账号重置]
 tags: [命令行, bt命令, 面板管理]
 ---
 

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 8
-description: 删除解析记录
+title: "删除解析记录"
+description: 宝塔面板（BT Panel）API 接口模块「删除解析记录」操作指南。删除解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 删除解析记录]
+tags: [API, 删除解析记录]
 ---
 
 # 删除解析记录

@@ -1,9 +1,10 @@
 ---
-# Day 8：让龙虾主动干活 — 定时任务 + 自动推送
 sidebar_label: Day 8：让龙虾主动干活
 sidebar_position: 8
-description: 让龙虾学会定时任务，主动推送消息给你
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 定时任务, cron]
+title: "Day 8：让 OpenClaw 龙虾主动干活——定时任务与自动推送"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 8：通过 cron 定时任务让龙虾主动执行巡检、汇总与推送，自动把运维日报与告警发送到 QQ / 飞书 / 企业微信。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 定时任务, cron, 自动推送]
+tags: [OpenClaw, AI助手, 定时任务, cron, 自动推送]
 ---
 
 # Day 8：让龙虾主动干活 — 定时任务 + 自动推送

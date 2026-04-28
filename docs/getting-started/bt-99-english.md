@@ -1,6 +1,8 @@
 ---
 sidebar_position: 13
-description: 通过 bt 99 命令切换英文命令行工具箱，解决 VNC 登录时中文乱码问题
+title: bt 99 切换英文命令行工具箱
+description: 介绍宝塔面板（BT Panel）v11.6 新增的 bt 99 命令，用于切换英文命令行工具箱，解决 VNC 远程登录服务器时中文乱码问题与编码不兼容异常。
+keywords: [宝塔面板, BT Panel, bt 99, 命令行, VNC, 中文乱码, 英文工具箱]
 tags: [命令行, bt命令, VNC, 乱码]
 ---
 

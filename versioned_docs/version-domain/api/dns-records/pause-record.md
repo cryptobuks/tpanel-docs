@@ -1,6 +1,9 @@
 ---
 sidebar_position: 9
-description: 暂停解析记录
+title: "暂停解析记录"
+description: 宝塔面板（BT Panel）API 接口模块「暂停解析记录」操作指南。暂停解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 暂停解析记录]
+tags: [API, 暂停解析记录]
 ---
 
 # 暂停解析记录

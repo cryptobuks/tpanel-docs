@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: 设置SRV记录 - 标识某台服务器使用了某个服务
+title: "设置SRV记录"
+description: 宝塔面板（BT Panel）面板使用模块「设置SRV记录」操作指南。设置SRV记录 - 标识某台服务器使用了某个服务。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, SRV, 设置, 记录]
+tags: [面板使用, SRV, 设置, 记录]
 ---
 
 # 设置SRV记录

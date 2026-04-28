@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 如何修改 FTP 权限配置（上传或下载带宽、文件大小、文件数量、客户端 IP 等）
+title: "修改 FTP 权限配置"
+description: 宝塔面板（BT Panel）FTP 管理模块「修改 FTP 权限配置」操作指南。如何修改 FTP 权限配置（上传或下载带宽、文件大小、文件数量、客户端 IP 等）。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", FTP, 修改, 权限配置]
+tags: [FTP, 修改, 权限配置]
 ---
 # 修改 FTP 权限配置
 

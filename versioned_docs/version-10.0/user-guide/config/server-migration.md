@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: 整机迁移
+title: "整机迁移"
+description: 宝塔面板（BT Panel）面板配置模块「整机迁移」操作指南。整机迁移。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, 整机迁移]
+tags: [面板配置, 整机迁移]
 ---
 
 # 整机迁移

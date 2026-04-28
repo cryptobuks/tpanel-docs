@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 创建解析记录
+title: "创建解析记录"
+description: 宝塔面板（BT Panel）API 接口模块「创建解析记录」操作指南。创建解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 创建解析记录]
+tags: [API, 创建解析记录]
 ---
 
 # 创建解析记录

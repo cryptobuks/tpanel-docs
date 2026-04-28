@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 域名故障相关（Serverhold、Cilenthold、无法访问等）
+title: "域名故障"
+description: 宝塔面板（BT Panel）常见问题排查模块「域名故障」操作指南。域名故障相关（Serverhold、Cilenthold、无法访问等）。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 常见问题, 域名故障]
+tags: [常见问题, 域名故障]
 ---
 # 域名故障
 

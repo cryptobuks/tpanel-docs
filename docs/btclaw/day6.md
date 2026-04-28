@@ -1,9 +1,10 @@
 ---
-# Day 6：培养专属龙虾小弟
 sidebar_label: Day 6：培养专属龙虾小弟
 sidebar_position: 6
-description: 培养专属龙虾小弟
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+title: "Day 6：培养专属 OpenClaw 龙虾小弟（自定义 Agent）"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 6：从零培养专属龙虾小弟，自定义 Agent 人设、提示词、知识库与工具集，打造贴合业务场景的专属运维 AI 助手。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 自定义 Agent, 人设, 知识库]
+tags: [OpenClaw, AI助手, Agent, 人设]
 ---
 # Day 6：培养专属龙虾小弟
 

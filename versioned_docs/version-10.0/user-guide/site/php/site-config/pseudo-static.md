@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 伪静态配置
+title: "伪静态"
+description: 宝塔面板（BT Panel）网站管理模块「伪静态」操作指南。伪静态配置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 伪静态]
+tags: [网站管理, 伪静态]
 ---
 # 伪静态
 

@@ -1,6 +1,8 @@
 ---
 sidebar_position: 4
+title: "FTP 存储空间"
 description: 使用宝塔面板 FTP 存储空间功能，将备份数据存放至另一台服务器，解决本地存储空间不足的问题
+keywords: [宝塔面板, "BT Panel", FTP, 存储空间]
 tags: [FTP, 存储空间, 备份, 运维]
 ---
 

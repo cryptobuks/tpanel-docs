@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 基础设置
+title: "基础设置"
+description: 宝塔面板（BT Panel）安全防护模块「基础设置」操作指南。基础设置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, 基础设置]
+tags: [安全防护, 基础设置]
 ---
 
 # 基础设置

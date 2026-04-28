@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 安全检测
+title: "安全检测"
+description: 宝塔面板（BT Panel）安全防护模块「安全检测」操作指南。安全检测。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, 安全检测]
+tags: [安全防护, 安全检测]
 ---
 
 # 安全检测

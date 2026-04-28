@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 设置站点目录
+title: "网站目录"
+description: 宝塔面板（BT Panel）网站管理模块「网站目录」操作指南。设置站点目录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 网站目录]
+tags: [网站管理, 网站目录]
 ---
 # 网站目录
 

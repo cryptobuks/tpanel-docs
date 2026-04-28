@@ -1,6 +1,9 @@
 ---
 sidebar_position: 14
-description: 防止站点文件被篡改
+title: "防篡改"
+description: 宝塔面板（BT Panel）网站管理模块「防篡改」操作指南。防止站点文件被篡改。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 防篡改]
+tags: [网站管理, 防篡改]
 ---
 # 防篡改
 

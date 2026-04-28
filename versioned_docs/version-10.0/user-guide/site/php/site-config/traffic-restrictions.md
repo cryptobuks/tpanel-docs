@@ -1,6 +1,9 @@
 ---
 sidebar_position: 5
-description: 站点流量控制
+title: "流量限制"
+description: 宝塔面板（BT Panel）网站管理模块「流量限制」操作指南。站点流量控制。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 流量限制]
+tags: [网站管理, 流量限制]
 ---
 # 流量限制
 

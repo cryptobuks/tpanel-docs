@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 宝塔面板是服务器管理工具
+title: 宝塔面板 10.0 产品介绍
+description: 宝塔面板（BT Panel）10.0 版本产品介绍，一款面向服务器运维与运维安全的管理面板，提供网站、数据库、FTP、SSL、防火墙、Docker、监控与一键部署等能力。
+keywords: [宝塔面板, BT Panel, 10.0, 服务器管理, 运维面板, 服务器运维]
+tags: [产品介绍, 10.0]
 slug: /
 ---
 # 产品介绍

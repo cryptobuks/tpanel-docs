@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 堡塔域名注册服务
+title: 堡塔域名注册服务产品介绍
+description: 堡塔域名注册服务，由宝塔面板（BT Panel）背后的广东堡塔安全技术有限公司提供，提供域名注册、DNS 解析、转入转出与批量管理一体化服务。
+keywords: [宝塔面板, BT Panel, 堡塔, 域名注册, DNS 解析, 域名管理]
+tags: [域名注册, 堡塔, 产品介绍]
 slug: /
 ---
 # 产品介绍

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 4
-description: 界面设置
+title: "界面设置"
+description: 宝塔面板（BT Panel）面板配置模块「界面设置」操作指南。界面设置。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, 界面设置]
+tags: [面板配置, 界面设置]
 ---
 
 # 界面设置

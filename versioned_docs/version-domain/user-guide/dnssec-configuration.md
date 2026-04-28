@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: 域名系统安全扩展（DNSSEC）配置 - 如何为域名配置DNSSEC以提高DNS安全性
+title: "DNSSEC 配置"
+description: 宝塔面板（BT Panel）面板使用模块「DNSSEC 配置」操作指南。域名系统安全扩展（DNSSEC）配置 - 如何为域名配置DNSSEC以提高DNS安全性。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, DNSSEC, 配置]
+tags: [面板使用, DNSSEC, 配置]
 ---
 
 # DNSSEC 配置

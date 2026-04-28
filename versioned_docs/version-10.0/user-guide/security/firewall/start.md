@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 启用防火墙
+title: "启用防火墙"
+description: 宝塔面板（BT Panel）安全防护模块「启用防火墙」操作指南。启用防火墙。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, 启用防火墙]
+tags: [安全防护, 启用防火墙]
 ---
 
 # 启用防火墙

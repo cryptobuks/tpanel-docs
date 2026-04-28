@@ -1,9 +1,10 @@
 ---
-# Day 5：让龙虾学会分身术
 sidebar_label: Day 5：龙虾分身术
 sidebar_position: 5
-description: 配置多 Agent 多 Bot，让龙虾同时扮演多个角色
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验, 多 Agent]
+title: "Day 5：让 OpenClaw 龙虾学会分身术——多 Agent 多 Bot 配置"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 5：配置多 Agent 与多 Bot 让龙虾同时扮演运维助理、安全检查员、客服等多个角色，实现一虾多用与场景化分流。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 多 Agent, Bot, 角色]
+tags: [OpenClaw, AI助手, 多Agent, Bot]
 ---
 # Day 5：让龙虾学会分身术
 

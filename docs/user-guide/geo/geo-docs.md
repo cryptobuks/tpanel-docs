@@ -1,7 +1,9 @@
 ---
 sidebar_position: 1
+title: "使用教程"
 description: 本文详细介绍宝塔面板 GEO 优化插件的完整使用流程，包括品牌分析、关键词拓词、AI 内容创作和发布监控四大核心功能，帮助品牌在 AI 搜索时代获得更好的曝光和推荐。
-tags: [GEO, AI 搜索, 内容创作, 品牌分析, SEO, AI 营销]
+keywords: [宝塔面板, "BT Panel", 地理位置, 使用教程]
+tags: [GEO, "AI 搜索", 内容创作, 品牌分析, SEO, "AI 营销"]
 ---
 
 # 使用教程

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 设置NS记录 - 将子域名授权给其他DNS服务商
+title: "设置NS记录"
+description: 宝塔面板（BT Panel）面板使用模块「设置NS记录」操作指南。设置NS记录 - 将子域名授权给其他DNS服务商。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, NS, 设置, 记录]
+tags: [面板使用, NS, 设置, 记录]
 ---
 
 # 设置NS记录

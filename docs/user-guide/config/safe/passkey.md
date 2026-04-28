@@ -1,6 +1,9 @@
 ---
 sidebar_position: 5
-description: PassKey 免密码通行密钥登录
+title: "PassKey 免密码通行密钥登录"
+description: 宝塔面板（BT Panel）面板配置模块「PassKey 免密码通行密钥登录」操作指南。PassKey 免密码通行密钥登录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, PassKey]
+tags: [面板配置, PassKey]
 ---
 
 # PassKey 免密码通行密钥登录

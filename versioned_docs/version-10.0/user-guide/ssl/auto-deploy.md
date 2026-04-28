@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 自动部署
+title: "自动部署"
+description: 宝塔面板（BT Panel）SSL 证书管理模块「自动部署」操作指南。自动部署。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", SSL证书, 自动部署]
+tags: [SSL证书, 自动部署]
 ---
 
 # 自动部署

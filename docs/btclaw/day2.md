@@ -1,9 +1,10 @@
 ---
-# Day 2：给龙虾注入灵魂，是一种什么体验？
 sidebar_label: Day 2：给龙虾注入灵魂
 sidebar_position: 2
-description: OpenClaw 安装与初体验记录
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 体验]
+title: "Day 2：为 OpenClaw 龙虾注入灵魂——配置大模型"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 2：通过配置 OpenAI 兼容大模型为龙虾注入「灵魂」，包含模型接入、对话调试与基础提示词设置实战记录。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 大模型配置, OpenAI]
+tags: [OpenClaw, AI助手, 大模型, 提示词]
 ---
 # Day 2：让龙虾有灵魂
 

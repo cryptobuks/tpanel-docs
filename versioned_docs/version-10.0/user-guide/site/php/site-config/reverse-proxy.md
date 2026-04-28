@@ -1,6 +1,9 @@
 ---
 sidebar_position: 12
-description: 反向代理
+title: "反向代理"
+description: 宝塔面板（BT Panel）网站管理模块「反向代理」操作指南。反向代理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 反向代理]
+tags: [网站管理, 反向代理]
 ---
 # 反向代理
 

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 11
-description: SSH 终端工具
+title: "终端"
+description: 宝塔面板（BT Panel）面板使用模块「终端」操作指南。SSH 终端工具。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, 终端]
+tags: [面板使用, 终端]
 ---
 # 终端
 

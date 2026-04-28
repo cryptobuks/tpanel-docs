@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: Root 密码修改
+title: "Root 密码修改"
+description: 宝塔面板（BT Panel）数据库管理模块「Root 密码修改」操作指南。Root 密码修改。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 数据库, Root, 密码修改]
+tags: [数据库, Root, 密码修改]
 ---
 
 # Root 密码修改

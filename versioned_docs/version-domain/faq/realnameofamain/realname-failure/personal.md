@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 个人域名实名认证问题
+title: "个人"
+description: 宝塔面板（BT Panel）常见问题排查模块「个人」操作指南。个人域名实名认证问题。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 常见问题, 个人]
+tags: [常见问题, 个人]
 ---
 # 个人
 

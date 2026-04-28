@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 域名管理
+title: "域名管理"
+description: 宝塔面板（BT Panel）SSL 证书管理模块「域名管理」操作指南。域名管理。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", SSL证书, 域名管理]
+tags: [SSL证书, 域名管理]
 ---
 
 # 域名管理

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 创建数据备份
+title: "创建数据备份"
+description: 宝塔面板（BT Panel）面板配置模块「创建数据备份」操作指南。创建数据备份。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, 创建数据备份]
+tags: [面板配置, 创建数据备份]
 ---
 
 # 创建数据备份

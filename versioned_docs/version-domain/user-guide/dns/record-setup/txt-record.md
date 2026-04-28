@@ -1,6 +1,9 @@
 ---
 sidebar_position: 5
-description: 设置TXT记录 - 对域名进行标识和说明
+title: "设置TXT记录"
+description: 宝塔面板（BT Panel）面板使用模块「设置TXT记录」操作指南。设置TXT记录 - 对域名进行标识和说明。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板使用, TXT, 设置, 记录]
+tags: [面板使用, TXT, 设置, 记录]
 ---
 
 # 设置TXT记录

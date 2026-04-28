@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 服务器安全概览 - 查看和管理服务器安全状态
+title: "服务器安全概览"
+description: 宝塔面板（BT Panel）安全防护模块「服务器安全概览」操作指南。服务器安全概览 - 查看和管理服务器安全状态。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, 服务器安全概览]
+tags: [安全防护, 服务器安全概览]
 slug: /user-guide/security/server-safe/
 ---
 

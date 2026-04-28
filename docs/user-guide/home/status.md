@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 查看服务器状态
+title: "概览&状态"
+description: 宝塔面板（BT Panel）面板首页模块「概览&状态」操作指南。查看服务器状态。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 首页, 概览&状态]
+tags: [首页, 概览&状态]
 ---
 # 概览&状态
 

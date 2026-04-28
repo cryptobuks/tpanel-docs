@@ -1,6 +1,9 @@
 ---
 sidebar_position: 0
-description: OpenClaw 相关教程合集，包括 Docker 应用使用、模型配置、机器人集成等。
+title: OpenClaw 龙虾教程合集
+description: 宝塔面板（BT Panel）OpenClaw（昵称「龙虾」）AI 助手相关教程合集，包含 Docker 应用部署、模型配置、QQ / 飞书 / 企业微信机器人集成、记忆模块与定时任务等系列实战教程。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, Docker, 机器人]
+tags: [OpenClaw, AI助手, 教程合集]
 ---
 
 # OpenClaw 教程合集

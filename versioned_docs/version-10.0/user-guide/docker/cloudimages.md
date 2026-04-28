@@ -1,6 +1,9 @@
 ---
 sidebar_position: 4
-description: 拉取和管理 Docker 仓库中的镜像
+title: "线上镜像"
+description: 宝塔面板（BT Panel）Docker 容器管理模块「线上镜像」操作指南。拉取和管理 Docker 仓库中的镜像。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", Docker, 线上镜像]
+tags: [Docker, 线上镜像]
 ---
 # 线上镜像
 

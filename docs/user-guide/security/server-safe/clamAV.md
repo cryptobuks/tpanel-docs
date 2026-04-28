@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: clamAV反病毒检测工具
+title: "clamAV反病毒检测工具"
+description: 宝塔面板（BT Panel）安全防护模块「clamAV反病毒检测工具」操作指南。clamAV反病毒检测工具。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 安全防护, clamAV, 反病毒检测工具]
+tags: [安全防护, clamAV, 反病毒检测工具]
 ---
 
 

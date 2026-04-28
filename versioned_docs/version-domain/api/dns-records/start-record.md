@@ -1,6 +1,9 @@
 ---
 sidebar_position: 10
-description: 启动解析记录
+title: "启动解析记录"
+description: 宝塔面板（BT Panel）API 接口模块「启动解析记录」操作指南。启动解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 启动解析记录]
+tags: [API, 启动解析记录]
 ---
 
 # 启动解析记录

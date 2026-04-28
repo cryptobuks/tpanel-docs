@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 动态口令认证
+title: "动态口令认证"
+description: 宝塔面板（BT Panel）面板配置模块「动态口令认证」操作指南。动态口令认证。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 面板配置, 动态口令认证]
+tags: [面板配置, 动态口令认证]
 ---
 
 # 动态口令认证

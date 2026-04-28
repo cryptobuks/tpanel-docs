@@ -1,6 +1,9 @@
 ---
 sidebar_position: 13
-description: 防盗链
+title: "防盗链"
+description: 宝塔面板（BT Panel）网站管理模块「防盗链」操作指南。防盗链。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", 网站管理, 防盗链]
+tags: [网站管理, 防盗链]
 ---
 # 防盗链
 

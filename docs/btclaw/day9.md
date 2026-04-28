@@ -1,9 +1,10 @@
 ---
-# Day 9：养虾千万条，安全第一条
 sidebar_label: Day 9：养虾千万条，安全第一条
 sidebar_position: 9
-description: OpenClaw 本地安全体检助手 btclawscan，5 分钟给你的龙虾做个全面体检
-keywords: [OpenClaw, AI, 宝塔🦞, 教程, 安全, 审计, btclawscan, 体检]
+title: "Day 9：OpenClaw 龙虾安全审计——btclawscan 体检助手"
+description: 宝塔面板（BT Panel）OpenClaw 龙虾 AI 助手系列 Day 9：使用本地安全体检助手 btclawscan，5 分钟给龙虾做一次全面体检，覆盖配置、密钥、依赖与权限多维度安全审计。
+keywords: [宝塔面板, BT Panel, OpenClaw, 龙虾, AI 助手, 安全审计, btclawscan, 体检]
+tags: [OpenClaw, AI助手, 安全审计, btclawscan]
 ---
 
 # Day 9：养虾千万条，安全第一条

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 2
-description: 添加外部域名
+title: "添加外部域名"
+description: 宝塔面板（BT Panel）API 接口模块「添加外部域名」操作指南。添加外部域名。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 添加外部域名]
+tags: [API, 添加外部域名]
 ---
 
 # 添加外部域名

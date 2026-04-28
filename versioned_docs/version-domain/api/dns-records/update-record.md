@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: 更新解析记录
+title: "更新解析记录"
+description: 宝塔面板（BT Panel）API 接口模块「更新解析记录」操作指南。更新解析记录。本文介绍操作步骤、参数说明与注意事项，帮助用户在面板中高效完成相关运维任务。
+keywords: [宝塔面板, "BT Panel", API, 更新解析记录]
+tags: [API, 更新解析记录]
 ---
 
 # 更新解析记录
