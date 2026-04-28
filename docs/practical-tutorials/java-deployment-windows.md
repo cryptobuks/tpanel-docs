@@ -1,8 +1,9 @@
 ---
 sidebar_position: 5
-title: 宝塔面板Java项目部署教程（Windows）
-description: 详细介绍如何在宝塔 Windows 面板中部署 Java 项目，包括 SpringBoot 项目的完整部署流程和核心功能解析。
-keywords: [宝塔面板, Windows, Java, SpringBoot, JDK, 部署, renren-fast]
+title: 宝塔 Windows 面板 Java 项目部署教程
+description: 宝塔面板（BT Panel）Windows 环境中部署 Java 项目的完整教程，含 SpringBoot 项目从 JDK 安装、代码上传、运行环境配置到端口映射与服务启动的全流程。
+keywords: [宝塔面板, BT Panel, Windows 面板, Java, SpringBoot, JDK, 项目部署]
+tags: [Windows, Java, SpringBoot, 项目部署]
 ---
 
 # Java 项目部署教程（Windows 面板）

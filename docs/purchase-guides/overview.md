@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: 产品购买指南
+title: 宝塔面板价格总览
+description: 宝塔面板（BT Panel）与坚塔域名服务全线产品价格总览，包含 Linux 面板专业版 / 企业版 / 企业版运维托管、Windows 面板、付费插件与坚塔域名服务价格。
+keywords: [宝塔面板, BT Panel, 产品价格, 购买指南, 专业版, 企业版, 坚塔域名]
+tags: [购买指南, 价格, 套餐]
 ---
 # 价格总览
 

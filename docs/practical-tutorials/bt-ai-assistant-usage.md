@@ -1,6 +1,8 @@
 ---
 sidebar_position: 36
-description: 使用宝塔 AI 助手插件进行服务器性能分析、网站访问分析、安全检测和病毒查杀
+title: 宝塔 AI 助手使用教程
+description: 使用宝塔面板（BT Panel）AI 助手插件进行服务器性能分析、网站访问分析、安全检测与病毒查杀，含完整使用步骤与场景示例。
+keywords: [宝塔面板, BT Panel, AI 助手, 服务器分析, 安全检测, 病毒查杀]
 tags: [AI助手, 服务器分析, 安全检测, 性能优化, 病毒查杀]
 ---
 

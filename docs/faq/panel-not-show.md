@@ -1,6 +1,7 @@
 ---
 sidebar_position: 6
-description: 针对宝塔面板网站列表、数据库列表不显示但服务可正常访问的问题，提供多种恢复方案
+title: 宝塔面板网站、数据库列表不显示问题恢复
+description: 宝塔面板（BT Panel）出现网站列表、数据库列表不显示但服务可正常访问问题的多种恢复方案，含 site.db / database.db 修复与从配置文件重建。
 keywords: [宝塔面板, 网站不显示, 数据库不显示, site.db, database.db, 面板恢复]
 tags: [宝塔面板, 常见问题, 故障排查, 数据恢复]
 ---

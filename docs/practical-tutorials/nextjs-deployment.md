@@ -1,6 +1,8 @@
 ---
 sidebar_position: 14
-description: 使用宝塔面板部署 Next.js 项目，通过 Node.js 项目管理和 PM2 实现生产环境部署
+title: 宝塔面板 Next.js 项目部署教程
+description: 使用宝塔面板（BT Panel）部署 Next.js 项目的完整教程，通过 Node.js 项目管理与 PM2 实现生产环境部署，含依赖安装、构建、守护进程与反向代理站点配置。
+keywords: [宝塔面板, BT Panel, Next.js, Node.js, PM2, 项目部署, React, SSR]
 tags: [Next.js, Node.js, PM2, 部署, React]
 ---
 

@@ -1,8 +1,9 @@
 ---
 sidebar_position: 2
 title: 宝塔面板如何切换 MySQL 版本
-description: 详细介绍如何在宝塔面板中切换 MySQL 版本，包括安装新版本、数据迁移和版本切换的完整步骤
-keywords: [宝塔面板, MySQL, 版本切换, 数据库, 升级]
+description: 详细介绍如何在宝塔面板（BT Panel）中切换 MySQL 版本，含安装新版本、数据备份与迁移、版本切换与验证的完整步骤，避免数据丢失。
+keywords: [宝塔面板, BT Panel, MySQL, 版本切换, 数据库迁移, MySQL 升级]
+tags: [MySQL, 数据库, 版本切换, 升级]
 ---
 
 # 宝塔面板如何切换 MySQL 版本

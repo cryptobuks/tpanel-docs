@@ -1,6 +1,8 @@
 ---
 sidebar_position: 1
-description: 宝塔联合阿里云 ESA 推出免费套餐活动，免费领取中国大陆 CDN 加速和基础安全防护
+title: 免费领取阿里云 ESA 套餐
+description: 宝塔面板（BT Panel）联合阿里云 ESA（Edge Security Acceleration）推出免费套餐活动，免费领取中国大陆 CDN 加速与基础安全防护，让站点提速更简单、更省心。
+keywords: [宝塔面板, BT Panel, 阿里云 ESA, 免费 CDN, 网站加速, 安全防护]
 tags: [阿里云 ESA, CDN, 安全防护, 免费套餐]
 ---
 

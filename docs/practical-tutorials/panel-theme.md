@@ -1,6 +1,9 @@
 ---
 sidebar_position: 8
-description: 面板主题推荐
+title: 宝塔面板主题推荐
+description: 宝塔面板（BT Panel）主题推荐与安装指南，含社区优质主题（如小河妖主题等）的预览、安装与启用步骤，帮助用户个性化面板界面。
+keywords: [宝塔面板, BT Panel, 面板主题, 个性化界面, UI 主题]
+tags: [面板主题, 个性化, UI]
 ---
 
 # 面板主题推荐

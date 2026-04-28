@@ -1,6 +1,8 @@
 ---
 sidebar_position: 30
-description: 使用宝塔面板一键安装功能，在安装面板的同时自动部署 WordPress、ThinkPHP 或空站点
+title: 宝塔面板安装与网站自动部署
+description: 使用宝塔面板（BT Panel）一键安装功能，在安装面板的同时自动部署 WordPress、ThinkPHP 或空站点，快速完成服务器初始化与建站，适用于快速上线场景。
+keywords: [宝塔面板, BT Panel, 一键部署, WordPress, ThinkPHP, 快速安装, 自动建站]
 tags: [宝塔面板, WordPress, ThinkPHP, 一键部署, 快速安装]
 ---
 

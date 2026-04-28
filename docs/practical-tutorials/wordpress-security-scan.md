@@ -1,6 +1,8 @@
 ---
 sidebar_position: 24
-description: 宝塔 WordPress 漏洞检测插件使用教程，实时监测插件、主题和核心程序的安全漏洞
+title: WordPress 漏洞检测插件使用教程
+description: 宝塔面板（BT Panel）WordPress 漏洞检测插件使用教程，实时监测 WordPress 插件、主题与核心程序的安全漏洞，提供修复建议与告警推送。
+keywords: [宝塔面板, BT Panel, WordPress, 漏洞检测, 安全扫描, 专业版插件]
 tags: [WordPress, 安全检测, 漏洞扫描, 专业版插件]
 ---
 

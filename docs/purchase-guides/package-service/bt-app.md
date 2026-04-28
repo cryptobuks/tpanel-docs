@@ -1,6 +1,9 @@
 ---
 sidebar_position: 10
-description: 使用手机随时随地管理您的服务器，支持苹果和安卓
+title: 堡塔 APP（宝塔手机客户端）
+description: 宝塔面板（BT Panel）堡塔 APP 手机客户端，支持 iOS 与 Android，随时随地管理服务器站点、数据库、FTP、文件、服务与资源监控。
+keywords: [宝塔面板, BT Panel, 堡塔 APP, 手机管理, iOS, Android, 远程运维]
+tags: [付费插件, 移动运维, APP]
 ---
 # 堡塔 APP
 使用手机随时随地管理您的服务器，支持苹果和安卓

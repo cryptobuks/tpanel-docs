@@ -1,6 +1,9 @@
 ---
 sidebar_position: 5
-description: 有效防止sql注入/xss/一句话木马等常见渗透攻击
+title: Nginx 防火墙插件
+description: 宝塔面板（BT Panel）Nginx 防火墙插件，针对 Nginx 环境提供防 SQL 注入 / XSS / 一句话木马等常见渗透攻击防护，支持全局与站点级规则配置。
+keywords: [宝塔面板, BT Panel, Nginx 防火墙, WAF, SQL 注入, XSS, 站点安全]
+tags: [付费插件, 安全防护, WAF, Nginx]
 ---
 # Nginx 防火墙
 有效防止sql注入/xss/一句话木马等常见渗透攻击

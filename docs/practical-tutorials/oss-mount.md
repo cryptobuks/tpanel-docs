@@ -1,6 +1,8 @@
 ---
 sidebar_position: 41
-description: 使用宝塔对象存储自动挂载插件，将阿里云、腾讯云等对象存储桶挂载到本地文件系统
+title: 对象存储自动挂载插件使用教程
+description: 使用宝塔面板（BT Panel）对象存储自动挂载插件，将阿里云 OSS、腾讯云 COS、七牛云 Kodo 等对象存储桶挂载为服务器本地目录，实现大容量文件透明读写。
+keywords: [宝塔面板, BT Panel, 对象存储, OSS, COS, Kodo, 远程挂载]
 tags: [对象存储, OSS, COS, 挂载, 插件]
 ---
 

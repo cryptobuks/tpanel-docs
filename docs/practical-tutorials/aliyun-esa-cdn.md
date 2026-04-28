@@ -1,6 +1,8 @@
 ---
 sidebar_position: 35
-description: 使用宝塔面板阿里云 ESA 免费 CDN 插件,实现网站边缘加速与安全防护
+title: 阿里云 ESA 免费 CDN 使用教程
+description: 宝塔面板（BT Panel）阿里云 ESA 免费 CDN 插件的安装与配置教程，实现网站边缘加速、全站 HTTPS 与基础安全防护，适用于中国大陆加速场景。
+keywords: [宝塔面板, BT Panel, 阿里云 ESA, 免费 CDN, 网站加速, 边缘加速]
 tags: [阿里云 ESA, CDN, 边缘加速, 网站加速]
 ---
 

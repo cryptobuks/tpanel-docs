@@ -1,6 +1,8 @@
 ---
 sidebar_position: 31
-description: 使用宝塔面板 SSL 部署授权功能，将证书同步部署到其他宝塔面板、云 WAF、CDN 平台和雷池 WAF
+title: SSL 部署授权同步证书到多平台
+description: 使用宝塔面板（BT Panel）SSL 部署授权功能，将证书同步部署到其他宝塔面板、云 WAF、CDN 平台与雷池 WAF，实现一证多用与同步续签。
+keywords: [宝塔面板, BT Panel, SSL 部署授权, 多平台同步, CDN, WAF, 雷池]
 tags: [SSL证书, 多平台部署, CDN, WAF, 证书同步]
 ---
 

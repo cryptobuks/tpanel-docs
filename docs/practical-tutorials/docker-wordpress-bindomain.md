@@ -1,6 +1,8 @@
 ---
 sidebar_position: 13
-description: Docker 网站通过 IP 建站后如何更换为域名并部署 HTTPS
+title: Docker WordPress 网站更换域名与部署 HTTPS
+description: 介绍在宝塔面板（BT Panel）中使用 Docker 部署的 WordPress 网站如何从 IP 访问更换为域名访问，并完成 SSL 证书部署实现 HTTPS 全站加密。
+keywords: [宝塔面板, BT Panel, Docker, WordPress, 域名绑定, SSL, HTTPS]
 tags: [Docker, WordPress, 域名, SSL, HTTPS]
 ---
 

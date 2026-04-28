@@ -1,6 +1,9 @@
 ---
 sidebar_position: 1
-description: Linux面板更新日志
+title: 宝塔 Linux 面板更新日志
+description: 宝塔面板（BT Panel）Linux 版完整更新日志，按版本号倒序记录新增功能、优化项、修复项与资源调优详情，供运维人员跟踪版本变化。
+keywords: [宝塔面板, BT Panel, 更新日志, Linux 面板, 版本发布, Changelog]
+tags: [更新日志, 版本发布, Linux]
 ---
 # Linux面板更新日志
 宝塔面板更新日志，包括新版本发布、功能更新、BUG修复等。

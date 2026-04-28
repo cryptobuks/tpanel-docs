@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
-description: OpenClaw 在安装、初始化、运行及使用过程中常见问题的排查与解决方案
+title: OpenClaw 常见错误与故障排查
+description: 宝塔面板（BT Panel）OpenClaw 插件在安装、初始化、运行及使用过程中常见问题的排查与解决方案，含各大模型厂商 API 地址、插件升级、Docker 重启等。
 keywords: [OpenClaw, 常见问题, 错误排查, 故障排查, Docker, AI 助手]
 tags: [OpenClaw, 常见问题, 故障排查]
 ---

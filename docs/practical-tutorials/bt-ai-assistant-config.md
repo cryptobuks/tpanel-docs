@@ -1,6 +1,8 @@
 ---
 sidebar_position: 37
-description: 配置宝塔 AI 助手的提示词和 API，自定义对话功能，接入第三方大模型
+title: 宝塔 AI 助手配置教程
+description: 介绍如何配置宝塔面板（BT Panel）AI 助手插件，含提示词设置、API 接入与第三方大模型对接，帮助用户自定义对话能力与运维场景。
+keywords: [宝塔面板, BT Panel, AI 助手, 提示词, API 配置, 大模型接入]
 tags: [AI助手, 配置教程, API配置, 提示词, 大模型]
 ---
 

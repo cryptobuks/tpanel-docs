@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 腾讯云 EdgeOne 插件使用教程
+title: 腾讯云 EdgeOne 插件使用教程
+description: 使用宝塔面板（BT Panel）腾讯云 EdgeOne 插件快速接入腾讯云边缘网络，为网站提供全球 CDN 加速、DDoS 防护与 Web 应用防火墙能力。
+keywords: [宝塔面板, BT Panel, 腾讯云 EdgeOne, CDN, DDoS 防护, WAF, 边缘云]
+tags: [EdgeOne, 腾讯云, CDN, 安全防护]
 ---
 
 # 使用腾讯云 EdgeOne 插件

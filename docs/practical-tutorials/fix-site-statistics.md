@@ -1,6 +1,8 @@
 ---
 sidebar_position: 33
-description: 修复宝塔面板网站统计总览插件统计不生效的问题，支持 Nginx 和 Apache 环境
+title: 宝塔面板网站统计不生效修复教程
+description: 修复宝塔面板（BT Panel）网站统计总览插件统计不生效的问题，覆盖 Nginx 与 Apache 两种环境下的配置修复与日志路径检查步骤。
+keywords: [宝塔面板, BT Panel, 网站统计, 统计不生效, Nginx, Apache, 插件修复]
 tags: [网站统计, 故障排查, Nginx, Apache, 插件修复]
 ---
 

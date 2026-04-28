@@ -1,6 +1,8 @@
 ---
 sidebar_position: 35
-description: 使用宝塔面板免费 LiteSSL 证书，为网站和面板部署 SSL 证书并实现自动续签
+title: LiteSSL 免费证书申请教程
+description: 使用宝塔面板（BT Panel）内置免费 LiteSSL 证书，为网站与面板部署 SSL/HTTPS 证书并实现自动续签，免费且不限领取次数，适用于个人与企业网站。
+keywords: [宝塔面板, BT Panel, LiteSSL, 免费 SSL, HTTPS, 证书申请, 自动续签]
 tags: [SSL证书, LiteSSL, HTTPS, 免费证书, 自动续签]
 ---
 

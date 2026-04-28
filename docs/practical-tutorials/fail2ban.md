@@ -1,6 +1,8 @@
 ---
 sidebar_position: 42
-description: 使用 Fail2ban 插件为服务器提供自动化入侵防御，防御暴力破解、扫描攻击等网络威胁
+title: Fail2ban 防暴力破解插件使用教程
+description: 使用宝塔面板（BT Panel）Fail2ban 插件为服务器提供自动化入侵防御，防御 SSH、FTP、Web 暴力破解与扫描攻击等网络威胁，含安装、规则配置与告警设置。
+keywords: [宝塔面板, BT Panel, Fail2ban, 防暴力破解, 防火墙, 入侵防御, SSH 安全]
 tags: [安全, Fail2ban, 防火墙, 入侵防御, 插件]
 ---
 

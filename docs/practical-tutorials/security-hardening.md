@@ -1,6 +1,9 @@
 ---
 sidebar_position: 4
-description: 宝塔面板安全加固配置
+title: 宝塔面板安全加固配置指南
+description: 宝塔面板（BT Panel）与服务器安全加固完整配置指南，覆盖面板端口修改、账号加固、SSH 加固、防火墙、二要素认证、PassKey 与面板安全检测等面板运维高频加固项。
+keywords: [宝塔面板, BT Panel, 安全加固, 面板安全, SSH 加固, PassKey, 2FA, 服务器安全]
+tags: [安全加固, 面板安全, SSH, 防火墙]
 ---
 
 # 宝塔面板安全加固配置

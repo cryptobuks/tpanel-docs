@@ -1,6 +1,8 @@
 ---
 sidebar_position: 6
-description: 宝塔联合腾讯云 EdgeOne 推出免费套餐活动，免费领取全球 CDN 加速和 DDoS 防护
+title: 免费领取腾讯云 EdgeOne 套餐
+description: 宝塔面板（BT Panel）联合腾讯云 EdgeOne 推出免费套餐活动，为站点提供全球 CDN 加速、DDoS 防护与 Web 应用防火墙能力，可在面板内一键领取与接入。
+keywords: [宝塔面板, BT Panel, 腾讯云 EdgeOne, 免费 CDN, DDoS 防护, WAF]
 tags: [EdgeOne, CDN, 安全防护, 免费套餐]
 ---
 

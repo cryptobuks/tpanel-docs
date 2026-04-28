@@ -1,6 +1,8 @@
 ---
 sidebar_position: 12
-description: 使用宝塔面板 Docker 模块快速搭建 WordPress 网站
+title: 宝塔面板 Docker 一键搭建 WordPress
+description: 使用宝塔面板（BT Panel）Docker 模块快速搭建 WordPress 网站，包含 MySQL 容器部署、WordPress 镜像拉取、环境变量配置与反向代理设置，实现环境隔离与快速迁移。
+keywords: [宝塔面板, BT Panel, Docker, WordPress, 建站, MySQL, 容器化]
 tags: [Docker, WordPress, 建站教程]
 ---
 

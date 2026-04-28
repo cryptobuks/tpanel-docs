@@ -1,6 +1,9 @@
 ---
 sidebar_position: 6
-description: 基于nginx的负载均衡
+title: 宝塔负载均衡插件
+description: 宝塔面板（BT Panel）负载均衡插件，基于 Nginx 实现多节点流量均衡分发与节点实时监控，帮助高并发场景下的站点实现流量均均分配与高可用。
+keywords: [宝塔面板, BT Panel, 负载均衡, Nginx, 高并发, 多节点, 高可用]
+tags: [付费插件, 负载均衡, Nginx]
 ---
 # 宝塔负载均衡
 基于 Nginx 的负载均衡

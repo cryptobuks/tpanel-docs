@@ -1,6 +1,8 @@
 ---
 sidebar_position: 32
-description: 使用宝塔面板计划任务将网站备份到第三方云存储桶，支持阿里云、腾讯云、华为云等多个云厂商
+title: 网站备份到第三方云存储教程
+description: 使用宝塔面板（BT Panel）计划任务将网站与数据库备份到阿里云 OSS、腾讯云 COS、华为云 OBS 等第三方对象存储桶，实现自动化的多云备份与异地容灾。
+keywords: [宝塔面板, BT Panel, 网站备份, 云存储, OSS, COS, OBS, 计划任务]
 tags: [网站备份, 云存储, 计划任务, 对象存储, 数据安全]
 ---
 

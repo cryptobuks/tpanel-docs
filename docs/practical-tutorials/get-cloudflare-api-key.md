@@ -1,6 +1,8 @@
 ---
 sidebar_position: 11
-description: 获取 Cloudflare API Key 和 API Token，用于宝塔面板 SSL 证书自动化申请和 Cloudflare 插件配置
+title: 获取 Cloudflare API Key 与 API Token
+description: 介绍如何在 Cloudflare 控制台获取 API Key 和 API Token，用于宝塔面板（BT Panel）SSL 证书自动化申请（DNS 验证）与 Cloudflare 插件接入配置。
+keywords: [宝塔面板, BT Panel, Cloudflare, API Key, API Token, SSL 证书, DNS 验证]
 tags: [Cloudflare, API, SSL证书, DNS验证]
 ---
 

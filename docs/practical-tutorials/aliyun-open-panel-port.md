@@ -1,6 +1,8 @@
 ---
 sidebar_position: 20
-description: 阿里云服务器如何开放宝塔面板端口
+title: 阿里云服务器开放宝塔面板端口
+description: 介绍在阿里云 ECS 与轻量应用服务器控制台中放行宝塔面板（BT Panel）面板端口与服务端口的完整步骤，含安全组规则配置与防火墙入入口设置。
+keywords: [宝塔面板, BT Panel, 阿里云, ECS, 轻量应用服务器, 安全组, 面板端口]
 tags: [阿里云, 安全组, 端口配置]
 ---
 

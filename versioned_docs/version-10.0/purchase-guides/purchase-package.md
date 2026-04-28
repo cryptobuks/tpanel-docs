@@ -1,6 +1,9 @@
 ---
 sidebar_position: 3
-description: 套餐购买
+title: 宝塔面板套餐购买流程
+description: 介绍如何在宝塔官网购买宝塔面板（BT Panel）专业版 / 企业版套餐的完整步骤，含套餐选择、购买时长、订单提交与服务器绑定流程。
+keywords: [宝塔面板, BT Panel, 套餐购买, 专业版, 企业版, 服务器绑定]
+tags: [购买指南, 套餐]
 ---
 # 套餐购买
 

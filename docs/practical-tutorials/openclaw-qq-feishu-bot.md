@@ -1,6 +1,8 @@
 ---
 sidebar_position: 39
-description: OpenClaw（Clawdbot）插件更新后，如何在宝塔面板一键配置 QQ 机器人与飞书机器人，实现群聊对话。
+title: OpenClaw 配置 QQ 与飞书机器人
+description: 宝塔面板（BT Panel）OpenClaw（Clawdbot）插件更新后，如何在面板内一键配置 QQ 机器人与飞书机器人，实现群聊 AI 对话与运维提醒接入。
+keywords: [宝塔面板, BT Panel, OpenClaw, Clawdbot, QQ 机器人, 飞书机器人, AI 助手]
 tags: [OpenClaw, Clawdbot, QQ机器人, 飞书机器人, AI助手]
 ---
 

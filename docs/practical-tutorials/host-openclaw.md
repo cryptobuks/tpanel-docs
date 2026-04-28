@@ -1,6 +1,8 @@
 ---
 sidebar_position: 45
-description: 宝塔主机板 OpenClaw 插件安装失败、更新异常的常见问题排查与解决方案
+title: 主机板 OpenClaw 常见问题解决
+description: 宝塔面板（BT Panel）主机板 OpenClaw 插件安装失败、更新异常、Node.js / Git 依赖问题的常见问题排查与解决方案。
+keywords: [宝塔面板, BT Panel, OpenClaw, 主机板, 插件故障, Node.js, Git]
 tags: [OpenClaw, 主机板, 插件, 故障排查, Node.js, Git]
 ---
 

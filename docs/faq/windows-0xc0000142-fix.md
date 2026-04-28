@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
-description: Windows Server 上应用程序因桌面堆耗尽触发 0xc0000142 错误的原因分析与手动修复方案
+title: Windows Server 应用程序崩溃（0xc0000142）修复
+description: 宝塔 Windows 面板（BT Panel）在 Windows Server 上应用程序因桌面堆耗尽触发 0xc0000142 错误的原因分析与手动修复方案（含注册表调整步骤）。
 keywords: [0xc0000142, Windows Server, 桌面堆, Desktop Heap, 宝塔面板, 注册表]
 tags: [FAQ, Windows, 故障排查]
 ---

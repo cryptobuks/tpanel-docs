@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
-description: 宝塔面板提示 Inode 可用不足 10%，导致无法创建新文件的原因分析与清理方案
+title: 宝塔面板 Inode 可用空间不足问题排查
+description: 宝塔面板（BT Panel）提示 Inode 可用不足 10%，导致无法创建新文件的原因分析与清理方案，含小文件查找、日志清理、临时文件清理等完整步骤。
 keywords: [inode, inode满了, inode不足, 无法写入文件, 磁盘空间, 宝塔面板]
 tags: [FAQ, inode, 磁盘, 故障排查]
 ---

@@ -1,6 +1,9 @@
 ---
 sidebar_position: 7
-description: Node.js PM2 部署教程
+title: 宝塔面板 Node.js PM2 部署教程
+description: 介绍如何在宝塔面板（BT Panel）中使用 PM2 部署与守护 Node.js 项目，含源码上传、依赖安装、启动脚本配置与反向代理设置。
+keywords: [宝塔面板, BT Panel, Node.js, PM2, 项目部署, 守护进程]
+tags: [Node.js, PM2, 项目部署]
 ---
 
 # Node.js PM2 部署

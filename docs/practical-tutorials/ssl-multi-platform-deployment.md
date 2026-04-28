@@ -1,6 +1,8 @@
 ---
 sidebar_position: 21
-description: 宝塔面板 SSL 证书多平台部署教程，支持跨面板、CDN、WAF 等多场景证书同步部署
+title: 宝塔面板 SSL 证书多平台部署教程
+description: 宝塔面板（BT Panel）SSL 证书多平台部署教程，支持跨面板、CDN、WAF 等多场景证书同步部署与自动续签，避免重复申请与手动上传。
+keywords: [宝塔面板, BT Panel, SSL 证书, 多平台部署, CDN, WAF, 证书同步]
 tags: [SSL证书, 证书部署, CDN, WAF, 证书同步]
 ---
 
