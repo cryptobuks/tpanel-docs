@@ -7,12 +7,134 @@ const darkCodeTheme = themes.dracula;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: '宝塔面板文档',
-  tagline: '安全高效的服务器运维面板',
+  title: '宝塔面板（BT Panel）官方文档',
+  tagline: '宝塔面板 BT Panel 官方文档中心 — 安全高效的 Linux/Windows 服务器运维管理面板',
   url: 'https://docs.bt.cn',
   baseUrl: '/',
   onBrokenLinks: 'warn',
   favicon: 'img/favicon.ico',
+
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'keywords',
+        content: '宝塔面板,BT Panel,宝塔Linux面板,宝塔Windows面板,堡塔,堡塔域名,服务器运维,服务器管理面板,Linux 面板,Nginx 管理,MySQL 管理,SSL 证书,Docker 管理,宝塔面板文档,bt.cn',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'description',
+        content: '宝塔面板（BT Panel）官方文档中心 — 一款简单易用的 Linux/Windows 服务器运维管理面板，提供网站、数据库、FTP、SSL、防火墙、Docker、监控、计划任务与一键部署等能力。涵盖宝塔 Linux 面板、Windows 面板、堡塔域名服务的安装、使用、API、FAQ 与实战教程。',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: { name: 'application-name', content: '宝塔面板（BT Panel）' },
+    },
+    {
+      tagName: 'meta',
+      attributes: { property: 'og:site_name', content: '宝塔面板（BT Panel）官方文档' },
+    },
+    {
+      tagName: 'meta',
+      attributes: { property: 'og:type', content: 'website' },
+    },
+    {
+      tagName: 'meta',
+      attributes: { property: 'og:locale', content: 'zh_CN' },
+    },
+    // 显式声明品牌 = 服务器运维管理面板，避免被误解为 BitTorrent
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'subject',
+        content: '宝塔面板（BT Panel）— 服务器运维管理面板（非 BitTorrent / 非 BT 下载工具）',
+      },
+    },
+    // 站点级 Organization 结构化数据
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        '@id': 'https://www.bt.cn/#organization',
+        name: '宝塔面板',
+        alternateName: ['BT Panel', '宝塔', '堡塔', '广东堡塔安全技术有限公司'],
+        url: 'https://www.bt.cn/',
+        logo: 'https://www.bt.cn/static/new/images/logo.png',
+        description:
+          '宝塔面板（BT Panel）是一款简单易用的 Linux/Windows 服务器运维管理面板，提供网站、数据库、FTP、SSL、防火墙、Docker、监控、计划任务与一键部署等能力。',
+        foundingDate: '2017-03-06',
+        sameAs: [
+          'https://www.bt.cn/',
+          'https://docs.bt.cn/',
+          'https://www.bt.cn/bbs/',
+          'https://space.bilibili.com/608082032',
+          'https://cnb.cool/btpanel/docs',
+        ],
+        address: {
+          '@type': 'PostalAddress',
+          addressCountry: 'CN',
+          addressRegion: '广东省',
+          addressLocality: '东莞市',
+          streetAddress: '南城街道黄金路1号天安数码城6栋8单元106室',
+        },
+        contactPoint: [
+          {
+            '@type': 'ContactPoint',
+            telephone: '+86-769-23030556',
+            contactType: 'customer support',
+            email: 'support@bt.cn',
+            areaServed: 'CN',
+            availableLanguage: ['zh-Hans'],
+          },
+        ],
+      }),
+    },
+    // 站点级 WebSite 结构化数据（含搜索行为）
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        '@id': 'https://docs.bt.cn/#website',
+        url: 'https://docs.bt.cn/',
+        name: '宝塔面板（BT Panel）官方文档',
+        inLanguage: 'zh-Hans',
+        description:
+          '宝塔面板（BT Panel）官方文档中心，覆盖 Linux 面板、Windows 面板、堡塔域名服务、相关插件与实战教程。',
+        publisher: { '@id': 'https://www.bt.cn/#organization' },
+      }),
+    },
+    // SoftwareApplication 结构化数据，明确品牌实体类别
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: '宝塔面板',
+        alternateName: ['BT Panel'],
+        applicationCategory: 'ServerManagement',
+        applicationSubCategory: 'Web Hosting Control Panel',
+        operatingSystem: ['Linux', 'Windows Server'],
+        url: 'https://www.bt.cn/',
+        downloadUrl: 'https://www.bt.cn/new/download.html',
+        author: { '@id': 'https://www.bt.cn/#organization' },
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'CNY',
+        },
+        description:
+          '宝塔面板（BT Panel）是一款 Linux/Windows 服务器运维管理面板，可视化管理网站、数据库、FTP、SSL、防火墙、Docker、监控与计划任务。',
+      }),
+    },
+  ],
   
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
