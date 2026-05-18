@@ -1,6 +1,5 @@
 name: 文档反馈
-about: 反馈宝塔文档中的问题，或提出文档优化建议
-title: "[文档反馈] "
+about: 对宝塔面板官方文档的疑问、纠错或改进建议
 labels: ["文档问题"]
 assignees: []
 body:
