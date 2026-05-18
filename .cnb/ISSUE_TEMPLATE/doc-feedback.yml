@@ -33,29 +33,13 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: 问题或建议描述
-      description: 请说明你遇到的问题，或希望补充 / 优化的内容
-      placeholder: 请详细描述你遇到的问题或建议...
+      label: 详细描述
+      description: 请说明你遇到的问题或建议，可包含影响说明、修改方向、截图、报错信息等补充内容
+      placeholder: |- 
+        - 相关文档链接：
+        - 问题描述：
+        - 影响说明：
+        - 建议修改方向：
+        - 补充信息（截图、报错、环境等）：
     validations:
       required: true
-
-  - type: textarea
-    id: impact
-    attributes:
-      label: 影响说明
-      description: 这个问题是否会影响用户理解、操作或排查？
-      placeholder: 请描述该问题造成的影响...
-
-  - type: textarea
-    id: suggestion
-    attributes:
-      label: 建议修改方向
-      description: 如果你有建议，可以写在这里。没有也可以不填。
-      placeholder: 请描述你建议的修改方向...
-
-  - type: textarea
-    id: additional-info
-    attributes:
-      label: 补充信息
-      description: 可补充截图、报错信息、系统环境、面板版本、插件版本等。
-      placeholder: 请补充相关信息（可选）...
