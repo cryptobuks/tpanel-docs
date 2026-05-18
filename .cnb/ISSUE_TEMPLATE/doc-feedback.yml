@@ -1,26 +1,13 @@
 name: 文档反馈
 about: 反馈宝塔文档中的问题，或提出文档优化建议
 title: "[文档反馈] "
-labels: ["待确认"]
+labels: ["文档问题"]
 assignees: []
 body:
-  - type: checkboxes
-    id: feedback-type
+  - type: markdown
     attributes:
-      label: 反馈类型
-      description: 请选择一种或多种反馈类型：
-      options:
-        - label: 文档内容错误
-        - label: 操作步骤缺失
-        - label: 说明不清晰
-        - label: 文档明显过期，影响实际操作
-        - label: 缺少常见问题说明
-        - label: 找不到需要的文档
-        - label: 准备提交 PR 共创
-        - label: 其他
-    validations:
-      required: true
-
+      value: |
+        感谢对文档的关注！请填写以下内容。
   - type: input
     id: doc-link
     attributes:
@@ -31,15 +18,9 @@ body:
       required: true
 
   - type: textarea
-    id: description
+    id: feedback-content
     attributes:
-      label: 详细描述
-      description: 请说明你遇到的问题或建议，可包含影响说明、修改方向、截图、报错信息等补充内容
-      placeholder: |- 
-        - 相关文档链接：
-        - 问题描述：
-        - 影响说明：
-        - 建议修改方向：
-        - 补充信息（截图、报错、环境等）：
+      label: 反馈内容
+      placeholder: 哪里不对、哪里不清楚、希望补充什么
     validations:
       required: true
