@@ -24,7 +24,7 @@ tags: [安装, 快速开始]
     :::info[说明]
     正式版安装命令：
     ```bash
-    if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/install_panel.sh;else wget -O install_panel.sh https://download.bt.cn/install/install_panel.sh;fi;bash install_panel.sh ed8484bec
+    if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/install_panel.sh;else wget -O install_panel.sh https://download.bt.cn/install/install_panel.sh;fi;bash install_panel.sh docscenter
     ```
     :::
     ![粘贴宝塔面板安装命令后回车执行示例](/img/20241008113240.png)
