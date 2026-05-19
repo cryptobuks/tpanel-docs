@@ -24,7 +24,7 @@ tags: [OpenClaw, Clawdbot, QQ机器人, 飞书机器人, AI助手]
 
 ### 步骤 1：打开 QQ 开放平台，注册账号
 
-打开 [QQ 开放平台-龙虾专用页面](https://q.qq.com/qqbot/openclaw/login.html)，注册账号，如已注册可直接登陆。
+打开 [QQ 开放平台-龙虾专用页面](https://q.qq.com/qqbot/openclaw/login.html)，注册账号，如已注册可直接登录。
 
 ![QQ 开放平台](/img/openclaw-qq-feishu-bot/qq-open-platform.png)
 

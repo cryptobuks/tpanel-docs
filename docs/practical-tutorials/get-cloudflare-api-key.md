@@ -85,7 +85,7 @@ Cloudflare 提供了多个预设模板，我们选择：
 - 其他选项保持默认，或根据需要调整
 
 ::: info 说明
-如您在插件中使用，建议选择：择 `Zone（区域）` 下的 `Zone（区域）`，操作权限选择 `Edit`（编辑），以确保插件功能完整。
+如您在插件中使用，建议选择 `Zone（区域）` 下的 `Zone（区域）`，操作权限选择 `Edit`（编辑），以确保插件功能完整。
 ![设置 Zone 编辑权限](/img/practical-tutorials/get-cloudflare-api-key/set-zone-edit-permissions.png)
 :::
 

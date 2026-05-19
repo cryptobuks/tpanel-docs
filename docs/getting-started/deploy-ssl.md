@@ -40,5 +40,5 @@ SSL 证书是用于加密网站数据传输的加密证书，它能够保证网�
 :::
 
 ## 视频教程
-我们录制了部署商用 SSL 证书的教程，您可以观看视频了解如何部署正式的商用 SSL 正式
+我们录制了部署商用 SSL 证书的教程，您可以观看视频了解如何部署正式的商用 SSL 证书
 <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113173076183992&bvid=BV17ytBevEeB&cid=25941706044&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>

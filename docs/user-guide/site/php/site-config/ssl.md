@@ -78,7 +78,7 @@ import TabItem from '@theme/TabItem';
 
 蓝框域名证书紫框root根证书两张证书则需要合并填入面板证书的右边蓝框中（用文本编辑器完整复制粘贴进去）
 
-若不合并只填蓝框域名证书手机访问就会报缺失证书链/不安全等同时
+若不合并只填蓝框域名证书手机访问就会报缺失证书链/不安全等问题
 
 若顺序不正确会导致apache无法正常启动
 
@@ -106,7 +106,7 @@ import TabItem from '@theme/TabItem';
 **原文地址：https://www.bt.cn/bbs/thread-704-1-1.html**
 
   </TabItem>
-  <TabItem value="商用SSL证书" label="商用SSL证书" default>
+  <TabItem value="商用SSL证书" label="商用SSL证书">
 
   宝塔提供商用SSL证书购买，根据实际需求来进行购买使用。
   
@@ -138,7 +138,7 @@ import TabItem from '@theme/TabItem';
   :::warning[注意]
   - 请勿将SSL证书用于非法网站，一经发现，吊销证书。
   - 因CA提供方检测到滥用行为，目前个人申请免费SSL最多申请20张
-  - 如果你的系统时windows 2008 + IIS环境，您的服务器将只允许使用一个SSL，由于IIS7限制，一个IP只允许绑定一个SSL，多次绑定将会替换之前的SSL
+  - 如果你的系统是 Windows 2008 + IIS环境，您的服务器将只允许使用一个SSL，由于IIS7限制，一个IP只允许绑定一个SSL，多次绑定将会替换之前的SSL
   :::
 
   </TabItem>

@@ -95,7 +95,7 @@ pnpm run docs:build
 
 ![复制 Webhook URL](/img/practical-tutorials/git-webhook/copy-webhook.png)
 
-### 4. 在 GitHub 仓库设置中添加 Webhook
+### 3. 在 GitHub 仓库设置中添加 Webhook
 
 进入 GitHub 仓库的 **Settings** → **Webhooks** → **Add webhook**
 

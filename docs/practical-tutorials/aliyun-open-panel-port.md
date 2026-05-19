@@ -16,7 +16,7 @@ tags: [阿里云, 安全组, 端口配置]
 ![选择实例](/img/practical-tutorials/aliyun-open-panel-port/select-ecs-instance.png)
 2. 在实例详情页面，找到并点击选项卡中的 ** 安全组 **-> **管理规则**。
 ![管理安全组规则](/img/practical-tutorials/aliyun-open-panel-port/manage-security-group-rules.png)
-3. 在安全组如方向规则页面，点击 **添加规则** 按钮。
+3. 在安全组入方向规则页面，点击 **添加规则** 按钮。
 ![添加安全组规则](/img/practical-tutorials/aliyun-open-panel-port/add-security-group-rule.png)
 
 4. 在弹出的添加规则窗口中，进行如下配置：

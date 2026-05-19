@@ -313,6 +313,30 @@ const config = {
     }),
   plugins: [
     require.resolve('./plugins/docusaurus-plugin-llm-docs'),
+    // btci 重定向到 btcli，兼容已收录的 SEO 链接
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects: [
+          {
+            from: '/getting-started/btci-interactive-tool',
+            to: '/getting-started/btcli-interactive-tool',
+          },
+          {
+            from: '/user-guide/docker/conmanger',
+            to: '/user-guide/docker/conmanager',
+          },
+          {
+            from: '/user-guide/database/mysql/root-paas-change',
+            to: '/user-guide/database/mysql/root-pass-change',
+          },
+          {
+            from: '/practical-tutorials/ssl-multi-platform-sync',
+            to: '/practical-tutorials/ssl-multi-platform-deployment',
+          },
+        ],
+      },
+    ],
     // 正式版站点地图
     [
       '@docusaurus/plugin-sitemap',

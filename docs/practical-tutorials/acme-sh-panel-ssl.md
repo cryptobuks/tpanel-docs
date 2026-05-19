@@ -85,7 +85,7 @@ acme.sh --install-cert -d 114.132.47.153 \
 ```
 
 :::info 提示
-- 使用前述命令前请确保已经在面板设置中开启了面板 SSL 功能（新安装面板通常已经默认开启），[如何开启宝塔面板 SSL 功能？](user-guide/config/common/panel-ssl.md)
+- 使用前述命令前请确保已经在面板设置中开启了面板 SSL 功能（新安装面板通常已经默认开启），[如何开启宝塔面板 SSL 功能？](../user-guide/config/common/panel-ssl.md)
 - `--reloadcmd "service bt restart"` 参数用于在证书更新后自动重启宝塔面板服务，使新证书生效。
 :::
 

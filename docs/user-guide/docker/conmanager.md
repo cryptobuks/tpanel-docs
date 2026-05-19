@@ -5,7 +5,7 @@ description: 在宝塔面板 Docker 总览页集中查看服务器 CPU、内存�
 keywords: [宝塔面板 Docker 总览, BT Panel Docker, 容器资源监控, Docker 运行状态, 服务器 CPU 内存]
 tags: [Docker, 资源监控]
 ---
-# 总览
+# Docker 总览
 
 可以在总览页面查看当前运行的容器和服务器状态，包括CPU、内存等使用情况。
 

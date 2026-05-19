@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "宝塔面板添加 MySQL 数据库"
-description: 介绍如何在宝塔面板（BT Panel）中添加与创建 MySQL 数据库，包含数据库名、账号与密码设置、访问权限限制、从备份文件恢复与与网站绑定的完整步骤。
+description: 介绍如何在宝塔面板（BT Panel）中添加与创建 MySQL 数据库，包含数据库名、账号与密码设置、访问权限限制、从备份文件恢复与网站绑定的完整步骤。
 keywords: [宝塔面板, BT Panel, MySQL, 添加数据库, 创建数据库, 数据库账号, 数据库访问权限]
 tags: [数据库, MySQL, 添加数据库]
 ---

@@ -16,7 +16,7 @@ tags: [运维, 面板设置]
 ## 操作步骤
 1. 通过 SSH 或面板终端登录到您的服务器，执行以下命令卸载宝塔面板：
 ```bash
-wget http://download.bt.cn/install/bt-uninstall.sh
+wget https://download.bt.cn/install/bt-uninstall.sh
 bash bt-uninstall.sh
 ```
 
@@ -25,4 +25,4 @@ bash bt-uninstall.sh
 - 输入1：卸载面板
 - 输入2：卸载面板并清理面板相关环境（可能影响网站、数据库等数据）
 :::
-3. 等待卸载完成，期间请勿关闭终端或断开连接
+3. 等待卸载完成，期间请勿关闭终端或断开连接。卸载完成后，可通过 `bt` 命令验证面板是否已成功卸载。

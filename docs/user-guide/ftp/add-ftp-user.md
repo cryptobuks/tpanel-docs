@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "宝塔面板添加 FTP 账号与站点"
-description: 介绍如何在宝塔面板（BT Panel）中添加 FTP 用户，包含用户名与密码设置、添加根目录、访问权限与限速设置，适用于多用户協作上传下载与服务器文件远程管理场景。
+description: 介绍如何在宝塔面板（BT Panel）中添加 FTP 用户，包含用户名与密码设置、添加根目录、访问权限与限速设置，适用于多用户协作上传下载与服务器文件远程管理场景。
 keywords: [宝塔面板, BT Panel, FTP, 添加 FTP, FTP 账号, 文件上传, 远程管理]
 tags: [FTP, 添加 FTP, 文件管理]
 ---

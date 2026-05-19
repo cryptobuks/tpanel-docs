@@ -62,7 +62,7 @@ tags: [服务器安全, ClamAV, 反病毒]
 
 ### 3.2 病毒库更新
 
-可参考病毒库当前版本，支持全自动更新，同支持手动更新病毒库
+可参考病毒库当前版本，支持全自动更新，同时也支持手动更新病毒库
 ![clamav-img_6.png](/img/clamav-img_6.png)
 
 ### 3.3 定时扫描
@@ -115,7 +115,7 @@ bash /www/server/panel/plugin/bt_clamav/install.sh install
 ### 2.提示"未检测到ClamAV服务，请先安装ClamAV"
 > 若上面方法，执行后依旧无法启动服务，则需要手动安装ClamAV服务
 
-①edHat / CentOS
+①RedHat / CentOS
 ```shell
 # 1、安装 epel 源
 yum install -y epel-release

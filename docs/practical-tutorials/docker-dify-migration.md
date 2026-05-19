@@ -42,9 +42,9 @@ tags: [实战教程]
    ![停止新版本 Dify 应用示意](/img/bt-forum/dify-migration/153220tdojn0pgpzz4tfpc.png)
 
    ![旧版本 Dify 应用示意](/img/bt-forum/dify-migration/153220y5kz6n66k1sdae1i.png)
-3. 手动升级：停止掉新版本 Dify 应用后，进入终端执行数据迁移命令。
+4. 手动升级：停止掉新版本 Dify 应用后，进入终端执行数据迁移命令。
 
-4. 复制旧版本的 `volumes` 目录到新版本的 `volumes` 目录：
+5. 复制旧版本的 `volumes` 目录到新版本的 `volumes` 目录：
 
 :::danger 迁移核心步骤（务必核对路径）
 - 这是迁移的关键操作，复制 `volumes` 数据卷决定是否保留数据。

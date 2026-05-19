@@ -262,7 +262,7 @@ root@debian12:~# curl -v https://api.deepseek.com/v1
     "models": {
       "mode": "merge",
       "providers": {
-        "detaulf1": {
+        "default1": {
           "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
           "apiKey": "sk-api-key",
           "api": "openai-completions",
@@ -292,7 +292,7 @@ root@debian12:~# curl -v https://api.deepseek.com/v1
     "agents": {
       "defaults": {
         "model": {
-          "primary": "detaulf1/qwen3-max"
+          "primary": "default1/qwen3-max"
         },
         "workspace": "/home/node/clawd",
         "compaction": {

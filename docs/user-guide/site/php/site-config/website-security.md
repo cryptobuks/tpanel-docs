@@ -1,4 +1,5 @@
 ---
+draft: true
 sidebar_position: 15
 title: "网站安全防护概览"
 description: 宝塔面板网站安全模块集中查看与启用站点防热链、防篡改、访问限制与文件防篡改等防护项，提供站点安全总览与一键加固。

@@ -6,7 +6,7 @@ keywords: [宝塔面板, BT Panel, Java, Tomcat, Spring Boot, JDK, MySQL, 项目
 tags: [实战教程]
 ---
 
-# Java 项目部署教程（linux 面板）
+# Java 项目部署教程（Linux 面板）
 
 本文详细介绍如何在宝塔面板中部署 Java 项目，包括基于 Tomcat 的传统项目和 Spring Boot 项目的部署方法。
 

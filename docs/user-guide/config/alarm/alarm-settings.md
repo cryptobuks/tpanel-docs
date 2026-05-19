@@ -185,6 +185,11 @@ import TabItem from '@theme/TabItem';
 
 </TabItem>
 <TabItem value="短信" label="短信">
+
+  :::info[说明]
+  短信告警通道需先在宝塔官网开通短信服务，具体接入方式请关注后续文档更新。
+  :::
+
 </TabItem>
 <TabItem value="自定义消息通道" label="自定义消息通道">
 

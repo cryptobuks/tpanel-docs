@@ -1,4 +1,5 @@
 ---
+draft: true
 sidebar_position: 5
 title: 使用宝塔面板搭建邮局服务
 description: 使用宝塔面板（BT Panel）与宝塔邮局插件快速搭建个人或企业邮局系统，含项目初始化、域名 MX 记录配置、邮箱账号创建与反垃圾邮件设置。

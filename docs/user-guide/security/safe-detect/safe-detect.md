@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1
 title: "Linux 主机安全检测"
-description: 宝塔面板 Linux 安全检测一键运行十二项检查：账号弱口令、SSHD 漏洞、后门、挑矿进程、Rootkit、历史命令与系统日志异常，辅助黑客入侵溯源。
-keywords: [Linux 安全检测, 服务器入侵排查, rootkit 检测, 挑矿进程检测, 宝塔面板后门扫描]
+description: 宝塔面板 Linux 安全检测一键运行十二项检查：账号弱口令、SSHD 漏洞、后门、挖矿进程、Rootkit、历史命令与系统日志异常，辅助黑客入侵溯源。
+keywords: [Linux 安全检测, 服务器入侵排查, rootkit 检测, 挖矿进程检测, 宝塔面板后门扫描]
 tags: [主机安全, 安全扫描]
 ---
 
@@ -18,7 +18,7 @@ tags: [主机安全, 安全扫描]
 
 ![安全检测](/img/safe-detect.png)
 
-共有十一个安全检测项，分别为系统账户检测、SSHD远程服务检测、重要文件权限及属性检测、重点软件检测、网站权限检测、后门检测、恶意进程检测、历史命令检测、日志排查、rookit检测以及其他项目检测。
+共有十二个安全检测项，分别为系统账户检测、SSHD远程服务检测、重要文件权限及属性检测、重点软件检测、网站权限检测、后门检测、恶意进程检测、历史命令检测、日志排查、rootkit检测以及其他项目检测。
 
 ![安全检测项](/img/safe-detect-item.png)
 
@@ -72,11 +72,11 @@ tags: [主机安全, 安全扫描]
 
 ![日志排查](/img/safe-detect-log.png)
 
-### rookit检测
+### rootkit检测
 
 该检测项能够检测各种已知的rootkit特征码，并针对一些常用程序文件进行安全扫描，进而本服务器是否已经感染rootkit。
 
-![rookit检测](/img/safe-detect-rookit.png)
+![rootkit检测](/img/safe-detect-rookit.png)
 
 ### 其他项目检测
 
