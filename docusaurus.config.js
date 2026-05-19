@@ -222,6 +222,11 @@ const config = {
             label: 'CNB',
             position: 'right',
           },
+          {
+            href: 'https://cnb.cool/btpanel/docs/-/issues/new/choose',
+            label: '文档反馈',
+            position: 'right',
+          },
         ],
       },
       colorMode: {
@@ -240,6 +245,23 @@ const config = {
               {
                 label: '堡塔多机管理',
                 href: 'https://www.bt.cn/new/product_pc.html',
+              },
+            ],
+          },
+          {
+            title: '参与贡献',
+            items: [
+              {
+                label: '文档反馈（提交 Issue）',
+                href: 'https://cnb.cool/btpanel/docs/-/issues/new/choose',
+              },
+              {
+                label: '查看已有反馈',
+                href: 'https://cnb.cool/btpanel/docs/-/issues',
+              },
+              {
+                label: '文档仓库（CNB）',
+                href: 'https://cnb.cool/btpanel/docs',
               },
             ],
           },
