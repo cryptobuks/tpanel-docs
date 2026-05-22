@@ -25,7 +25,7 @@ description: 设置网站密码访问保护
 ## 相关接口
 
 - [GetHasPwd](./GetHasPwd.md) — 查看密码保护状态
-- [CloseHasPwd](./CloseHasPwd.md) — 关闭密码保护
+- [CloseHasPwd](./GetHasPwd.md) — 关闭密码保护
 
 ## 输出参数
 

@@ -6,8 +6,8 @@ description: 宝塔面板 API 接口文档
 
 # 宝塔面板 API 接口文档
 
-:::warning 免责声明
-本文档由社区贡献者基于面板源码分析及实测整理，**非官方文档**。API 接口可能随面板版本变更而调整，**不保证稳定性**。使用前请充分测试，生产环境慎用。
+:::warning
+API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 :::
 
 > 基于面板 v11.7.0 源码实测验证，测试环境 Debian 13。
@@ -46,3 +46,6 @@ request_token = hashlib.md5(
 | 计划任务 | `/crontab` | [crontab/](./crontab/) |
 | FTP 管理 | `/ftp` | [ftp/](./ftp/) |
 | SSH 安全 | `/ssh_security` | [ssh_security/](./ssh_security/) |
+| 消息推送 | `/push` | [push/](./push/) |
+| 后台任务 | `/task` | [task/](./task/) |
+| SSH 终端 | `/xterm` | [xterm/](./xterm/) |

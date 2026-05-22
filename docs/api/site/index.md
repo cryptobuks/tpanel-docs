@@ -55,7 +55,9 @@ API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 - [SetEdate](./SetEdate.md) — 设置到期时间
 - [SetLimitNet](./SetLimitNet.md) — 设置流量限制
 - [SetHasPwd](./SetHasPwd.md) — 密码保护
+- [GetHasPwd](./GetHasPwd.md) — 密码保护状态
 - [Set301Status](./Set301Status.md) — 301 重定向
+- [Get301Status](./Get301Status.md) — 301 重定向状态
 - [AddDomain](./AddDomain.md) — 添加域名
 - [open_cdn_ip](./open_cdn_ip.md) — CDN IP 获取
 
