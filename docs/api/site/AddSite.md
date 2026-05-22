@@ -55,7 +55,13 @@ action=AddSite&webname={"domain":"demo.bt.local","domainlist":[],"count":0}&path
 ### 创建纯静态站点
 
 ```
-action=AddSite&webname={"domain":"static.bt.local","domainlist":[],"count":0}&path=/www/wwwroot/static.bt.local&version=00&port=80
+action=AddSite&webname={"domain":"static.bt.local","domainlist":[],"count":0}&path=/www/wwwroot/static.bt.local&type=&version=00&port=80
+```
+
+> 纯静态不传 `type=PHP`，`version=00`。
+
+```json
+{"siteStatus": true, "siteId": 3, "ftpStatus": false, "databaseStatus": false, "gitStatus": false}
 ```
 
 ## 相关接口
