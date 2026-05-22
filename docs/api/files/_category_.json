@@ -1,0 +1,10 @@
+{
+  "label": "文件管理",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "文件浏览、创建、删除、复制、在线编辑"
+  }
+}

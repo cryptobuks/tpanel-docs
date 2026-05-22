@@ -1,0 +1,10 @@
+{
+  "label": "SSH 终端",
+  "position": 10,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Web SSH 终端连接管理"
+  }
+}

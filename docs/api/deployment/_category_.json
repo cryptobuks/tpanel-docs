@@ -1,0 +1,10 @@
+{
+  "label": "项目部署",
+  "position": 16,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "项目管理与部署"
+  }
+}

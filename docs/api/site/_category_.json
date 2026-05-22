@@ -1,0 +1,10 @@
+{
+  "label": "网站管理",
+  "position": 2,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "网站创建、配置、启停、SSL、域名管理"
+  }
+}

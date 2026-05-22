@@ -1,0 +1,10 @@
+{
+  "label": "日报",
+  "position": 12,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "面板日报数据"
+  }
+}

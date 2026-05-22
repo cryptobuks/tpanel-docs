@@ -1,0 +1,10 @@
+{
+  "label": "异常监控",
+  "position": 18,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "MySQL/PHP/CPU/内存 异常检测"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "网站监控",
+  "position": 13,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "网站访问统计与异常监控"
+  }
+}

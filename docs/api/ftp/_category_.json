@@ -1,0 +1,10 @@
+{
+  "label": "FTP 管理",
+  "position": 6,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Pure-FTPd 用户管理"
+  }
+}

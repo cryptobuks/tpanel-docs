@@ -1,0 +1,10 @@
+{
+  "label": "数据库管理",
+  "position": 3,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "MySQL 数据库创建、备份、用户权限管理"
+  }
+}

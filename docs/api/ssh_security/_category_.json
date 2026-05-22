@@ -1,0 +1,10 @@
+{
+  "label": "SSH 安全",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "SSH 安全加固、密钥管理"
+  }
+}

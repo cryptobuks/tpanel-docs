@@ -1,10 +1,10 @@
 ---
 sidebar_position: 1
-title: API 接口文档
-description: 宝塔面板 API 接口文档
+title: API 概览
+description: 宝塔面板 API 概览
 ---
 
-# 宝塔面板 API 接口文档
+# 宝塔面板 API 概览
 
 :::warning
 API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
@@ -49,3 +49,11 @@ request_token = hashlib.md5(
 | 消息推送 | `/push` | [push/](./push/) |
 | 后台任务 | `/task` | [task/](./task/) |
 | SSH 终端 | `/xterm` | [xterm/](./xterm/) |
+| 数据查询 | `/data` | [data/](./data/) |
+| 日报 | `/daily` | [daily/](./daily/) |
+| 网站监控 | `/monitor` | [monitor/](./monitor/) |
+| 安全扫描 | `/warning` | [warning/](./warning/) |
+| 密码管理 | `/password` | [password/](./password/) |
+| 项目部署 | `/deployment` | [deployment/](./deployment/) |
+| 备份管理 | `/bak` | [bak/](./bak/) |
+| 异常监控 | `/abnormal` | [abnormal/](./abnormal/) |

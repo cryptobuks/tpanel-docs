@@ -1,0 +1,10 @@
+{
+  "label": "API 概览",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "宝塔面板 API 接口概览，通过 API Token 调用面板功能。"
+  }
+}

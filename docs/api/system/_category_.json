@@ -1,0 +1,10 @@
+{
+  "label": "系统管理",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "获取系统状态、CPU、内存、磁盘、网络信息"
+  }
+}

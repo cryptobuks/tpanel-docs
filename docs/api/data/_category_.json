@@ -1,0 +1,10 @@
+{
+  "label": "数据查询",
+  "position": 11,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "面板 SQLite 数据表查询"
+  }
+}

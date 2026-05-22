@@ -1,0 +1,10 @@
+{
+  "label": "安全扫描",
+  "position": 14,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "漏洞扫描与安全检测"
+  }
+}

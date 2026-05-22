@@ -1,0 +1,10 @@
+{
+  "label": "密码管理",
+  "position": 15,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "面板/Root/MySQL 密码修改"
+  }
+}

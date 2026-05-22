@@ -1,10 +1,10 @@
 ---
 sidebar_position: 0
-title: SSH 终端
-description: 宝塔面板 SSH 终端 API — Web SSH 连接管理
+title: xterm
+description: 宝塔面板 xterm API
 ---
 
-# SSH 终端 API
+# xterm API
 
 :::warning
 API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
@@ -14,4 +14,4 @@ API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 
 ## 接口列表
 
-- [completion_tool_status](./completion_tool_status.md) — 终端配置
+- [completion_tool_status](./completion_tool_status.md)
