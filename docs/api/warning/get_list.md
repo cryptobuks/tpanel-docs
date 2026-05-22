@@ -20,6 +20,13 @@ description: 获取安全扫描结果列表
 
 ## get_scan_bar — 扫描进度
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": "检测完成", "percentage": 100, "count": 19, "score": 62}
 ```

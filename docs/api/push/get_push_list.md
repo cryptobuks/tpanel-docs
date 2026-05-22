@@ -33,3 +33,10 @@ description: 获取推送规则列表（流量告警、站点告警等）
 ## 相关接口
 
 - [get_modules_list](./get_modules_list.md) — 推送模块列表
+
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |

@@ -20,6 +20,13 @@ description: 复制或移动文件/目录
 | sfile | 是 | String | 源文件路径 |
 | dfile | 是 | String | 目标文件路径 |
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "文件复制成功!"}
 ```

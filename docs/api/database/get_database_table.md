@@ -29,6 +29,13 @@ Content-Type: application/x-www-form-urlencoded
 action=get_database_table&sid=0&name=mysql
 ```
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 [["columns_priv"], ["db"], ["event"], ["func"], ["help_topic"], ["user"]]
 ```

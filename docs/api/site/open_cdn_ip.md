@@ -15,6 +15,13 @@ description: 开启 CDN IP 获取（从 X-Forwarded-For 等头获取真实 IP）
 
 获取当前 CDN IP 配置。
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {
     "cdn_ip": false,

@@ -36,6 +36,13 @@ Content-Type: application/x-www-form-urlencoded
 action=DeleteUser&id=3&username=api_ftp_doc
 ```
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "删除成功"}
 ```

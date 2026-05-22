@@ -28,6 +28,13 @@ Content-Type: application/x-www-form-urlencoded
 action=ToBackup&id=1&sid=0
 ```
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "备份成功!"}
 ```

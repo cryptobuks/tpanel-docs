@@ -19,6 +19,13 @@ description: 创建文件或目录
 | action | 是 | String | `CreateFile` |
 | path | 是 | String | 文件完整路径 |
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "文件创建成功!"}
 ```

@@ -38,6 +38,13 @@ Content-Type: application/x-www-form-urlencoded
 action=DeleteDatabase&id=5&sid=0&name=bt_doc_test&db_user=bt_doc_test
 ```
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "删除成功"}
 ```

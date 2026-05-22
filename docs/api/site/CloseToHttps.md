@@ -41,6 +41,13 @@ HttpToHttps 需要 SSL 证书已部署，否则返回 `"当前未开启SSL"`。
 action=CloseToHttps&siteName=testapi.bt.local
 ```
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "设置成功"}
 ```

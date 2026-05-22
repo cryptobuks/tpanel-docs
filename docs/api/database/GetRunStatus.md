@@ -13,7 +13,9 @@ description: 获取 MySQL 运行状态变量（SHOW GLOBAL STATUS）
 
 ## 输入参数
 
-无需额外参数。
+| 参数名称 | 必选 | 类型 | 描述 |
+|----------|------|------|------|
+| action | 是 | String | 固定值 `GetRunStatus` |
 
 ## 输出参数
 

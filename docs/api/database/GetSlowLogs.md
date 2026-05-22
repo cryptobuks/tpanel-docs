@@ -23,6 +23,13 @@ description: 获取 MySQL 慢查询日志
 
 ## 示例
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```
 /www/server/mysql/bin/mysqld, Version: 5.7.44-log (Source distribution).
 started with: Tcp port: 3306  Unix socket: /tmp/mysql.sock

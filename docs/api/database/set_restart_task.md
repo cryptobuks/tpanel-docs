@@ -14,6 +14,16 @@ description: MySQL 守护进程配置
 
 获取当前守护进程任务配置。
 
+### 输入参数
+
+| 参数名称 | 必选 | 类型 | 描述 |
+|----------|------|------|------|
+| action | 是 | String | 固定值 `get_restart_task` |
+
+### 输出参数
+
+`msg` 中包含守护进程任务的具体配置对象。
+
 ```json
 {"status": true, "msg": {"id": 2, "name": "[勿删]MySQL守护进程", "type": "minute-n", "where1": "5"}}
 ```
@@ -21,6 +31,12 @@ description: MySQL 守护进程配置
 ## set_restart_task
 
 设置守护进程任务。
+
+### 输入参数
+
+| 参数名称 | 必选 | 类型 | 描述 |
+|----------|------|------|------|
+| action | 是 | String | 固定值 `set_restart_task` |
 
 ```json
 {"status": true, "msg": "设置成功"}

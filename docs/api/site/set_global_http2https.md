@@ -21,6 +21,13 @@ description: 设置全局 HTTP 到 HTTPS 跳转
 
 ### 响应
 
+## 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | Boolean | 请求结果，`true` 表示成功 |
+| msg | String | 提示信息 |
+
 ```json
 {"status": true, "msg": "设置成功", "data": null, "code": 0, "timestamp": 1779444586}
 ```
