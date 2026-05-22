@@ -17,11 +17,10 @@ description: 获取消息推送任务模板列表
 |----------|------|------|------|
 | action | 是 | String | 固定值 `get_task_template` |
 
-## 示例
+## 输出
 
-## 输出参数
+返回数组，每项为一个告警模板组，包含 `title` 和 `template` 字段。
 
-| 参数名称 | 类型 | 描述 |
-|----------|------|------|
-| status | Boolean | 请求结果，`true` 表示成功 |
-| msg | String | 提示信息 |
+```json
+[{"title": "常用告警设置", "template": []}]
+```

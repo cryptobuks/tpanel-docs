@@ -16,7 +16,8 @@ description: 获取 CPU 使用率、核心数、各核使用率等信息
 | 参数名称 | 必选 | 类型 | 描述 |
 |----------|------|------|------|
 | action | 是 | String | 固定值 `GetCpuInfo` |
-| interval | 否 | Integer | CPU 采样间隔（秒），默认 1，范围 0.1~10 |
+
+> 采样间隔固定为 1 秒，不可通过 API 修改。
 
 ## 输出参数
 
@@ -39,7 +40,7 @@ description: 获取 CPU 使用率、核心数、各核使用率等信息
 POST /system HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 
-request_time=1700000000&request_token=xxx&action=GetCpuInfo&interval=1
+request_time=1700000000&request_token=xxx&action=GetCpuInfo
 ```
 
 ### 响应

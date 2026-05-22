@@ -20,13 +20,15 @@ description: 获取 MySQL 密码验证策略配置
 |----------|------|------|------|
 | action | 是 | String | 固定值 `GetValidatePasswordConfig` |
 
-### 响应
+### 输出参数
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | String | `"on"` = 已开启密码验证，`"off"` = 未开启 |
 
 ```json
 {"status": "off"}
 ```
-
-`off` = 未开启，`on` = 已开启。
 
 ## GetLoginFailed
 
@@ -38,8 +40,11 @@ description: 获取 MySQL 密码验证策略配置
 |----------|------|------|------|
 | action | 是 | String | 固定值 `GetLoginFailed` |
 
-### 响应
+### 输出参数
 
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| status | String | `"on"` = 已开启，`"off"` = 未开启 |
 ## 相关接口
 
 - [GetTimeOut](./GetTimeOut.md) — 超时配置

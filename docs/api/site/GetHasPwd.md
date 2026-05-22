@@ -19,7 +19,15 @@ description: 查看网站密码访问保护状态
 | action | 是 | String | `GetHasPwd` |
 | id | 是 | Integer | 网站 ID |
 
-**返回**：`true`（已启用）或 `false`（未启用）
+### 输出
+
+| 参数名称 | 类型 | 描述 |
+|----------|------|------|
+| (原始值) | Boolean | `true` = 已启用密码保护，`false` = 未启用 |
+
+```json
+false
+```
 
 ## CloseHasPwd
 
@@ -30,11 +38,11 @@ description: 查看网站密码访问保护状态
 | action | 是 | String | `CloseHasPwd` |
 | id | 是 | Integer | 网站 ID |
 
-## 输出参数
+### 输出
 
 | 参数名称 | 类型 | 描述 |
 |----------|------|------|
-| status | Boolean | 请求结果，`true` 表示成功 |
+| status | Boolean | `true` 设置成功 |
 | msg | String | 提示信息 |
 
 ```json

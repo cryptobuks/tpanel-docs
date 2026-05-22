@@ -18,14 +18,16 @@ description: 获取数据库分类列表
 | action | 是 | String | 固定值 `view_database_types` |
 | db_type | 是 | String | 数据库类型，如 `mysql` |
 
-## 示例
-
-## 输出参数
+## 输出
 
 | 参数名称 | 类型 | 描述 |
 |----------|------|------|
-| status | Boolean | 请求结果，`true` 表示成功 |
-| msg | String | 提示信息 |
+| status | Boolean | `true` 查询成功 |
+| msg | Array | 分类列表，每项含 `id`、`ps`、`db_type` |
+
+```json
+{"status": true, "msg": [{"id": 0, "ps": "本地服务器", "db_type": "mysql"}]}
+```
 
 ```json
 {"status": true, "msg": [{"id": 0, "ps": "本地服务器", "db_type": "mysql"}]}
