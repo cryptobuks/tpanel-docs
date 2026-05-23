@@ -12,7 +12,7 @@ API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 :::
 
 
-> 路由 `POST /database` | 已验证 16 个接口
+> 路由 `POST /database` | 已验证 32 个接口
 
 管理 MySQL 数据库的创建、删除、备份、用户权限等操作。
 
@@ -33,28 +33,50 @@ API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 
 - [AddDatabase](./AddDatabase.md) — 创建数据库及用户
 - [DeleteDatabase](./DeleteDatabase.md) — 删除数据库
-- [GetDatabaseList](./GetDatabaseList.md) — 所有数据库列表（SHOW DATABASES）
-- [GetDatabasesList](./GetDatabasesList.md) — 面板管理的数据库列表
-- [get_database_table](./get_database_table.md) — 数据库表列表（SHOW TABLES）
+- [GetDatabaseList](./GetDatabaseList.md) — 所有数据库（SHOW DATABASES）
+- [GetDatabasesList](./GetDatabasesList.md) — 面板管理的数据库
+- [get_database_table](./get_database_table.md) — 数据库表列表
 - [GetInfo](./GetInfo.md) — 数据库详情
+- [find_databases_by_name_and_type](./find_databases_by_name_and_type.md) — 按类型搜索
 
 ### 用户管理
 
 - [GetMysqlUser](./GetMysqlUser.md) — 用户列表及权限
 - [AddMysqlUser](./AddMysqlUser.md) — 创建用户
+- [DelMysqlUser](./DelMysqlUser.md) — 删除用户
+- [GetPushUser](./GetPushUser.md) — 推送用户
+- [GeUserHostList](./GeUserHostList.md) — 用户 Host 列表
 
-### 备份
+### 备份与导入
 
 - [ToBackup](./ToBackup.md) — 备份数据库
 - [GetBackup](./GetBackup.md) — 备份文件列表
+- [GetAllBackup](./GetAllBackup.md) — 全部备份
+- [GetImportLog](./GetImportLog.md) — 导入日志
+- [GetImportStatus](./GetImportStatus.md) — 导入状态
 
 ### 状态与配置
 
-- [GetMySQLInfo](./GetMySQLInfo.md) — MySQL 基本配置（datadir/port）
-- [GetRunStatus](./GetRunStatus.md) — 运行状态变量
+- [GetMySQLInfo](./GetMySQLInfo.md) — MySQL 配置
+- [GetDbStatus](./GetDbStatus.md) — 数据库服务状态
+- [GetRunStatus](./GetRunStatus.md) — 运行状态
 - [GetTimeOut](./GetTimeOut.md) — 超时配置
+- [SetTimeOut](./SetTimeOut.md) — 设置超时
 - [GetCloudServer](./GetCloudServer.md) — 数据库服务器列表
+- [get_mysql_status](./get_mysql_status.md) — MySQL 状态
+- [GetSlowLogs](./GetSlowLogs.md) — 慢查询日志
+- [GetErrorLog](./GetErrorLog.md) — 错误日志
+- [GetLoginFailed](./GetLoginFailed.md) — 登录失败跟踪
+- [GetMysqlCommands](./GetMysqlCommands.md) — MySQL 命令
+- [GetValidatePasswordConfig](./GetValidatePasswordConfig.md) — 密码验证配置
 
 ### 二进制日志
 
-- [BinLog](./BinLog.md) — 二进制日志管理（开启/关闭/查看/清理）
+- [BinLog](./BinLog.md) — 二进制日志管理
+- [ClearMySQLBinlog](./ClearMySQLBinlog.md) — 清理 binlog
+
+### 分类与任务
+
+- [view_database_types](./view_database_types.md) — 分类列表
+- [get_restart_task](./get_restart_task.md) — MySQL 守护任务
+- [set_restart_task](./set_restart_task.md) — 设置守护任务

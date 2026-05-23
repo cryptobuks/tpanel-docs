@@ -26,7 +26,9 @@ API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 - [get_cert_list](./get_cert_list.md) — 已保存证书列表
 - [get_cert_info](./get_cert_info.md) — 证书详情
 - [GetSiteDomain](./GetSiteDomain.md) — 可用域名列表
-- \[SetCertToSite\]\(\./SetCertToSite\.md\) — 部署证书到网站\n- \[set_ssl_ps\](./set_ssl_ps.md) — 设置证书备注
+- [set_cert](./set_cert.md) — 部署商用证书(按订单)
+- [SetCertToSite](./SetCertToSite.md) — 部署证书(按 hash)
+- [set_ssl_ps](./set_ssl_ps.md) — 设置证书备注
 - [get_ssl_ps](./get_ssl_ps.md) — 获取证书备注
 
 ## DNS API 管理

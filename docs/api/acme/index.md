@@ -10,7 +10,7 @@ description: 宝塔面板 ACME 证书 API — Let's Encrypt 免费 SSL 证书申
 API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 :::
 
-> 路由 `POST /acme` | 管理 Let's Encrypt 等免费 SSL 证书的完整生命周期
+> 路由 `POST /acme` | 已验证 8 个接口
 
 支持 HTTP 文件验证、TLS 验证和 DNS 验证三种方式。DNS 验证需先配置 DNS API 密钥（见 [SSL DNS API](../ssl/)。
 
