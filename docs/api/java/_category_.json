@@ -1,0 +1,10 @@
+{
+  "label": "Java 项目",
+  "position": 21,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Java/Spring Boot 项目管理 — JDK/Tomcat 安装、项目创建启停"
+  }
+}

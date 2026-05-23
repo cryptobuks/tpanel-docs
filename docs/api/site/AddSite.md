@@ -1,5 +1,5 @@
 ---
-sidebar_position: 0
+sidebar_position: 1
 title: AddSite
 description: 创建新网站（PHP / 纯静态）
 ---

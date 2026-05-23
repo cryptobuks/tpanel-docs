@@ -46,6 +46,7 @@ request_token = hashlib.md5(
 | 文件管理 | `/files` | [files/](./files/) |
 | SSL 证书 | `/ssl` | [ssl/](./ssl/) |
 | ACME 证书 | `/acme` | [acme/](./acme/) |
+| Java 项目 | `/mod/java/project/` | [java/](./java/) |
 | 计划任务 | `/crontab` | [crontab/](./crontab/) |
 | FTP 管理 | `/ftp` | [ftp/](./ftp/) |
 | SSH 安全 | `/ssh_security` | [ssh_security/](./ssh_security/) |
