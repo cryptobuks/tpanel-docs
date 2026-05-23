@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: API 概览
 description: 宝塔面板 API 概览
+keywords: [宝塔面板, API, 接口文档, 认证, BT Panel, REST API]
 ---
 
 # 宝塔面板 API 概览

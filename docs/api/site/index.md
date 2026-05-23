@@ -1,7 +1,8 @@
 ---
 sidebar_position: 0
 title: 网站管理
-description: 宝塔面板网站管理 API
+description: 宝塔面板网站管理 API — 网站创建、SSL/HTTPS 配置、域名绑定与流量管理
+keywords: [宝塔面板, API, 网站管理, SSL, HTTPS, 域名, BT Panel]
 ---
 
 # 网站管理 API

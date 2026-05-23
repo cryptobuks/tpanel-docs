@@ -2,6 +2,7 @@
 sidebar_position: 0
 title: 消息推送
 description: 宝塔面板消息推送 API — 告警推送配置
+keywords: [宝塔面板, API, 消息推送, 告警通知, 钉钉, 飞书, BT Panel]
 ---
 
 # 消息推送 API

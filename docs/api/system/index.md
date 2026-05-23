@@ -2,6 +2,7 @@
 sidebar_position: 0
 title: 系统管理
 description: 宝塔面板系统管理 API — 获取系统状态、管理服务启停
+keywords: [宝塔面板, API, 系统管理, CPU, 内存, 磁盘, 服务管理, BT Panel]
 ---
 
 # 系统管理 API

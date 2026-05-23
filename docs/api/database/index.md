@@ -2,6 +2,7 @@
 sidebar_position: 0
 title: 数据库管理
 description: 宝塔面板数据库管理 API — MySQL 数据库创建、备份、用户权限管理
+keywords: [宝塔面板, API, 数据库管理, MySQL, MariaDB, BT Panel]
 ---
 
 # 数据库管理 API
