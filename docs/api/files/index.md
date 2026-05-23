@@ -20,7 +20,7 @@ API 接口可能随面板版本变更，**不保证稳定性**，仅供参考。
 ### 文件浏览
 - [GetDir](./GetDir.md) — 获取目录列表
 - [GetDirNew](./GetDirNew.md) — 获取目录列表（新版）
-- [GetFileBody](./GetFileBody.md) — 读取文件内容
+- \[SaveFileBody\]\(\./SaveFileBody\.md\) — 保存文件内容\n- \[GetFileBody\](./GetFileBody.md) — 读取文件内容
 - [GetFileAccess](./GetFileAccess.md) — 查询文件权限
 - [get_videos](./get_videos.md) — 获取视频文件列表
 
