@@ -1,0 +1,10 @@
+{
+  "label": "Docker",
+  "position": 23,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Docker 容器、镜像、网络、存储卷、Compose 管理"
+  }
+}
