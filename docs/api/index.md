@@ -44,6 +44,8 @@ request_token = hashlib.md5(
 | 网站管理 | `/site` | [site/](./site/) |
 | 数据库管理 | `/database` | [database/](./database/) |
 | 文件管理 | `/files` | [files/](./files/) |
+| SSL 证书 | `/ssl` | [ssl/](./ssl/) |
+| ACME 证书 | `/acme` | [acme/](./acme/) |
 | 计划任务 | `/crontab` | [crontab/](./crontab/) |
 | FTP 管理 | `/ftp` | [ftp/](./ftp/) |
 | SSH 安全 | `/ssh_security` | [ssh_security/](./ssh_security/) |

@@ -1,0 +1,10 @@
+{
+  "label": "SSL 证书",
+  "position": 19,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "SSL 证书管理、DNS API 密钥配置"
+  }
+}
