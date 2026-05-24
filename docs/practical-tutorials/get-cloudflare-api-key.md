@@ -61,7 +61,7 @@ Global API Key 通常配合账号邮箱一起使用，如果您在面板功能�
 
 ### 1. 打开 API Tokens 页面
 
-访问 [Cloudflare 帐户 API 令牌](https://dash.cloudflare.com/?to=/:account/api-tokens) 页面并登录您的账户。
+访问 [Cloudflare 账户 API 令牌](https://dash.cloudflare.com/?to=/:account/api-tokens) 页面并登录您的账户。
 
 ### 2. 创建 Token
 
