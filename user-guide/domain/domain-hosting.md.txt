@@ -1,0 +1,122 @@
+# 域名托管使用教程
+
+> 在宝塔面板中配置阿里云/腾讯云 DNS API 接口，托管域名后可直接为域名快速创建站点、添加 A/CNAME 解析记录、统一管理多服务商域名，无需跨平台切换。
+
+# 域名托管使用教程
+
+宝塔面板的域名托管并非传统意义上的"域名注册/解析服务"，而是基于服务器管理场景的"域名与服务器配置的整合工具"。
+
+本文将指导您如何配置域名托管。
+
+## 第一步：配置 DNS 接口
+
+### 添加 DNS 接口
+
+![添加DNS接口](https://docs.bt.cn/img/domain/hosting/ScreenShot_2025-11-08_180041_010.png)
+
+本教程以主流云厂商阿里云、腾讯云为例，演示如何获取 API 密钥。
+
+### 阿里云 API 密钥获取
+
+#### 1. 进入 AccessKey 管理页面
+
+1. 登录阿里云控制台
+2. 将鼠标放置在右上角头像处
+3. 选择 **权限与安全** > **AccessKey**
+
+![阿里云AccessKey入口](https://docs.bt.cn/img/domain/hosting/aliyun/ScreenShot_2025-11-08_172329_711.png)
+
+#### 2. 创建 AccessKey
+
+点击 **创建AccessKey** 按钮
+
+![创建AccessKey](https://docs.bt.cn/img/domain/hosting/aliyun/ScreenShot_2025-11-08_172406_197.png)
+
+#### 3. 保存密钥信息
+
+创建完成后，保存 AccessKey ID 和 AccessKey Secret
+
+![保存AccessKey](https://docs.bt.cn/img/domain/hosting/aliyun/ScreenShot_2025-11-08_172226_577.png)
+
+### 腾讯云 API 密钥获取
+
+#### 1. 进入访问管理
+
+1. 登录腾讯云控制台
+2. 将鼠标放置在右上角头像处
+3. 点击 **访问管理**
+
+![腾讯云访问管理](https://docs.bt.cn/img/domain/hosting/tx/1b0f9a2ed51a6204dbb1350c695f4549.png)
+
+#### 2. 进入 API 密钥管理
+
+在左侧菜单栏点击 **访问密钥** > **API密钥管理**
+
+![API密钥管理](https://docs.bt.cn/img/domain/hosting/tx/9c21ac895cda7e536004be245aa5985e.png)
+
+#### 3. 创建密钥
+
+点击 **创建密钥**，创建完成后保存密钥信息
+
+![创建密钥](https://docs.bt.cn/img/domain/hosting/tx/856d55256aa812e1fd3c965d69d323f6.png)
+
+### 配置 DNS 接口
+
+将获取的密钥信息填写到宝塔面板中，点击 **确定** 完成 DNS 接口添加
+
+![配置DNS接口](https://docs.bt.cn/img/domain/hosting/image-20251108180452733.png)
+
+## 第二步：添加域名
+
+### 添加托管域名
+
+点击 **添加域名** 按钮
+
+![添加域名](https://docs.bt.cn/img/domain/hosting/image-20251108180734438.png)
+
+### 配置域名信息
+
+1. 输入要添加的域名
+2. 选择对应的 DNS 接口
+3. 点击 **完成**
+
+![配置域名](https://docs.bt.cn/img/domain/hosting/image-20251108180843870.png)
+
+## 域名管理功能
+
+添加域名后，您可以对这个域名进行以下管理操作：
+
+### 创建网站
+直接为托管的域名创建网站，简化网站部署流程
+
+### 快速解析
+快速添加常用的解析记录，如 A 记录、CNAME 记录等
+
+### 解析记录管理
+- 添加解析记录
+- 修改解析记录
+- 删除解析记录
+- 查看解析记录状态
+
+## 使用场景
+
+### 1. 统一管理
+将多个域名的 DNS 解析集中在宝塔面板管理，便于运维
+
+### 2. 快速部署
+域名托管后可直接在面板中创建网站，实现域名到网站的快速部署
+
+### 3. 解析优化
+利用面板的解析记录管理功能，快速调整域名解析配置
+
+## 注意事项
+
+1. **DNS 接口权限**：确保 API 密钥具有 DNS 管理权限
+2. **域名状态**：托管的域名必须处于正常状态
+3. **解析生效时间**：DNS 记录修改后可能需要一定时间生效
+4. **备份解析记录**：托管前建议备份原有的 DNS 解析记录
+
+## 相关文档
+
+- [域名管理概述](./overview.md)
+- [域名注册使用教程](./domain-registration.md)

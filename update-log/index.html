@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-update-log/index" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">宝塔 Linux 面板更新日志 | 宝塔面板（BT Panel）官方文档</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://docs.bt.cn/update-log/"><meta data-rh="true" property="og:locale" content="zh_Hans"><meta data-rh="true" name="docusaurus_locale" content="zh-Hans"><meta data-rh="true" name="docsearch:language" content="zh-Hans"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="宝塔 Linux 面板更新日志 | 宝塔面板（BT Panel）官方文档"><meta data-rh="true" name="description" content="宝塔面板（BT Panel）Linux 版完整更新日志，按版本号倒序记录新增功能、优化项、修复项与资源调优详情，供运维人员跟踪版本变化。"><meta data-rh="true" property="og:description" content="宝塔面板（BT Panel）Linux 版完整更新日志，按版本号倒序记录新增功能、优化项、修复项与资源调优详情，供运维人员跟踪版本变化。"><meta data-rh="true" name="keywords" content="宝塔面板,BT Panel,更新日志,Linux 面板,版本发布,Changelog"><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://docs.bt.cn/update-log/"><link data-rh="true" rel="alternate" href="https://docs.bt.cn/update-log/" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://docs.bt.cn/update-log/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"更新日志","item":"https://docs.bt.cn/update-log/"}]}</script><link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XHLYG3FPPY"></script>
+<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-XHLYG3FPPY",{})</script>
+
+<meta name="keywords" content="宝塔面板,BT Panel,宝塔Linux面板,宝塔Windows面板,堡塔,堡塔域名,服务器运维,服务器管理面板,Linux 面板,Nginx 管理,MySQL 管理,SSL 证书,Docker 管理,宝塔面板文档,bt.cn">
+<meta name="description" content="宝塔面板（BT Panel）官方文档中心 — 一款简单易用的 Linux/Windows 服务器运维管理面板，提供网站、数据库、FTP、SSL、防火墙、Docker、监控、计划任务与一键部署等能力。涵盖宝塔 Linux 面板、Windows 面板、堡塔域名服务的安装、使用、API、FAQ 与实战教程。">
+<meta name="application-name" content="宝塔面板（BT Panel）">
+<meta property="og:site_name" content="宝塔面板（BT Panel）官方文档">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta name="subject" content="宝塔面板（BT Panel）— 服务器运维管理面板（非 BitTorrent / 非 BT 下载工具）">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.bt.cn/#organization","name":"宝塔面板","alternateName":["BT Panel","宝塔","堡塔","广东堡塔安全技术有限公司"],"url":"https://www.bt.cn/","logo":"https://www.bt.cn/static/new/images/logo.png","description":"宝塔面板（BT Panel）是一款简单易用的 Linux/Windows 服务器运维管理面板，提供网站、数据库、FTP、SSL、防火墙、Docker、监控、计划任务与一键部署等能力。","foundingDate":"2017-03-06","sameAs":["https://www.bt.cn/","https://docs.bt.cn/","https://www.bt.cn/bbs/","https://space.bilibili.com/608082032","https://cnb.cool/btpanel/docs"],"address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"广东省","addressLocality":"东莞市","streetAddress":"南城街道黄金路1号天安数码城6栋8单元106室"},"contactPoint":[{"@type":"ContactPoint","telephone":"+86-769-23030556","contactType":"customer support","email":"support@bt.cn","areaServed":"CN","availableLanguage":["zh-Hans"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://docs.bt.cn/#website","url":"https://docs.bt.cn/","name":"宝塔面板（BT Panel）官方文档","inLanguage":"zh-Hans","description":"宝塔面板（BT Panel）官方文档中心，覆盖 Linux 面板、Windows 面板、堡塔域名服务、相关插件与实战教程。","publisher":{"@id":"https://www.bt.cn/#organization"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"宝塔面板","alternateName":["BT Panel"],"applicationCategory":"ServerManagement","applicationSubCategory":"Web Hosting Control Panel","operatingSystem":["Linux","Windows Server"],"url":"https://www.bt.cn/","downloadUrl":"https://www.bt.cn/new/download.html","author":{"@id":"https://www.bt.cn/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"description":"宝塔面板（BT Panel）是一款 Linux/Windows 服务器运维管理面板，可视化管理网站、数据库、FTP、SSL、防火墙、Docker、监控与计划任务。"}</script><link rel="stylesheet" href="/assets/css/styles.39253a47.css">
+<script src="/assets/js/runtime~main.1b582508.js" defer="defer"></script>
+<script src="/assets/js/main.22d2e3a0.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/img/favicon.ico"><div role="region" aria-label="跳到主要内容"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">跳到主要内容</a></div><nav aria-label="主导航" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="切换导航栏" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><div class="navbar__logo"><img src="/img/favicon.ico" alt="Site Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/favicon.ico" alt="Site Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">宝塔面板文档</b></a><a href="https://www.bt.cn/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">官网<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><input placeholder="搜索" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a class="navbar__link" aria-haspopup="true" aria-expanded="false" role="button" href="/update-log/">latest</a><ul class="dropdown__menu"><li><a aria-current="page" class="dropdown__link dropdown__link--active" href="/update-log/">latest</a></li><li><a class="dropdown__link" href="/10.0/update-log/">10.0.0 LTS</a></li><li><a class="dropdown__link" href="/domain/">域名注册</a></li></ul></div><a href="https://cnb.cool/btpanel/docs" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">CNB<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="https://cnb.cool/btpanel/docs/-/issues/new/choose" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">文档反馈<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="切换浅色/暗黑模式（当前为system mode）"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="回到顶部" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="文档侧边栏" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/"><span title="宝塔面板（BT Panel）官方文档" class="linkLabel_WmDU">宝塔面板（BT Panel）官方文档</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/动态与公告"><span title="动态与公告" class="categoryLinkLabel_W154">动态与公告</span></a><button aria-label="展开侧边栏分类 &#x27;动态与公告&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/快速入门"><span title="快速入门" class="categoryLinkLabel_W154">快速入门</span></a><button aria-label="折叠侧边栏分类 &#x27;快速入门&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/quick-installation-of-bt-panel"><span title="快速安装宝塔面板（BT Panel）" class="linkLabel_WmDU">快速安装宝塔面板（BT Panel）</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/install-basic-environment"><span title="在宝塔面板中安装基础环境" class="linkLabel_WmDU">在宝塔面板中安装基础环境</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/create-web"><span title="在宝塔面板中快速创建站点" class="linkLabel_WmDU">在宝塔面板中快速创建站点</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/deploy-ssl"><span title="在宝塔面板中为站点部署 SSL 证书" class="linkLabel_WmDU">在宝塔面板中为站点部署 SSL 证书</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/edit-panel-user"><span title="修改宝塔面板账号及密码" class="linkLabel_WmDU">修改宝塔面板账号及密码</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/edit-panel-port"><span title="修改宝塔面板默认端口" class="linkLabel_WmDU">修改宝塔面板默认端口</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/allow-panel-port-access"><span title="如何放行宝塔面板端口" class="linkLabel_WmDU">如何放行宝塔面板端口</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/update-panel"><span title="如何更新宝塔面板" class="linkLabel_WmDU">如何更新宝塔面板</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/fix-panel"><span title="如何修复宝塔面板" class="linkLabel_WmDU">如何修复宝塔面板</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/uninstall-panel"><span title="安全卸载宝塔面板" class="linkLabel_WmDU">安全卸载宝塔面板</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/bt-command-line-tool"><span title="宝塔面板命令行工具使用指南" class="linkLabel_WmDU">宝塔面板命令行工具使用指南</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/btcli-interactive-tool"><span title="宝塔面板 btcli 交互式命令行工具" class="linkLabel_WmDU">宝塔面板 btcli 交互式命令行工具</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/getting-started/bt-99-english"><span title="bt 99 切换英文命令行工具箱" class="linkLabel_WmDU">bt 99 切换英文命令行工具箱</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/操作指南"><span title="操作指南" class="categoryLinkLabel_W154">操作指南</span></a><button aria-label="展开侧边栏分类 &#x27;操作指南&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/购买指南"><span title="购买指南" class="categoryLinkLabel_W154">购买指南</span></a><button aria-label="展开侧边栏分类 &#x27;购买指南&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/常见问题"><span title="常见问题" class="categoryLinkLabel_W154">常见问题</span></a><button aria-label="展开侧边栏分类 &#x27;常见问题&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/政策与规范"><span title="政策与规范" class="categoryLinkLabel_W154">政策与规范</span></a><button aria-label="展开侧边栏分类 &#x27;政策与规范&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/实践教程"><span title="实践教程" class="categoryLinkLabel_W154">实践教程</span></a><button aria-label="展开侧边栏分类 &#x27;实践教程&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/category/api-概览"><span title="API 概览" class="categoryLinkLabel_W154">API 概览</span></a><button aria-label="展开侧边栏分类 &#x27;API 概览&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/update-log/"><span title="更新日志" class="linkLabel_WmDU">更新日志</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/btclaw/"><span title="宝塔🦞养成计划" class="categoryLinkLabel_W154">宝塔🦞养成计划</span></a><button aria-label="展开侧边栏分类 &#x27;宝塔🦞养成计划&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="页面路径"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="主页面" class="breadcrumbs__link" href="/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">更新日志</span></li></ul></nav><span class="theme-doc-version-badge badge badge--secondary">版本：latest</span><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">本页总览</button></div><div class="theme-doc-markdown markdown"><header><h1>Linux面板更新日志</h1></header>
+<p>宝塔面板更新日志，包括新版本发布、功能更新、BUG修复等。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1170">Linux面板11.7.0<a href="#linux面板1170" class="hash-link" aria-label="Linux面板11.7.0的直接链接" title="Linux面板11.7.0的直接链接" translate="no">​</a></h2>
+<p>2026-04-16</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="资源调优">资源调优<a href="#资源调优" class="hash-link" aria-label="资源调优的直接链接" title="资源调优的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">降低生产环境下CPU及内存资源占用，AI功能资源占用极低</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能">新增功能<a href="#新增功能" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">面板多个位置新增AI智能助手，快速分析解决问题</li>
+<li class="">AI左侧菜单，更符合服务器管理者的AI运维工具</li>
+<li class="">右下角新增宝塔全局AI助手（可在AI菜单中关闭）</li>
+<li class="">Nginx支持1.30最新版本，全面支持QUIC+HTTP/3</li>
+<li class="">Hermes Agent助理</li>
+<li class="">域名托管与DNS API支持AWS/火山云</li>
+<li class="">新增mariadb-11.8支持</li>
+<li class="">批量删除文件历史</li>
+<li class="">新增批量设置mysql密码</li>
+<li class="">新增redis的systemd的启动管理方式</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调整功能">调整功能<a href="#调整功能" class="hash-link" aria-label="调整功能的直接链接" title="调整功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">网站SSL到期告警支持多选网站以及合并告警</li>
+<li class="">文件权限设置支持返回系统可设置的所有用户</li>
+<li class="">软件商店超时刷新时间改为1天1次</li>
+<li class="">计划任务在停止时，编辑也会同步到实际脚本中，方便手动执行测试</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能">优化功能<a href="#优化功能" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">SSL签发流程以及成功率</li>
+<li class="">节点管理的新版MySQL兼容性</li>
+<li class="">网站功能的中文兼容性</li>
+<li class="">面板终端执行bt相关命令的流畅性（支持bt 1等检测）</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="移除功能">移除功能<a href="#移除功能" class="hash-link" aria-label="移除功能的直接链接" title="移除功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">面板设置-离线模式（功能缺陷，会重构后再上新）</li>
+<li class="">计划任务-PgSQL备份（功能缺陷，会重构后再上新）</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题">修复问题<a href="#修复问题" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">反向代理项目，发送域名存在斜杠会导致缓存功能无法开启</li>
+<li class="">防盗链功能增加同ip或者同域名的去重，避免误杀</li>
+<li class="">反向代理项目不支持使用ipv6和中文域名创建的问题</li>
+<li class="">部分情况下重定向路径拼接异常问题</li>
+<li class="">多账号菜单显示问题</li>
+<li class="">子目录绑定时，使用ipv6进行绑定，提示域名不合法的问题</li>
+<li class="">修复php异步项目域名相关异常使用问题</li>
+<li class="">PHP异步项目没有正常返回域名原文的问题</li>
+<li class="">PHP项目中文添加的泛解析域名，无法在域名列表中查看原文的问题</li>
+<li class="">修复新版Mysql主从获取状态异常的问题</li>
+<li class="">docker反代缓存无效问题</li>
+<li class="">go等项目添加中文域名时，Nginx没有正常添加punycode处理之后的域名的问题</li>
+<li class="">部分情况下python项目无法成功设置代理的问题</li>
+<li class="">Python环境管理添加自定义编译参数未生效问题</li>
+<li class="">修复云端链接失败时弹窗页面未正常展示的问题</li>
+<li class="">增强检查Nginx进程时错误处理的稳定性</li>
+<li class="">docker站点关闭ssl 未能移除ssl配置的问题</li>
+<li class="">其他已知BUG</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1160">Linux面板11.6.0<a href="#linux面板1160" class="hash-link" aria-label="Linux面板11.6.0的直接链接" title="Linux面板11.6.0的直接链接" translate="no">​</a></h2>
+<p>2026-03-09</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-1">新增功能<a href="#新增功能-1" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">分享+签到免费领取企业版/专业版【十周年·开年限时福利】</li>
+<li class="">微信快捷登录宝塔面板，不再需要记住密码</li>
+<li class="">AI终端，用中文让宝塔面板帮你干活</li>
+<li class="">bt命令行新增磁盘清理功能，快速解决磁盘空间占用问题</li>
+<li class="">bt英文命令行工具箱，解决VNC中文乱码问题</li>
+<li class="">接管本机其他方式装的Nginx与MySQL</li>
+<li class="">宝塔面板新增 Skills 能力模块</li>
+<li class="">软件商店新增OpenClaw(Docker应用) 插件</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-1">优化功能<a href="#优化功能-1" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">MySQL8.0-8.4减少约200MB磁盘占用</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-1">修复问题<a href="#修复问题-1" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">以0.xxx开头的网站配置导致nginx配置检查失败的问题</li>
+<li class="">git项目部署脚本环境识别失败问题</li>
+<li class="">修复部分情况下配置的运行目录和网站目录导致php路径文件.user.ini混乱问题</li>
+<li class="">修复部分情况下php站点停用时未能正确更改运行目录的问题</li>
+<li class="">首页风险模块-文件异常损坏导致无法正常扫描问题</li>
+<li class="">其他已知BUG</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1150">Linux面板11.5.0<a href="#linux面板1150" class="hash-link" aria-label="Linux面板11.5.0的直接链接" title="Linux面板11.5.0的直接链接" translate="no">​</a></h2>
+<p>2026-01-20</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-2">新增功能<a href="#新增功能-2" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">免费SSL证书：LiteSSL，网站及面板都可用，支持自动续签</li>
+<li class="">宝塔AI助手兼容（软件商店-免费插件-宝塔AI助手）</li>
+<li class="">PassKey免密码通行密钥登录</li>
+<li class="">界面设置可以设置页面定宽</li>
+<li class="">aaPanel主题方案</li>
+<li class="">命令行管理功能，支持管理网站、数据库等功能，唤醒方法：命令行输入 btcli</li>
+<li class="">安全-网站安全页面-网站日志新增按网站查看安全风险</li>
+<li class="">网站支持域名或ip+端口创建（docker网站除外）</li>
+<li class="">计划任务支持阿里云盘备份</li>
+<li class="">新增mongodb集合管理功能（新增/删除/插入/修改）</li>
+<li class="">Docker镜像站状态监测</li>
+<li class="">高级模块支持设置隐藏</li>
+<li class="">支持用IPv6地址创建网站</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-2">优化功能<a href="#优化功能-2" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">网站、面板免费的Let&#x27;s encrypt续签成功率</li>
+<li class="">降低各种后台程序的CPU开销</li>
+<li class="">提升IPv6的兼容性</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调整功能-1">调整功能<a href="#调整功能-1" class="hash-link" aria-label="调整功能的直接链接" title="调整功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">网站安全日志支持查看全部日志</li>
+<li class="">更新Nginx配置模板中敏感文件过滤相关规则</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-2">修复问题<a href="#修复问题-2" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">防火墙移除封禁ip后，更新ssh日志列表封禁记录</li>
+<li class="">修复 FUSE 虚拟磁盘仅显示单个挂载的问题</li>
+<li class="">修复极端情况下获取数据库大小异常问题</li>
+<li class="">修复部分情况下，获取备份网站时报错的问题</li>
+<li class="">修复创建重定向时，指定不携带请求参数时未生效的问题</li>
+<li class="">部分情况下一键部署端口缺失等异常问题</li>
+<li class="">docker编排重建失败</li>
+<li class="">修复部分情况下，无法获取系统python的包管理路径的问题</li>
+<li class="">修复极端情况下phpmyadmin远程访问开关异常的问题</li>
+<li class="">其他已知BUG</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1141">Linux面板11.4.1<a href="#linux面板1141" class="hash-link" aria-label="Linux面板11.4.1的直接链接" title="Linux面板11.4.1的直接链接" translate="no">​</a></h2>
+<p>2026-01-09</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-3">新增功能<a href="#新增功能-3" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">此版本与11.4.0功能没有区别，新增20260107官网故障补偿权益</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-3">优化功能<a href="#优化功能-3" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">面板关联云端服务的连接逻辑，建议所有用户及时升级</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1140">Linux面板11.4.0<a href="#linux面板1140" class="hash-link" aria-label="Linux面板11.4.0的直接链接" title="Linux面板11.4.0的直接链接" translate="no">​</a></h2>
+<p>2025-12-16</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-4">新增功能<a href="#新增功能-4" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">Docker-&gt;容器编排-&gt;备份还原，支持从备份新建</li>
+<li class="">网站-&gt;PHP项目-&gt;Git部署</li>
+<li class="">SSL菜单-&gt;部署授权，支持部署SSL到其他平台</li>
+<li class="">数据库菜单-&gt;接管已存在MySQL（可管理数据库、负载等）</li>
+<li class="">终端-&gt;界面主题颜色设置</li>
+<li class="">面板设置-&gt;界面设置-&gt;暗金色主题</li>
+<li class="">首页安全风险检测项增至200+（界面改版）</li>
+<li class="">节点管理-&gt;分发管理-&gt;任务模板（任务执行结果状态可调整、日志清理等）</li>
+<li class="">运行环境-&gt;新增进程守护，支持告警配置</li>
+<li class="">网站基础统计（免费插件）</li>
+<li class="">CloudFlare/EdgeOne两款CDN（免费插件）</li>
+<li class="">ClamAV防病毒检测（免费插件）</li>
+<li class="">设置-&gt;界面设置-&gt;界面圆角（没那么圆的圆角）</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调整功能-2">调整功能<a href="#调整功能-2" class="hash-link" aria-label="调整功能的直接链接" title="调整功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">Docker-&gt;容器-&gt;编排项目的容器管理隐藏(编辑容器、升级容器、重命名、创建镜像、重启策略、容器网络菜单)</li>
+<li class="">域名托管支持添加宝塔域名</li>
+<li class="">wptools-捕获并处理HintException</li>
+<li class="">docker容器日志切换为展示全部日志时,增加二次确认</li>
+<li class="">更新告警任务为多线程调用，服务告警改为服务守护</li>
+<li class="">防火墙没数据时自动触发迁移操作</li>
+<li class="">计划任务 日志清理任务异常处理</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-3">修复问题<a href="#修复问题-3" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">优化面板设置了请求时使用ipv6，导致部分仅存在ipv4的服务无法正常请求到的问题</li>
+<li class="">wptools-php版本切换异常</li>
+<li class="">wptools-本地数据与网站绑定机制增加wp-config文件读取</li>
+<li class="">漏洞扫描-修复建议重复显示问题</li>
+<li class="">首页风险数据不统一问题</li>
+<li class="">违规词检测-数据库表丢失问题</li>
+<li class="">修复部分情况下wp修复table_prefix报错的问题</li>
+<li class="">修复CVE-2025-12914 &gt;&gt;详情</li>
+<li class="">修复计划任务重启项目的脚本报错问题</li>
+<li class="">修复了一些已知BUG</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1130">Linux面板11.3.0<a href="#linux面板1130" class="hash-link" aria-label="Linux面板11.3.0的直接链接" title="Linux面板11.3.0的直接链接" translate="no">​</a></h2>
+<p>2025-11-18</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="重构功能">重构功能<a href="#重构功能" class="hash-link" aria-label="重构功能的直接链接" title="重构功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">后台任务：任务调度系统重构，大幅度降低task进程的内存与cpu占用</li>
+<li class="">DNSAPI：重构DNS解析模块，提高SSL证书签发成功率，实现分钟级签发</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-5">新增功能<a href="#新增功能-5" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">安全：智能网站安全模块，免费检测高危安全事件并提供建议</li>
+<li class="">网站：免费网站统计总览、指定网站统计、指标可自由切换</li>
+<li class="">节点管理：低资源占用的免费探针模式，资产状态一览无余</li>
+<li class="">监控：支持拖动区域放大，点击指标固定弹窗</li>
+<li class="">Docker网站：支持Nodejs运行环境</li>
+<li class="">SSL：网站-&gt;宝塔SSL证书支持IP型单IP证书</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-4">优化功能<a href="#优化功能-4" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">界面：加载和响应速度，提供切换体验</li>
+<li class="">安全：服务器安全模块的统计精准率</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调整功能-3">调整功能<a href="#调整功能-3" class="hash-link" aria-label="调整功能的直接链接" title="调整功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">Docker：容器列表适配最新版DockerAPI</li>
+<li class="">更改节点管理中app绑定失败的提示信息</li>
+<li class="">主题配置的默认参数，避免参数错误导致的主题预览错误和设置闪屏问题</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-4">修复问题<a href="#修复问题-4" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修复部分情况下nohup重启面板，导致的终端无法Ctrl+C停止部分命令的问题</li>
+<li class="">Docker编排在日志量过多时会卡死面板的问题</li>
+<li class="">网站漏洞扫描-pbootcms规则检测异常问题</li>
+<li class="">文件管理粘贴重名文件不覆盖问题</li>
+<li class="">计划任务上传文件切割识别错误</li>
+<li class="">终端粘贴bug</li>
+<li class="">其他已知BUG</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1120">Linux面板11.2.0<a href="#linux面板1120" class="hash-link" aria-label="Linux面板11.2.0的直接链接" title="Linux面板11.2.0的直接链接" translate="no">​</a></h2>
+<p>2025-11-3</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-6">新增功能<a href="#新增功能-6" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">服务器安全模块，免费监控服务器，简单配置可大幅降低入侵风险</li>
+<li class="">域名模块，打通极速建站与SSL签发，可实现秒级签发证书</li>
+<li class="">节点管理-分发管理，支持编排命令和文件分发任务</li>
+<li class="">bt命令行工具增加面板更新和修复</li>
+<li class="">Docker应用商店新增20+实用工具</li>
+<li class="">软件商店新增宝塔代理服务器，支持socks5</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-5">优化功能<a href="#优化功能-5" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">ssh日志兼容更多系统版本</li>
+<li class="">python项目中python版本云端解析安装</li>
+<li class="">宝塔证书自动添加验证文件</li>
+<li class="">未绑定宝塔账号的情况下部分功能使用异常的问题</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-5">修复问题<a href="#修复问题-5" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">宝塔面板放置1小时就需要重新登录的问题</li>
+<li class="">修改SSH端口时检测端口占用异常的问题</li>
+<li class="">修改端口转发规则时处理错误</li>
+<li class="">其他已知BUG</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1110">Linux面板11.1.0<a href="#linux面板1110" class="hash-link" aria-label="Linux面板11.1.0的直接链接" title="Linux面板11.1.0的直接链接" translate="no">​</a></h2>
+<p>2025-9-22</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="重构功能-1">重构功能<a href="#重构功能-1" class="hash-link" aria-label="重构功能的直接链接" title="重构功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">宝塔面板界面设置，支持主题导入导出</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-7">新增功能<a href="#新增功能-7" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">暗色模式，支持多种颜色切换</li>
+<li class="">PHP项目-新增免费流量统计</li>
+<li class="">节点管理-分发管理，支持编排命令和文件分发任务</li>
+<li class="">专享版新增微信绑定</li>
+<li class="">终端支持智能命令补全提示</li>
+<li class="">网站-Nginx自定义Server段扩展脚本</li>
+<li class="">证书验证方法兼容ecc私钥</li>
+<li class="">网站-SSL页面新增https防窜站提示</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-6">优化功能<a href="#优化功能-6" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">提升纯IPv6兼容性</li>
+<li class="">系统防火墙端口转发规则的稳定性</li>
+<li class="">大幅度PHP8.0+运行性能</li>
+<li class="">深度对WordPress调优，大幅增强访问速度(需重装PHP8.0+)</li>
+<li class="">节点管理-提升负载均衡稳定性</li>
+<li class="">提升Docker模块的稳定性</li>
+<li class="">设置-备份还原与整机迁移的稳定性</li>
+<li class="">面板自动安全备份取消备份入侵检测日志，避免备份文过大</li>
+<li class="">安全-SSH登录告警支持IP网段</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-6">修复问题<a href="#修复问题-6" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修改时区后面板不同步的问题</li>
+<li class="">ssl域名管理-解析记录管理表格分页问题</li>
+<li class="">修复部分情况下添加域名提示错误的问题</li>
+<li class="">修复部分情况下pip源错误导致的OpenSSL库无法修复的问题</li>
+<li class="">其他已知BUG</li>
+</ul>
+<hr>
+<details class="details_lb9f alert alert--info details_b_Ee" data-collapsed="true"><summary><strong>📋 版本策略变更说明</strong></summary><div><div class="collapsibleContent_i85q"><div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>版本策略变更</div><div class="admonitionContent_BuS1"><p><strong>宝塔面板版本号规范化说明</strong></p><p>为提供更好的用户体验和版本管理，宝塔面板自2025年7月24日起采用新的版本号策略，参考业界主流软件如 Node.js、Nginx 的发版模式：</p><p><strong>版本类型说明：</strong></p><ul>
+<li class="">
+<p><strong>稳定版（Stable）</strong>：长期支持版本，以偶数命名，如 10.0、12.0</p>
+<ul>
+<li class="">注重稳定性和安全性</li>
+<li class="">提供长期维护支持</li>
+<li class="">适合生产环境使用</li>
+</ul>
+</li>
+<li class="">
+<p><strong>正式版（Current）</strong>：持续迭代版本，以奇数命名，如 11.0、13.0</p>
+<ul>
+<li class="">包含最新功能和改进</li>
+<li class="">持续快速迭代更新</li>
+<li class="">适合尝鲜和测试使用</li>
+</ul>
+</li>
+</ul></div></div></div></div></details>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板1100">Linux面板11.0.0<a href="#linux面板1100" class="hash-link" aria-label="Linux面板11.0.0的直接链接" title="Linux面板11.0.0的直接链接" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="重构功能-2">重构功能<a href="#重构功能-2" class="hash-link" aria-label="重构功能的直接链接" title="重构功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>宝塔面板整体 UI</strong> - 全新的用户界面设计</li>
+<li class=""><strong>数据库增量备份</strong> - 重构增量备份机制</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-8">新增功能<a href="#新增功能-8" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="节点管理">节点管理<a href="#节点管理" class="hash-link" aria-label="节点管理的直接链接" title="节点管理的直接链接" translate="no">​</a></h4>
+<ul>
+<li class="">支持多节点管理（不同平台的也可以添加）</li>
+<li class="">快速负载均衡和主从复制</li>
+<li class="">节点异常告警</li>
+<li class="">安全稳定的容灾方案</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="界面设置">界面设置<a href="#界面设置" class="hash-link" aria-label="界面设置的直接链接" title="界面设置的直接链接" translate="no">​</a></h4>
+<ul>
+<li class="">【设置】-【界面设置】（支持设置背景、配色与自定义图标）</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="docker-功能增强">Docker 功能增强<a href="#docker-功能增强" class="hash-link" aria-label="Docker 功能增强的直接链接" title="Docker 功能增强的直接链接" translate="no">​</a></h4>
+<ul>
+<li class="">Docker 容器页面的外部端口允许点击访问</li>
+<li class="">Docker 可以设置应用商店的默认存储目录</li>
+<li class="">Docker 容器编排支持直接选择文件创建</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="安全功能">安全功能<a href="#安全功能" class="hash-link" aria-label="安全功能的直接链接" title="安全功能的直接链接" translate="no">​</a></h4>
+<ul>
+<li class="">Nginx 防火墙（WAF）与网站监控报表多个安全联动功能</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="登录方式">登录方式<a href="#登录方式" class="hash-link" aria-label="登录方式的直接链接" title="登录方式的直接链接" translate="no">​</a></h4>
+<ul>
+<li class="">微信扫码登录宝塔账号（首次扫码需要绑定）</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化功能-7">优化功能<a href="#优化功能-7" class="hash-link" aria-label="优化功能的直接链接" title="优化功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Docker 总览界面</strong> - 优化 Docker 总览页面</li>
+<li class=""><strong>节点管理</strong> - 提升负载均衡稳定性</li>
+<li class=""><strong>【设置】-【备份还原与整机迁移】</strong> - 提升稳定性</li>
+<li class=""><strong>页面访问速度</strong> - 提升宝塔面板的页面访问速度</li>
+<li class=""><strong>整体性能</strong> - 提升宝塔面板的整体性能</li>
+<li class=""><strong>Nginx 防火墙（WAF）</strong> - 大幅度提升性能</li>
+<li class=""><strong>MySQL</strong> - 提升性能与稳定性</li>
+<li class=""><strong>PHP-FPM</strong> - 提升性能与稳定性</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-7">修复问题<a href="#修复问题-7" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修复其他已知问题</li>
+</ul>
+<hr>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板960">Linux面板9.6.0<a href="#linux面板960" class="hash-link" aria-label="Linux面板9.6.0的直接链接" title="Linux面板9.6.0的直接链接" translate="no">​</a></h2>
+<p>2025-05-21 17:47:33</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-9">新增功能<a href="#新增功能-9" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">邮局：新增无限邮和多IP支持。</li>
+<li class="">Docker应用：新增MCP服务支持。</li>
+<li class="">Docker设置页面：支持多项自定义设置。</li>
+<li class="">系统防火墙：恶意IP封禁功能支持手动设置封禁时间，IP规则列表新增过期时间。</li>
+<li class="">首页：新增安全风险总览，包含恶意文件检测、网站漏洞检测及全局安全告警设置等功能。</li>
+<li class="">其他：新增一键清理SSH登录日志功能，以及一键封禁和定时自动封禁爆破SSH的IP功能；安全模块新增扫描感知功能。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="重构与调整">重构与调整<a href="#重构与调整" class="hash-link" aria-label="重构与调整的直接链接" title="重构与调整的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">面板设置：重构备份还原功能。</li>
+<li class="">日志模块：移动SSH日志到日志模块，同时重构SSH日志获取方式，降低资源消耗并提升速度和精准性。</li>
+<li class="">宝塔邮局：调整整体交互界面。</li>
+<li class="">网站：调整Java项目创建方式以适应更多Java项目（&gt;&gt;官方QQ群）。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化">优化<a href="#优化" class="hash-link" aria-label="优化的直接链接" title="优化的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">Docker：优化容器编排。</li>
+<li class="">SSH日志：优化日志获取速度和精准性。</li>
+<li class="">系统防火墙：提升稳定性及系统兼容性。</li>
+<li class="">宝塔面板：提升整体运行稳定性。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-8">修复问题<a href="#修复问题-8" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">系统防火墙：修复导入端口规则失效问题和禁PING有时不生效问题。</li>
+<li class="">Docker应用：修复创建应用时GPU支持只有在装了GPU驱动时才显示的问题。</li>
+<li class="">其他：修复命令行调用检查服务器配置报错问题、python项目环境获取异常问题、终端部分情况下获取root是否可以登录问题，以及安全检测误报问题和其他已知BUG。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="下架功能">下架功能<a href="#下架功能" class="hash-link" aria-label="下架功能的直接链接" title="下架功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">安全-系统防火墙：通过域名放行端口功能。</li>
+<li class="">数据库-mysql-高级设置：敏感词检测和日志审计功能。</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="后续版本功能调整970可能下架">后续版本功能调整（9.7.0可能下架）<a href="#后续版本功能调整970可能下架" class="hash-link" aria-label="后续版本功能调整（9.7.0可能下架）的直接链接" title="后续版本功能调整（9.7.0可能下架）的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">面板设置：免端口访问功能。</li>
+<li class="">数据库-mysql-高级设置/备份列表：增量备份功能。</li>
+<li class="">计划任务：任务编排功能。</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板950">Linux面板9.5.0<a href="#linux面板950" class="hash-link" aria-label="Linux面板9.5.0的直接链接" title="Linux面板9.5.0的直接链接" translate="no">​</a></h2>
+<p>2025-03-10 14:23:42</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-10">新增功能<a href="#新增功能-10" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">宝塔邮局邮件营销、自动续签SSL证书、域名一键解析（&gt;&gt;使用帮助）</li>
+<li class="">Docker应用新增 <code>ollama&amp;openwebui</code> 和 <code>DeepSeek-R1</code>，支持模型管理和GPU监控（&gt;&gt;使用帮助）</li>
+<li class="">首页安全风险新增恶意文件检测、网站漏洞检测及全局安全告警设置</li>
+<li class="">网站-&gt;流量限额支持新版监控报表</li>
+<li class="">安全-&gt;系统防火墙支持恶意IP自动封禁</li>
+<li class="">SSL-&gt;商业证书新增宝塔证书&amp;亚洲诚信证书</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="重构与调整-1">重构与调整<a href="#重构与调整-1" class="hash-link" aria-label="重构与调整的直接链接" title="重构与调整的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">重构SSH日志获取方式，降低资源消耗并提升速度和精准性</li>
+<li class="">调整宝塔邮局整体交互界面</li>
+<li class="">调整网站-&gt;Java项目创建方式以适应更多Java项目（&gt;&gt;官方QQ群）</li>
+<li class="">首页风险检测调整为每天定期执行一次</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化-1">优化<a href="#优化-1" class="hash-link" aria-label="优化的直接链接" title="优化的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">优化宝塔告警通知的精准性和稳定性</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-9">修复问题<a href="#修复问题-9" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修复恶意文件检测时间不显示问题</li>
+<li class="">修复网站安全扫描卡死问题</li>
+<li class="">修复自动备份MySQL数据库[所有]任务参数错误问题</li>
+<li class="">修复Python项目批量停止/重启时面板运行异常报错问题</li>
+<li class="">修复SSL域名管理中IP域名显示不完整问题</li>
+<li class="">修复ZIP文件添加文件时修改其他文件修改时间的问题</li>
+<li class="">修复其他已知BUG</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="下架功能-1">下架功能<a href="#下架功能-1" class="hash-link" aria-label="下架功能的直接链接" title="下架功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">应用环境包</li>
+<li class="">Docker容器分组</li>
+<li class="">Docker容器日志切割</li>
+<li class="">网站-&gt;流量限额旧版监控报表支持</li>
+<li class="">跨域访问CORS配置</li>
+<li class="">面板设置-&gt;备份还原</li>
+<li class="">Java/Go/Python项目守护隔离时间</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="后续版本功能调整960可能下架">后续版本功能调整（9.6.0可能下架）<a href="#后续版本功能调整960可能下架" class="hash-link" aria-label="后续版本功能调整（9.6.0可能下架）的直接链接" title="后续版本功能调整（9.6.0可能下架）的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">安全-系统防火墙-通过域名放行端口</li>
+<li class="">数据库-MySQL-高级设置-敏感词检测</li>
+<li class="">数据库-MySQL-高级设置-日志审计</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板940">Linux面板9.4.0<a href="#linux面板940" class="hash-link" aria-label="Linux面板9.4.0的直接链接" title="Linux面板9.4.0的直接链接" translate="no">​</a></h2>
+<p>2025-01-09 14:10:51</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-11">新增功能<a href="#新增功能-11" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">宝塔邮局（&gt;&gt;使用帮助）</li>
+<li class="">宝塔自动同步证书（SSL模块-&gt;自动同步，&gt;&gt;使用帮助）</li>
+<li class="">Docker-&gt;设置新增系统信息显示</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调整与优化">调整与优化<a href="#调整与优化" class="hash-link" aria-label="调整与优化的直接链接" title="调整与优化的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">调整宝塔面板整体UI</li>
+<li class="">优化页面流畅性</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-10">修复问题<a href="#修复问题-10" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修复文件搜索后无法编辑文件的问题</li>
+<li class="">修复部分情况下Java SpringBoot日志配置错误问题</li>
+<li class="">修复Docker网站项目设置缓存报错问题</li>
+<li class="">修复Tengine卸载失败问题</li>
+<li class="">修复其他已知BUG</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="后续版本功能调整950实施">后续版本功能调整（9.5.0实施）<a href="#后续版本功能调整950实施" class="hash-link" aria-label="后续版本功能调整（9.5.0实施）的直接链接" title="后续版本功能调整（9.5.0实施）的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">应用环境包预计下架</li>
+<li class="">Docker容器编辑/分组/日志切割预计下架</li>
+<li class="">跨域访问CORS配置预计下架</li>
+<li class="">网站-&gt;流量限额旧版监控报表支持预计下架，新增新版支持</li>
+<li class="">面板设置-&gt;备份还原预计重构</li>
+<li class="">Java/Go/Python项目守护隔离时间预计下架</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板930">Linux面板9.3.0<a href="#linux面板930" class="hash-link" aria-label="Linux面板9.3.0的直接链接" title="Linux面板9.3.0的直接链接" translate="no">​</a></h2>
+<p>2024-12-06 15:10:01</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-12">新增功能<a href="#新增功能-12" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">宝塔多用户虚拟主机面板（需手动开启左侧菜单，&gt;&gt;使用帮助）</li>
+<li class="">Docker-&gt;网站项目（&gt;&gt;使用帮助）</li>
+<li class="">WP Tools（为WordPress网站定制）</li>
+<li class="">堡塔账号支持阿里云账号/轻量服务器第三方快捷登录</li>
+<li class="">数据库管理新增等保加固/日志审计</li>
+<li class="">命令行新增更多便捷辅助命令</li>
+<li class="">新增PHP-8.4版本</li>
+<li class="">MySQL新增内存保护功能和启动异常自动修复功能</li>
+<li class="">面板日报新增存储空间大小数据</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="优化-2">优化<a href="#优化-2" class="hash-link" aria-label="优化的直接链接" title="优化的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">升级前端框架</li>
+<li class="">显著提升麒麟系统兼容性</li>
+<li class="">优化面板稳定性和页面流畅性</li>
+<li class="">提升Let&#x27;s Encrypt自动续签成功率</li>
+<li class="">优化网络节点选择器和面板日报数据处理逻辑</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="调整">调整<a href="#调整" class="hash-link" aria-label="调整的直接链接" title="调整的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">调整网站项目强制HTTPS的Nginx逻辑代码</li>
+<li class="">调整Go/通用项目反代时发送头为 <code>$host</code></li>
+<li class="">日报状态默认关闭，减少监控开销</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-11">修复问题<a href="#修复问题-11" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修复MySQL更换存储位置时进度条不显示问题</li>
+<li class="">修复MySQL导入TGZ格式数据库报错问题</li>
+<li class="">修复证书到期告警设置无法打开问题</li>
+<li class="">修复计划任务自定义清理目录无效问题</li>
+<li class="">修复Node.js项目修改运行目录和启动文件不生效问题</li>
+<li class="">修复系统防火墙添加域名/范围端口规则报错问题</li>
+<li class="">修复其他已知BUG</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板920">Linux面板9.2.0<a href="#linux面板920" class="hash-link" aria-label="Linux面板9.2.0的直接链接" title="Linux面板9.2.0的直接链接" translate="no">​</a></h2>
+<p>2024-09-05 09:49:59</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="新增功能-13">新增功能<a href="#新增功能-13" class="hash-link" aria-label="新增功能的直接链接" title="新增功能的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">网站Node项目支持PM2</li>
+<li class="">网站新增.NET项目支持</li>
+<li class="">数据库新增SQLite管理</li>
+<li class="">Docker新增IPv6支持和安全卸载功能</li>
+<li class="">Docker本地/线上镜像支持查看容器详情和直接创建容器</li>
+<li class="">Docker容器页面新增分组和置顶功能，支持快速设置反向代理</li>
+<li class=""><code>bt</code>命令行支持设置面板免端口访问</li>
+<li class="">面板左侧菜单新增SSL管理页面</li>
+<li class="">文件编辑切换页面后自动缩小到左下角</li>
+<li class="">计划任务新增日志切割和复制创建功能</li>
+<li class="">面板设置新增宝塔面板备份还原</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="重构与优化">重构与优化<a href="#重构与优化" class="hash-link" aria-label="重构与优化的直接链接" title="重构与优化的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">重构Docker应用商店和容器编排，支持多实例部署</li>
+<li class="">优化Python/Node项目添加管理方式</li>
+<li class="">增大系统防火墙地区规则的IPSet控制器容量</li>
+<li class="">优化计划任务数据库备份默认执行时间</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="修复问题-12">修复问题<a href="#修复问题-12" class="hash-link" aria-label="修复问题的直接链接" title="修复问题的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">修复证书到期告警设置无法打开问题</li>
+<li class="">修复首页插件概率性加载失败、网站备份时间显示不一致问题</li>
+<li class="">修复SSH登录详情统计错误、违规词检测详情无反应问题</li>
+<li class="">修复系统防火墙规则修改报错、地区规则状态显示异常问题</li>
+<li class="">修复新建网站默认页面404报错、MySQL分类重复显示本地服务器问题</li>
+<li class="">修复数据库配额告警邮箱状态错误、phpMyAdmin SSL端口提示错误问题</li>
+<li class="">修复文件上传超限后拖拽显示空白问题及其他已知BUG</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板910">Linux面板9.1.0<a href="#linux面板910" class="hash-link" aria-label="Linux面板9.1.0的直接链接" title="Linux面板9.1.0的直接链接" translate="no">​</a></h2>
+<p>2024-07-16 14:10:28</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="核心优化">核心优化<a href="#核心优化" class="hash-link" aria-label="核心优化的直接链接" title="核心优化的直接链接" translate="no">​</a></h3>
+<ul>
+<li class="">大幅增强面板稳定性</li>
+<li class="">修复8.2.0版本以来所有已知BUG</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linux面板900">Linux面板9.0.0<a href="#linux面板900" class="hash-link" aria-label="Linux面板9.0.0的直接链接" title="Linux面板9.0.0的直接链接" translate="no">​</a></h2>
+<p>2024-06-06 17:10:28</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="稳定版说明lts">稳定版说明（LTS）<a href="#稳定版说明lts" class="hash-link" aria-label="稳定版说明（LTS）的直接链接" title="稳定版说明（LTS）的直接链接" translate="no">​</a></h3>
+<p>Linux面板9.0稳定版（长期支持版），预计7.24首发</p>
+<ul>
+<li class="">提供3年官方技术支持</li>
+<li class="">追求安全和稳定性</li>
+<li class="">每年7.24发布</li>
+</ul></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-tags-row"><div class="col"><b>标签：</b><ul class="tags_jXut padding--none margin-left--sm"><li class="tag_QGVx"><a rel="tag" class="tag_zVej tagRegular_sFm0" href="/tags/更新日志">更新日志</a></li><li class="tag_QGVx"><a rel="tag" class="tag_zVej tagRegular_sFm0" href="/tags/版本发布">版本发布</a></li><li class="tag_QGVx"><a rel="tag" class="tag_zVej tagRegular_sFm0" href="/tags/linux">Linux</a></li></ul></div></div><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://cnb.cool/btpanel/docs/-/tree/main/docs/update-log/index.md" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>编辑此页</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="文件选项卡"><a class="pagination-nav__link pagination-nav__link--prev" href="/api/docker/install_apphub"><div class="pagination-nav__sublabel">上一页</div><div class="pagination-nav__label">install_apphub</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/btclaw/"><div class="pagination-nav__sublabel">下一页</div><div class="pagination-nav__label">OpenClaw 龙虾教程合集</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#linux面板1170" class="table-of-contents__link toc-highlight">Linux面板11.7.0</a><ul><li><a href="#资源调优" class="table-of-contents__link toc-highlight">资源调优</a></li><li><a href="#新增功能" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#调整功能" class="table-of-contents__link toc-highlight">调整功能</a></li><li><a href="#优化功能" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#移除功能" class="table-of-contents__link toc-highlight">移除功能</a></li><li><a href="#修复问题" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1160" class="table-of-contents__link toc-highlight">Linux面板11.6.0</a><ul><li><a href="#新增功能-1" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-1" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#修复问题-1" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1150" class="table-of-contents__link toc-highlight">Linux面板11.5.0</a><ul><li><a href="#新增功能-2" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-2" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#调整功能-1" class="table-of-contents__link toc-highlight">调整功能</a></li><li><a href="#修复问题-2" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1141" class="table-of-contents__link toc-highlight">Linux面板11.4.1</a><ul><li><a href="#新增功能-3" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-3" class="table-of-contents__link toc-highlight">优化功能</a></li></ul></li><li><a href="#linux面板1140" class="table-of-contents__link toc-highlight">Linux面板11.4.0</a><ul><li><a href="#新增功能-4" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#调整功能-2" class="table-of-contents__link toc-highlight">调整功能</a></li><li><a href="#修复问题-3" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1130" class="table-of-contents__link toc-highlight">Linux面板11.3.0</a><ul><li><a href="#重构功能" class="table-of-contents__link toc-highlight">重构功能</a></li><li><a href="#新增功能-5" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-4" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#调整功能-3" class="table-of-contents__link toc-highlight">调整功能</a></li><li><a href="#修复问题-4" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1120" class="table-of-contents__link toc-highlight">Linux面板11.2.0</a><ul><li><a href="#新增功能-6" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-5" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#修复问题-5" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1110" class="table-of-contents__link toc-highlight">Linux面板11.1.0</a><ul><li><a href="#重构功能-1" class="table-of-contents__link toc-highlight">重构功能</a></li><li><a href="#新增功能-7" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-6" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#修复问题-6" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板1100" class="table-of-contents__link toc-highlight">Linux面板11.0.0</a><ul><li><a href="#重构功能-2" class="table-of-contents__link toc-highlight">重构功能</a></li><li><a href="#新增功能-8" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化功能-7" class="table-of-contents__link toc-highlight">优化功能</a></li><li><a href="#修复问题-7" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板960" class="table-of-contents__link toc-highlight">Linux面板9.6.0</a><ul><li><a href="#新增功能-9" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#重构与调整" class="table-of-contents__link toc-highlight">重构与调整</a></li><li><a href="#优化" class="table-of-contents__link toc-highlight">优化</a></li><li><a href="#修复问题-8" class="table-of-contents__link toc-highlight">修复问题</a></li><li><a href="#下架功能" class="table-of-contents__link toc-highlight">下架功能</a></li><li><a href="#后续版本功能调整970可能下架" class="table-of-contents__link toc-highlight">后续版本功能调整（9.7.0可能下架）</a></li></ul></li><li><a href="#linux面板950" class="table-of-contents__link toc-highlight">Linux面板9.5.0</a><ul><li><a href="#新增功能-10" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#重构与调整-1" class="table-of-contents__link toc-highlight">重构与调整</a></li><li><a href="#优化-1" class="table-of-contents__link toc-highlight">优化</a></li><li><a href="#修复问题-9" class="table-of-contents__link toc-highlight">修复问题</a></li><li><a href="#下架功能-1" class="table-of-contents__link toc-highlight">下架功能</a></li><li><a href="#后续版本功能调整960可能下架" class="table-of-contents__link toc-highlight">后续版本功能调整（9.6.0可能下架）</a></li></ul></li><li><a href="#linux面板940" class="table-of-contents__link toc-highlight">Linux面板9.4.0</a><ul><li><a href="#新增功能-11" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#调整与优化" class="table-of-contents__link toc-highlight">调整与优化</a></li><li><a href="#修复问题-10" class="table-of-contents__link toc-highlight">修复问题</a></li><li><a href="#后续版本功能调整950实施" class="table-of-contents__link toc-highlight">后续版本功能调整（9.5.0实施）</a></li></ul></li><li><a href="#linux面板930" class="table-of-contents__link toc-highlight">Linux面板9.3.0</a><ul><li><a href="#新增功能-12" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#优化-2" class="table-of-contents__link toc-highlight">优化</a></li><li><a href="#调整" class="table-of-contents__link toc-highlight">调整</a></li><li><a href="#修复问题-11" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板920" class="table-of-contents__link toc-highlight">Linux面板9.2.0</a><ul><li><a href="#新增功能-13" class="table-of-contents__link toc-highlight">新增功能</a></li><li><a href="#重构与优化" class="table-of-contents__link toc-highlight">重构与优化</a></li><li><a href="#修复问题-12" class="table-of-contents__link toc-highlight">修复问题</a></li></ul></li><li><a href="#linux面板910" class="table-of-contents__link toc-highlight">Linux面板9.1.0</a><ul><li><a href="#核心优化" class="table-of-contents__link toc-highlight">核心优化</a></li></ul></li><li><a href="#linux面板900" class="table-of-contents__link toc-highlight">Linux面板9.0.0</a><ul><li><a href="#稳定版说明lts" class="table-of-contents__link toc-highlight">稳定版说明（LTS）</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">相关链接</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://www.bt.cn/" target="_blank" rel="noopener noreferrer" class="footer__link-item">宝塔面板<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.bt.cn/new/product_pc.html" target="_blank" rel="noopener noreferrer" class="footer__link-item">堡塔多机管理<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">参与贡献</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://cnb.cool/btpanel/docs/-/issues/new/choose" target="_blank" rel="noopener noreferrer" class="footer__link-item">文档反馈（提交 Issue）<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://cnb.cool/btpanel/docs/-/issues" target="_blank" rel="noopener noreferrer" class="footer__link-item">查看已有反馈<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://cnb.cool/btpanel/docs" target="_blank" rel="noopener noreferrer" class="footer__link-item">文档仓库（CNB）<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">自助工具</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://www.boce.com/" target="_blank" rel="noopener noreferrer" class="footer__link-item">网站测速<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://tool.dnspod.cn/" target="_blank" rel="noopener noreferrer" class="footer__link-item">DNSPod 域名检测<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://boce.aliyun.com/home" target="_blank" rel="noopener noreferrer" class="footer__link-item">阿里云域名检测<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">了解更多</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://space.bilibili.com/608082032" target="_blank" rel="noopener noreferrer" class="footer__link-item">bilibili<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.douyin.com/user/MS4wLjABAAAA5vMnnyu_8jOfDapQGRMyeXRpMQnAD3NBRFiFDZWY4voyuXpnNoFM9nZ3dlB_DqKt" target="_blank" rel="noopener noreferrer" class="footer__link-item">抖音<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.bt.cn/static/new/images/wx-video.png" target="_blank" rel="noopener noreferrer" class="footer__link-item">微信视频号<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026  广东堡塔安全技术有限公司 |         <a href="https://beian.miit.gov.cn/" target="_blank" style="color: white;">粤ICP备17030143号</a></div></div></div></footer></div>
+</body>
+</html>
