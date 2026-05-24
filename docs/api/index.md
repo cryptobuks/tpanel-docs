@@ -54,10 +54,6 @@ request_token = hashlib.md5(
 | 后台任务 | `/task` | [task/](./task/) |
 | SSH 终端 | `/xterm` | [xterm/](./xterm/) |
 | 数据查询 | `/data` | [data/](./data/) |
-| 日报 | `/daily` | [daily/](./daily/) |
-| 网站监控 | `/monitor` | [monitor/](./monitor/) |
 | 安全扫描 | `/warning` | [warning/](./warning/) |
 | 密码管理 | `/password` | [password/](./password/) |
 | 项目部署 | `/deployment` | [deployment/](./deployment/) |
-| 备份管理 | `/bak` | [bak/](./bak/) |
-| 异常监控 | `/abnormal` | [abnormal/](./abnormal/) |
