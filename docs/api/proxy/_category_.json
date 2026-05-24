@@ -1,0 +1,8 @@
+{
+  "label": "Proxy 反向代理",
+  "position": 20,
+  "link": {
+    "type": "generated-index",
+    "description": "反向代理管理相关 API，包括站点创建、域名管理、SSL、重定向、缓存、Gzip 等配置"
+  }
+}
